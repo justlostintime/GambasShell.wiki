@@ -1,0 +1,51 @@
+# **Gambas Shell(gsh)** is a general purpose shell much like bash or sh which may be used for interactive terminal sessions or job control. The major difference being the use of complete Gambas3 Basic syntax with a few exceptions where required to be some what Posix compliant.  Its real power is the ability to share data between running processes and to store the state and environment between invocations.
+Interactively function can be created and tested individually. And later compiled into a single Gambas script.
+
+Gsh required Gambas 3.14.90=> be installed as it’s base Gambas release.
+
+Some of the differences are that redirection is to and from Global variable or functions. These variable work through an in memory database. Global variables  may be loaded and saved to from files. The functions may open and feed data from a file for example.
+
+The in memory database is utilized though out the shell to store persistent values and use the $varname notation through out scripts and interactive sessions. This is important to understand as gsh compiles and executes blocks of code as they are completed from the command line or read from a script file.
+
+Code blocks are defined as any containing Gambas syntax block as examples for-next, if-endif  etc.
+To allow programs to be entered for one time use lambda-end notation has been added to the valid syntax.
+
+The remainder of this document attempts to describe the Gambas shell interface and general usage.
+
+The development of this shell started as a test program and fun project for the in memory database and sort of just grew. I enjoy using it now in the day to day operation at work and home.. enjoy!
+
+# **Requirements**
+Gsh has the a few important requirements.
+Gambas3 version 3.14.90 or greater.
+Gambas3  and C libraries
+Gambas3 libs:	
+- gambas3-runtime			>= 3.14.90 
+- gambas3-scripter			>= 3.14.90
+- gambas3-dev				>= 3.14.90
+- gambas3-gb-signal			>= 3.14.90
+- gambas3-gb-pcre			>= 3.14.90
+- gambas3-gb-eval-highlight	>= 3.14.90
+- gambas3-gb-args			>= 3.14.90
+C Libs
+
+libreadline7 		or greater version depending on your OS  
+GNU readline and history libraries
+Libc6 or greater
+Libpthread-2.27 or greater
+
+sharedmem 		library, included in the data section of gsh project files 
+
+An installable version of gsh and sharedmem are included the data section of project file
+
+Optionally the  fortune app.  The onstart() default startup will try to run it…. 
+
+Installation
+
+Add Repositories
+	sudo add-apt-repository -y ppa:gambas-team/gambas-daily && sudo apt-get update
+
+Install shared memory library
+	gambas3-westwood-sharedmem_3.14.87-0ubuntu1_all.deb
+
+Install Gambas shell gsh
+	gsh_1.2.30-0ubuntu1_all.deb
