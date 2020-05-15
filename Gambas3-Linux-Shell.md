@@ -44,11 +44,14 @@ Optionally the  fortune app.  The onstart() default startup will try to run itâ€
 
 **# Installation**
 
-Add Repositories for ubuntu/debian  based distros
+Add Repositories for ubuntu/debian  based distros.
+
 	**sudo add-apt-repository -y ppa:gambas-team/gambas-daily && sudo apt-get update**
 
-Install shared memory library
+Install shared memory library.
+
 	**gambas3-westwood-sharedmem_3.14.87-0ubuntu1_all.deb**
 
-Install Gambas shell gsh
+Install Gambas shell gsh.
+
 	**gsh_1.2.30-0ubuntu1_all.deb**
