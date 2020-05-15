@@ -1,4 +1,6 @@
-# **Gambas Shell(gsh)** is a general purpose shell much like bash or sh which may be used for interactive terminal sessions or job control. The major difference being the use of complete Gambas3 Basic syntax with a few exceptions where required to be some what Posix compliant.  Its real power is the ability to share data between running processes and to store the state and environment between invocations.
+# **Gambas Shell(gsh)** 
+
+**Gsh** is a general purpose shell much like bash or sh which may be used for interactive terminal sessions or job control. The major difference being the use of complete Gambas3 Basic syntax with a few exceptions where required to be some what Posix compliant.  Its real power is the ability to share data between running processes and to store the state and environment between invocations.
 Interactively function can be created and tested individually. And later compiled into a single Gambas script.
 
 Gsh required Gambas 3.14.90=> be installed as it’s base Gambas release.
@@ -32,6 +34,7 @@ libreadline7 		or greater version depending on your OS
 GNU readline and history libraries
 Libc6 or greater
 Libpthread-2.27 or greater
+fortune and fortunes can be installed as well
 
 sharedmem 		library, included in the data section of gsh project files 
 
@@ -39,13 +42,13 @@ An installable version of gsh and sharedmem are included the data section of pro
 
 Optionally the  fortune app.  The onstart() default startup will try to run it…. 
 
-Installation
+**# Installation**
 
-Add Repositories
-	sudo add-apt-repository -y ppa:gambas-team/gambas-daily && sudo apt-get update
+Add Repositories for ubuntu/debian  based distros
+	**sudo add-apt-repository -y ppa:gambas-team/gambas-daily && sudo apt-get update**
 
 Install shared memory library
-	gambas3-westwood-sharedmem_3.14.87-0ubuntu1_all.deb
+	**gambas3-westwood-sharedmem_3.14.87-0ubuntu1_all.deb**
 
 Install Gambas shell gsh
-	gsh_1.2.30-0ubuntu1_all.deb
+	**gsh_1.2.30-0ubuntu1_all.deb**
