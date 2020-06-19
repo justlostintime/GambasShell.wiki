@@ -5,13 +5,13 @@
 **Gsh** is a general purpose shell much like bash or sh which may be used for interactive terminal sessions or job control. The major difference being the use of complete Gambas3 Basic syntax with a few exceptions where required to be some what Posix compliant.  Its real power is the ability to share data between running processes and to store the state and environment between invocations.
 Interactively function can be created and tested individually. And later compiled into a single Gambas script.
 
-Gsh required Gambas 3.14.90=> be installed as it’s base Gambas release.
+Gsh required Gambas version >= 3.14.90(Master) be installed as it’s base Gambas release.
 
-Some of the differences are that redirection is to and from Global variable or functions. These variable work through an in memory database. Global variables  may be loaded and saved to from files. The functions may open and feed data from a file for example.
+Some of the differences are that redirection is to and from Global variable or functions as well as files. These variable work through an in memory database. Global variables  may be loaded and saved to from files. The functions may open and feed data from a file for example.
 
 The in memory database is utilized though out the shell to store persistent values and use the $varname notation through out scripts and interactive sessions. This is important to understand as gsh compiles and executes blocks of code as they are completed from the command line or read from a script file.
 
-Code blocks are defined as any containing Gambas syntax block as examples for-next, if-endif  etc.
+Code blocks are defined as any section of code containing Gambas syntax block as examples for-next, if-endif  etc.
 To allow programs to be entered for one time use lambda-end notation has been added to the valid syntax.
 
 The remainder of this document attempts to describe the Gambas shell interface and general usage.
@@ -32,13 +32,11 @@ Gambas3 libs:
 - gambas3-gb-args			>= 3.14.90
 C Libs
 
-libreadline7 		or greater version depending on your OS  
+libreadline7 or greater version depending on your OS. Version 5 will work but does not pass signals to the shell.  
 GNU readline and history libraries
 Libc6 or greater
 Libpthread-2.27 or greater
-fortune and fortunes can be installed as well
-
-sharedmem 		library, included in the data section of gsh project files 
+sharedmem library, included in the data section of gsh project files 
 
 An installable version of gsh and sharedmem are included the data section of project file
 
@@ -46,14 +44,15 @@ Optionally the  fortune app.  The onstart() default startup will try to run it�
 
 **# Installation**
 
-Add Repositories for ubuntu/debian  based distros.
+Add Repositories for ubuntu/debian  based distros to install Gambas3 repository.
 
 	sudo add-apt-repository -y ppa:gambas-team/gambas-daily && sudo apt-get update
 
-Install shared memory library.
+Install shared memory library. These are available from this git repository. download and change to the directory containing the installation packages.
 
-	gambas3-westwood-sharedmem_3.14.87-0ubuntu1_all.deb
+	sudo apt install ./gambas3-westwood-sharedmem_3.14.87-0ubuntu1_all.deb
 
 Install Gambas shell gsh.
 
-	gsh_1.2.30-0ubuntu1_all.deb
+	sudo apt install ./gsh_1.2.30-0ubuntu1_all.deb
+        sudo nano /etc/shells  ---- insert at the end /usr/bin/gsh
