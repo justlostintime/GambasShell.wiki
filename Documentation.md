@@ -392,7 +392,9 @@ You must add the line
 
 to the end of the etc/shells file to enable gsh as a login shell
 
-<span style="font-weight: normal">Then you may change the user’s default shell in the</span> **passwd** <span style="font-weight: normal">file or through the tool provided by your distro.</span>
+<span style="font-weight: normal">Then you may change the user’s default shell in the</span> **passwd** <span style="font-weight: normal">file or through the tool provided by your distro. Most distros include the 'chsh' command so the following command line should work</span>
+
+<span style="font-weight: normal">sudo chsh -s /</span>_<span style="font-weight: normal">usr/</span>_<span style="font-style: normal"><span style="font-weight: normal">bin/gsh UserName</span></span>
 
 # <a name="__RefHeading___Toc354_2876409098"></a>Quick Overview
 
