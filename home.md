@@ -60,7 +60,7 @@ Install shared memory library. These are available from this git repository. dow
 
 Install Gambas shell gsh.
 
-	sudo apt install ./gsh_1.2.30-0ubuntu1_all.deb
+        sudo apt install ./gsh_1.2.30-0ubuntu1_all.deb
         sudo nano /etc/shells  ---- insert at the end /usr/bin/gsh
 
 Making gsh your default shell:
