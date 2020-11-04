@@ -19,24 +19,30 @@ The remainder of this document attempts to describe the Gambas shell interface a
 The development of this shell started as a test program and fun project for the in memory database and sort of just grew. I enjoy using it now in the day to day operation at work and home.. enjoy!
 
 # **Requirements**
+
 Gsh has the a few important requirements.
+
 Gambas3 version 3.14.90 or greater.
+
 Gambas3  and C libraries
-Gambas3 libs:	
+
+Gambas3 libs:
+	
 - gambas3-runtime			>= 3.14.90 
 - gambas3-scripter			>= 3.14.90
 - gambas3-dev				>= 3.14.90
 - gambas3-gb-signal			>= 3.14.90
 - gambas3-gb-pcre			>= 3.14.90
-- gambas3-gb-eval-highlight	>= 3.14.90
+- gambas3-gb-eval-highlight	        >= 3.14.90
 - gambas3-gb-args			>= 3.14.90
-C Libs
 
-libreadline7 or greater version depending on your OS. Version 5 will work but does not pass signals to the shell.  
-GNU readline and history libraries
-Libc6 or greater
-Libpthread-2.27 or greater
-sharedmem library, included in the data section of gsh project files 
+C Libs:
+
+libreadline7       or greater version depending on your OS. Version 5 will work but does not pass signals to the shell.  
+GNU readline       and history libraries
+Libc6              or greater
+Libpthread-2.27    or greater
+sharedmem gambas   component, included in the data section of gsh project files 
 
 An installable version of gsh and sharedmem are included the data section of project file
 
@@ -56,3 +62,12 @@ Install Gambas shell gsh.
 
 	sudo apt install ./gsh_1.2.30-0ubuntu1_all.deb
         sudo nano /etc/shells  ---- insert at the end /usr/bin/gsh
+
+Making gsh your default shell:
+
+        sudo vi /etc/shells
+        add /usr/bin/gsh   at end of file
+        save the file
+        chsh  /usr/bin/gsh
+
+ 
