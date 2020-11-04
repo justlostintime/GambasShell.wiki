@@ -1,6 +1,6 @@
 # **Gambas Shell(gsh)** 
 
-Go To the click -> [Gambas Shell Documentation](https://github.com/justlostintime/GambasShell/wiki/Documentation).
+[Read Gambas Shell Documentation Click Here](https://github.com/justlostintime/GambasShell/wiki/Documentation).
 
 **Gsh** is a general purpose shell much like bash or sh which may be used for interactive terminal sessions or job control. The major difference being the use of complete Gambas3 Basic syntax with a few exceptions where required to be some what Posix compliant.  Its real power is the ability to share data between running processes and to store the state and environment between invocations.
 Interactively function can be created and tested individually. And later compiled into a single Gambas script.
