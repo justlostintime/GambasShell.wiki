@@ -56,7 +56,7 @@ Add Repositories for ubuntu/debian  based distros to install Gambas3 repository.
 
 Install shared memory library. These are available from this git repository. download and change to the directory containing the installation packages.
 
-	sudo apt install ./gambas3-westwood-sharedmem_3.15.2-0ubuntu30_all.deb
+        sudo apt install ./gambas3-westwood-sharedmem_3.15.2-0ubuntu30_all.deb
       or
         dpkg --force-all -i gambas3-westwood-sharedmem_3.15.2-0ubuntu30_all.deb : if you need to force the install
 
