@@ -1,1 +1,1 @@
-Gambas3 Linux Shell a Replacement for bash than uses Gambas syntax with extensions
+Gambas3 Linux Shell a Replacement for bash that uses Gambas syntax with extensions
