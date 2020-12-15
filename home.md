@@ -5,7 +5,7 @@
 **Gsh** is a general purpose shell much like bash or sh which may be used for interactive terminal sessions or job control. The major difference being the use of complete Gambas3 Basic syntax with a few exceptions where required to be some what Posix compliant.  Its real power is the ability to share data between running processes and to store the state and environment between invocations.
 Interactively function can be created and tested individually. And later compiled into a single Gambas script.
 
-Gsh required Gambas version >= 3.14.90(Master) be installed as it’s base Gambas release.
+Gsh required Gambas version >= 3.15.2 stable be installed as it’s base Gambas release.
 
 Some of the differences are that redirection is to and from Global variable or functions as well as files. These variable work through an in memory database. Global variables  may be loaded and saved to from files. The functions may open and feed data from a file for example.
 
@@ -22,19 +22,19 @@ The development of this shell started as a test program and fun project for the 
 
 Gsh has the a few important requirements.
 
-Gambas3 version 3.14.90 or greater.
+Gambas3 version 3.15.2 or greater.
 
 Gambas3  and C libraries
 
 Gambas3 libs:
 	
-- gambas3-runtime			>= 3.14.90 
-- gambas3-scripter			>= 3.14.90
-- gambas3-dev				>= 3.14.90
-- gambas3-gb-signal			>= 3.14.90
-- gambas3-gb-pcre			>= 3.14.90
-- gambas3-gb-eval-highlight	        >= 3.14.90
-- gambas3-gb-args			>= 3.14.90
+- gambas3-runtime			>= 3.15.2 
+- gambas3-scripter			>= 3.15.2
+- gambas3-dev				>= 3.15.2
+- gambas3-gb-signal			>= 3.15.2
+- gambas3-gb-pcre			>= 3.15.2
+- gambas3-gb-eval-highlight	        >= 3.15.2
+- gambas3-gb-args			>= 3.15.2
 
 C Libs:
 
@@ -52,7 +52,7 @@ Optionally the  fortune app.  The onstart() default startup will try to run it�
 
 Add Repositories for ubuntu/debian  based distros to install Gambas3 repository.
 
-	sudo add-apt-repository -y ppa:gambas-team/gambas-daily && sudo apt-get update
+	sudo add-apt-repository -y ppa:gambas-team/gambas3 && sudo apt-get update
 
 Install shared memory library. These are available from this git repository. download and change to the directory containing the installation packages.
 
@@ -71,6 +71,6 @@ Making gsh your default shell:
         sudo vi /etc/shells
         add /usr/bin/gsh   at end of file
         save the file
-        chsh  /usr/bin/gsh
+        chsh  -s /usr/bin/gsh
 
  
