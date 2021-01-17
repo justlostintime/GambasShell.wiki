@@ -31,6 +31,7 @@ m0testdir/s2testfile  m1testdir/s2testfile  m2testdir/s2testfile  m3testdir/s2te
 
 .globstar can be set to allow recursive search for matches
 .globstar = true
+```
 
 ## Alias Definitions
 
