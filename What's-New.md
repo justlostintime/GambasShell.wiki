@@ -3,8 +3,10 @@
 defined as :
 alias ifor()='for i as integer = 0 to &1:&2:next'
 Used as:
-ifor(20,'print "this is an alias use";;i)
+ifor(20,'print "this is an alias use";;i:print i+1')
 Max of 20 parameters are allowed
+parameters may be enclosed in '..' for complex information and may contain other aliases
+colon is recognized in alias and statement separators.
 ```
 ## lambda and parameterized lambda format update
 ```
