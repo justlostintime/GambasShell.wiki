@@ -8,7 +8,7 @@ Max of 20 parameters are allowed
 ```
 ## lambda and parameterized lambda format update
 ```
-Lanbda functions are defined starting with begin..end, lambda..end, {...}
+Lambda functions are defined starting with begin..end, lambda..end, {...}
 Are used in scripts to create an executable code block.. see documentation
 define as:
 begin
