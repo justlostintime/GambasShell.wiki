@@ -1,7 +1,7 @@
 ## Parameterized Alias format changed
 ```
 defined as :
-alias = ifor()='for i as integer = 0 to &1:&2:next'
+alias ifor()='for i as integer = 0 to &1:&2:next'
 Used as:
 ifor(20,'print "this is an alias use";;i)
 Max of 20 parameters are allowed
