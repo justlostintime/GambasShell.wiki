@@ -41,7 +41,7 @@ This image is synced to the disk upon exit and reloaded upon start restoring you
 So... It can get messed up.... the above deletes the image and in memory db used to store global variables.
 example:
 rm /dev/shm/mynamcol /dev/shm/mynamegsh ~/vars/gsh.image
-quit nosave
+abort
 The nosave prevents the image from being dumped to disk.
 then restart gsh.
 ```
