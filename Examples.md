@@ -51,6 +51,7 @@ outputs:
 expansion sets may be separated by commas
 echo $"{0..5},{a..e}"
 outputs
+```
 ## Alias Definitions
 
 
