@@ -42,7 +42,7 @@ So... It can get messed up.... the above deletes the image and in memory db used
 example:
 rm /dev/shm/mynamcol /dev/shm/mynamegsh ~/vars/gsh.image
 abort
-The nosave prevents the image from being dumped to disk.
+The abort prevents the image from being dumped to disk.
 then restart gsh.
 ```
 ## What to do if gsh gets slow to start
