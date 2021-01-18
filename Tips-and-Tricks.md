@@ -27,3 +27,20 @@ The default editor is nano, to make your choice permanent you need to add it to 
 ~/.gshrc file
 By the way you can edit any, sub/class/struct/variable in gsh
 ```
+## What to do when things go south/gsh does unexplained things
+```
+If the shell acts strange, delete the ~/var/gsh.image and any /dev/shm/'username'gsh and /dev/shm/'username'col
+you find. then restart gsh, for a clean restart. 
+Use savesubs and saveclass commands often to save your work. Theses are only in the image until you save them to disk.
+The system puts them into your local ~/vars/subs and ~vars/class ~/var/struct directories. They will be loaded from
+here if not found in the image upon demand.
+gsh operates on an in memory image, which is auto saved when you create a global variable, this includes vars/subs/class/structs.
+this image is synced to the disk upon exit and reloaded upon start restoring your last session state.
+So... It can get messed up.... the above deletes the image and in memory db used to store global variables.
+example:
+rm /dev/shm/mynamcol /dev/shm/mynamegsh ~/vars/gsh.image
+quit nosave
+The nosave prevents the image from being dumped to disk.
+then restart gsh.
+```
+
