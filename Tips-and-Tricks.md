@@ -43,4 +43,20 @@ quit nosave
 The nosave prevents the image from being dumped to disk.
 then restart gsh.
 ```
-
+## What to do if gsh gets slow to start
+```
+Since gsh is image based, when you have a large number of global variables, or of a large size the load time can get a little long
+to solve this, you can as above reset the image. Or you can use the load and save functions for variable data that must be kept.
+example:
+varwrite xx
+The variable is written to the ~/vars/xx a file of the same name as the variable.
+Your can write a number of variables using
+varwr xx yy xx ....
+you can restore the variable using
+varread xx
+or many using
+varrd
+Then you can remove each from memory using vardel
+vardel xx
+Variables are not loaded by reference you need to explicitly load them from storage.
+```
