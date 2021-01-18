@@ -9,8 +9,12 @@ begin
     print a[i];;
     next
   end
+or
+for i as integer = 0 to 20
+  print j
+next
 
-Now there is an obvious error above a.leg, You don't have to retype it
+Now there is an obvious error above - a.leg or the j , You don't have to retype it
 just enter:
 edit
 by it's self. From here you can edit/change this block. The block will be executed
