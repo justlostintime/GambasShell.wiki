@@ -29,13 +29,15 @@ By the way you can edit any, sub/class/struct/variable in gsh
 ```
 ## What to do when things go south/gsh does unexplained things
 ```
-If the shell acts strange, delete the ~/var/gsh.image and any /dev/shm/'username'gsh and /dev/shm/'username'col
-you find. then restart gsh, for a clean restart. 
-Use savesubs and saveclass commands often to save your work. Theses are only in the image until you save them to disk.
-The system puts them into your local ~/vars/subs and ~vars/class ~/var/struct directories. They will be loaded from
-here if not found in the image upon demand.
-gsh operates on an in memory image, which is auto saved when you create a global variable, this includes vars/subs/class/structs.
-this image is synced to the disk upon exit and reloaded upon start restoring your last session state.
+If the shell acts strange, delete the ~/var/gsh.image and any /dev/shm/'username'gsh 
+and /dev/shm/'username'col you find. then restart gsh, for a clean restart. 
+Use savesubs and saveclass commands often to save your work. Theses are only in the image
+until you save them to disk.
+The system puts them into your local ~/vars/subs and ~vars/class ~/var/struct directories. 
+They will be loaded from here if not found in the image upon demand.
+gsh operates on an in memory image, which is auto saved when you create a global variable, 
+this includes vars/subs/class/structs.
+This image is synced to the disk upon exit and reloaded upon start restoring your last session state.
 So... It can get messed up.... the above deletes the image and in memory db used to store global variables.
 example:
 rm /dev/shm/mynamcol /dev/shm/mynamegsh ~/vars/gsh.image
@@ -45,8 +47,10 @@ then restart gsh.
 ```
 ## What to do if gsh gets slow to start
 ```
-Since gsh is image based, when you have a large number of global variables, or of a large size the load time can get a little long
-to solve this, you can as above reset the image. Or you can use the load and save functions for variable data that must be kept.
+Since gsh is image based, when you have a large number of global variables, 
+or of a large size the load time can get a little long to solve this, you can as 
+above reset the image. Or you can use the load and save functions for 
+variable data that must be kept.
 example:
 varwrite xx
 The variable is written to the ~/vars/xx a file of the same name as the variable.
