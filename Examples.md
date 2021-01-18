@@ -54,6 +54,7 @@ outputs:
 0 1 2 3 4 5 ghk fgh a b c d e
 ```
 ## Alias Definitions
+```
 simple declaration:
 alias cls='clear()'
 alias ls='ls --color=auto'
@@ -77,14 +78,17 @@ ls        = 'ls --color=auto'
 path      = '? env["PATH"]'
 pkill     = '!kill'
 ps        = 'ps -u
-
+```
 #### To remove an alias
+```
 enter
 alias cls=
 this will delete your alias
 if you want to keep an alias it should be added to your
 ~/.gshrc file
+```
 #### Parameterized alias
+```
 aliases may have up to 20 parameters, they work just like a gambas subst() function
 alias jfor()='for j as integer = &1 to &2:&3:next'
 notice that you can use : to separate statements.
@@ -92,5 +96,5 @@ you would use this alias like
 jfor(0,20,print j;;)
 output:
 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
-
+```
 
