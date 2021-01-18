@@ -49,10 +49,48 @@ for each i as integer in $"0..10"
 outputs:
 0 1 2 3 4 5 6 7 8 9 10
 expansion sets may be separated by commas
-echo $"{0..5},{a..e}"
-outputs
+echo $"{0..5,ghk,fgh} {a..e}"
+outputs:
+0 1 2 3 4 5 ghk fgh a b c d e
 ```
 ## Alias Definitions
+simple declaration:
+alias cls='clear()'
+alias ls='ls --color=auto'
+enter alias by itself to get a list of aliases
+alias
+output:
+??        = 'lprint'
+cls       = 'clear'
+exit      = 'Quit 0'
+fgrep     = 'fgrep --color=auto'
+foreach() = 'begin:for each value as variant in &1:&2:next:end'
+grep      = 'grep --color=auto'
+hh        = 'hist -10'
+home      = 'cd ~'
+ifor()    = 'for i as integer = &1 to &2:&3:next'
+l         = 'ls -CF'
+la        = 'ls -A'
+less      = 'less -c -N -R'
+ll        = 'ls -alF'
+ls        = 'ls --color=auto'
+path      = '? env["PATH"]'
+pkill     = '!kill'
+ps        = 'ps -u
 
+#### To remove an alias
+enter
+alias cls=
+this will delete your alias
+if you want to keep an alias it should be added to your
+~/.gshrc file
+#### Parameterized alias
+aliases may have up to 20 parameters, they work just like a gambas subst() function
+alias jfor()='for j as integer = &1 to &2:&3:next'
+notice that you can use : to separate statements.
+you would use this alias like
+jfor(0,20,print j;;)
+output:
+0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
 
 
