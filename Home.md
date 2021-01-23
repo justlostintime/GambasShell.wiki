@@ -57,7 +57,7 @@ Optionally the  fortune app.  The onstart() default startup will try to run itâ€
 
 Add Repositories for ubuntu/debian  based distros to install Gambas3 repository.
 
-	sudo add-apt-repository -y ppa:gambas-team/gambas3 && sudo apt-get update
+	sudo add-apt-repository ppa:gambas-team/gambas-daily &&apt-get update
 
 Install shared memory library. These are available from this git repository. download and change to the directory containing the installation packages.
 
