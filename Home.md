@@ -10,7 +10,7 @@
 One of it's extended features is the ability to share data between running processes and to store the state and environment between invocations.
 Interactively function can be created and tested individually. And later compiled into a single Gambas script.
 
-Gsh required Gambas version >= 3.15.2 stable be installed as it’s base Gambas release.
+Gsh required Gambas version >= 3.15.3 stable be installed as it’s base Gambas release.
 
 Some of the differences are that redirection is to and from Global variable or functions as well as files. These variable work through an in memory database. Global variables  may be loaded and saved to from files. The functions may open and feed data from a file for example.
 
@@ -27,19 +27,19 @@ The development of this shell started as a test program and fun project for the 
 
 Gsh has the a few important requirements.
 
-Gambas3 version 3.15.2 or greater.
+Gambas3 version 3.15.3 or greater.
 
 Gambas3  and C libraries
 
 Gambas3 libs:
 	
-- gambas3-runtime			>= 3.15.2 
-- gambas3-scripter			>= 3.15.2
-- gambas3-dev				>= 3.15.2
-- gambas3-gb-signal			>= 3.15.2
-- gambas3-gb-pcre			>= 3.15.2
-- gambas3-gb-eval-highlight	        >= 3.15.2
-- gambas3-gb-args			>= 3.15.2
+- gambas3-runtime			>= 3.15.3 
+- gambas3-scripter			>= 3.15.3
+- gambas3-dev				>= 3.15.3
+- gambas3-gb-signal			>= 3.15.3
+- gambas3-gb-pcre			>= 3.15.3
+- gambas3-gb-eval-highlight	        >= 3.15.3
+- gambas3-gb-args			>= 3.15.3
 
 C Libs:
 
