@@ -1,5 +1,8 @@
 ## Tips And Tricks
 
+### Using : as a separator in a command line
+Since : is a separator for statements if used in a filename or other reason you need to escape it using \:
+
 ### Correcting Block after entering and error or Just changing block
 ```
 Example:
