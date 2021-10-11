@@ -67,9 +67,9 @@ Install shared memory library. These are available from this git repository. dow
 
 Install Gambas shell gsh.
 
-        sudo apt install ./gsh_1.2.80-0ubuntu5_all.deb
+        sudo apt install ./gsh_1.3.1-0ubuntu18_all.deb(or what ever latest version is)
       or
-        dpkg -- force-all -i gsh_1.2.80-0ubuntu5_all.deb : if you need to force the install
+        dpkg -- force-all -i gsh_1.1-0ubuntu18_all.deb : if you need to force the install
 
 Making gsh your default shell:
 
