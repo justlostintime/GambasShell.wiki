@@ -1,3 +1,11 @@
+## Statement Seperator changed 
+Statement seperators have changed from : to :; as gambas now supports 
+name spaces which use the : to separate namespace from contained variables.
+
+## Change in Linux cli variable passing
+$[GambasVarName] - pass a gambas variable to the CLI
+$GshVariableName - pass gambas shell variable to the CLI
+
 ## Parameterized Alias format changed
 ```
 defined as :
