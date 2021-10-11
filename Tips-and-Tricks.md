@@ -40,12 +40,13 @@ Without any parameters
 ...
 
 ## Inserting Gambas variable values into a Linux CLI command
+...
+
 $[gambasVariablename]  Inserts a Gambas variable into the cli command line
 $ShellGlobalVariable   Inserts a Gsh global variable into the cli command line
 ...
 
 Example:
-
 for i as integer = 0 to 10
   $a = i
   dim a as integer = i
