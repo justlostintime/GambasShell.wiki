@@ -76,3 +76,13 @@ Then you can remove each from memory using vardel
 vardel xx
 Variables are not loaded by reference you need to explicitly load them from storage.
 ```
+## Inserting Gambas variable values into a Linux CLI command
+$[gambasVariablename]  Inserts a Gambas variable into the cli command line
+$ShellGlobalVariable   Inserts a Gsh global variable into the cli command line
+### Example
+for i as integer = 0 to 10
+  $a = i
+  dim a as integer = i
+  echo This is the Gambas Variable $[a] and this is the gsh variable $a
+next
+...
