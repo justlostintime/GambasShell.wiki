@@ -1,18 +1,23 @@
-<div title="header">
+ Gambas Shell - Interactive Gambas Programming     @page { size: 8.5in 11in; margin-right: 0.78in; margin-top: 0.79in; margin-bottom: 0.79in } p { margin-bottom: 0in; direction: ltr; color: #000000; line-height: 100%; orphans: 2; widows: 2; background: transparent } p.western { font-family: "Liberation Serif", "Times New Roman", serif; font-size: 12pt; so-language: en-US } p.cjk { font-family: "Noto Sans CJK SC"; font-size: 12pt; so-language: zh-CN } p.ctl { font-family: "Lohit Devanagari"; font-size: 12pt; so-language: hi-IN } h1 { margin-bottom: 0.08in; direction: ltr; color: #000000; orphans: 2; widows: 2; background: transparent; page-break-after: avoid } h1.western { font-family: "Liberation Sans", "Arial", sans-serif; font-size: 18pt; so-language: en-US; font-weight: bold } h1.cjk { font-family: "Noto Sans CJK SC"; font-size: 18pt; so-language: zh-CN; font-weight: bold } h1.ctl { font-family: "Lohit Devanagari"; font-size: 18pt; so-language: hi-IN; font-weight: bold } h2 { margin-top: 0.14in; margin-bottom: 0.08in; direction: ltr; color: #000000; orphans: 2; widows: 2; background: transparent; page-break-after: avoid } h2.western { font-family: "Liberation Sans", "Arial", sans-serif; font-size: 16pt; so-language: en-US; font-weight: bold } h2.cjk { font-family: "Noto Sans CJK SC"; font-size: 16pt; so-language: zh-CN; font-weight: bold } h2.ctl { font-family: "Lohit Devanagari"; font-size: 16pt; so-language: hi-IN; font-weight: bold } h3 { margin-top: 0.1in; margin-bottom: 0.08in; direction: ltr; color: #000000; orphans: 2; widows: 2; background: transparent; page-break-after: avoid } h3.western { font-family: "Liberation Sans", "Arial", sans-serif; font-size: 14pt; so-language: en-US; font-weight: bold } h3.cjk { font-family: "Noto Sans CJK SC"; font-size: 14pt; so-language: zh-CN; font-weight: bold } h3.ctl { font-family: "Lohit Devanagari"; font-size: 14pt; so-language: hi-IN; font-weight: bold } h4 { margin-top: 0.08in; margin-bottom: 0.08in; direction: ltr; color: #000000; orphans: 2; widows: 2; background: transparent; page-break-after: avoid } h4.western { font-family: "Liberation Sans", "Arial", sans-serif; font-size: 13pt; so-language: en-US; font-style: italic; font-weight: bold } h4.cjk { font-family: "Noto Sans CJK SC"; font-size: 13pt; so-language: zh-CN; font-style: italic; font-weight: bold } h4.ctl { font-family: "Lohit Devanagari"; font-size: 13pt; so-language: hi-IN; font-style: italic; font-weight: bold } h5 { margin-top: 0.08in; margin-bottom: 0.04in; direction: ltr; color: #000000; orphans: 2; widows: 2; background: transparent; page-break-after: avoid } h5.western { font-family: "Liberation Sans", "Arial", sans-serif; font-size: 12pt; so-language: en-US; font-weight: bold } h5.cjk { font-family: "Noto Sans CJK SC"; font-size: 12pt; so-language: zh-CN; font-weight: bold } h5.ctl { font-family: "Lohit Devanagari"; font-size: 12pt; so-language: hi-IN; font-weight: bold } h6 { margin-top: 0.04in; margin-bottom: 0.04in; direction: ltr; color: #000000; orphans: 2; widows: 2; background: transparent; page-break-after: avoid } h6.western { font-family: "Liberation Sans", "Arial", sans-serif; font-size: 12pt; so-language: en-US; font-style: italic; font-weight: bold } h6.cjk { font-family: "Noto Sans CJK SC"; font-size: 12pt; so-language: zh-CN; font-style: italic; font-weight: bold } h6.ctl { font-family: "Lohit Devanagari"; font-size: 12pt; so-language: hi-IN; font-style: italic; font-weight: bold } a:link { color: #000080; so-language: zxx; text-decoration: underline } a:visited { color: #800000; so-language: zxx; text-decoration: underline } 
 
-Gambas Shell V1.2
+Gambas Shell V1.3
 
-</div>
+  
+  
 
-<font face="Liberation Sans, Arial, sans-serif"><font size="4" style="font-size: 16pt">**Gambas Shell gsh**</font></font>
+  
+  
 
-<font face="Liberation Sans, Arial, sans-serif"><font size="4" style="font-size: 16pt">**Version 1.2**</font></font>
+  
+  
 
-<font face="Liberation Sans, Arial, sans-serif"><font size="4" style="font-size: 16pt">**May 2020**</font></font>
+**Gambas Shell gsh**
 
-<font face="Liberation Sans, Arial, sans-serif"><font size="4" style="font-size: 16pt">**Gambas Shell - gsh - 1.2 - Table of Contents**</font></font>
+**Version 1.3**
 
-<div id="Table of Contents1" dir="ltr">
+**October 2021**
+
+**Gambas Shell - gsh - 1.3 - Table of Contents**
 
 [Introduction 6](#__RefHeading___Toc209_2876409098)
 
@@ -24,323 +29,353 @@ Gambas Shell V1.2
 
 [Getting Started 10](#__RefHeading___Toc215_2876409098)
 
-[Getting Help Interactively for gsh 11](#__RefHeading___Toc217_2876409098)
+[Help System - Gambas/Gsh/Linux CLI combined 12](#__RefHeading___Toc217_2876409098)
 
-[Overview of Interactive and Script Syntax 12](#__RefHeading___Toc220_2876409098)
+[Example Help session 12](#__RefHeading___Toc216_297940400)
 
-[gsh Command Line Parameters 14](#__RefHeading___Toc222_2876409098)
+[Documenting Built-Ins/Subs/Plugins 14](#__RefHeading___Toc167_297940400)
 
-[Keyboard Input and Configuration 15](#__RefHeading___Toc226_2829647683)
+[Overview of Interactive and Script Syntax 15](#__RefHeading___Toc220_2876409098)
 
-[Current working directory 15](#__RefHeading___Toc228_2829647683)
+[gsh Command Line Parameters 17](#__RefHeading___Toc222_2876409098)
 
-[File and path name expansion for Linux Cli commands 15](#__RefHeading___Toc230_2829647683)
+[Keyboard Input and Configuration 18](#__RefHeading___Toc226_2829647683)
 
-[First Scripts: Examples 16](#__RefHeading___Toc332_2876409098)
+[Current Working Directory 18](#__RefHeading___Toc228_2829647683)
 
-[Let’s Print “hello world” 16](#__RefHeading___Toc338_2876409098)
+[File and Path Name Expansion for Linux Cli Commands 18](#__RefHeading___Toc230_2829647683)
 
-[Let’s Print "hello world" Ten Times 16](#__RefHeading___Toc340_2876409098)
+[First Scripts: Examples 19](#__RefHeading___Toc332_2876409098)
 
-[Let’s Look at History 17](#__RefHeading___Toc342_2876409098)
+[Let’s Print "hello world" 19](#__RefHeading___Toc338_2876409098)
 
-[Let's Define a Function/Sub/Procedure 18](#__RefHeading___Toc344_2876409098)
+[Let’s Print "hello world" Five Time in Basic and Five Times with CLI 19](#__RefHeading___Toc17893_224947271)
 
-[Let's Write a Simple Gambas Short Program Interactively 18](#__RefHeading___Toc346_2876409098)
+[Let’s Look at History 20](#__RefHeading___Toc342_2876409098)
 
-[Let's Look at the edit Command 19](#__RefHeading___Toc348_2876409098)
+[Let's Define a Function/Sub/Procedure 21](#__RefHeading___Toc344_2876409098)
 
-[Summary of What We Learned So Far 20](#__RefHeading___Toc350_2876409098)
+[Let's Write a Simple Gambas Short Program Interactively 21](#__RefHeading___Toc346_2876409098)
 
-[Let's Look at the Shell Interface to Linux Commands 21](#__RefHeading___Toc352_2876409098)
+[Let's Look at the edit Command 22](#__RefHeading___Toc348_2876409098)
 
-[Let's Look at Aliases and Alias Substitution 22](#__RefHeading___Toc334_2876409098)
+[Summary of What We Learned So Far 23](#__RefHeading___Toc350_2876409098)
 
-[Let's Look at Global Variables 23](#__RefHeading___Toc356_2876409098)
+[Let's Look at the Shell Interface to Linux Commands 24](#__RefHeading___Toc352_2876409098)
 
-[Let's Look at Input and Output Redirection 24](#__RefHeading___Toc336_2876409098)
+[Let's Look at Aliases and Alias Substitution 25](#__RefHeading___Toc334_2876409098)
 
-[Let's Look at Pipes 26](#__RefHeading___Toc360_2876409098)
+[Let's Look at Global Variables 26](#__RefHeading___Toc356_2876409098)
 
-[Summary of | and |> output messaging 26](#__RefHeading___Toc22_820234672)
+[Let's Look at Input and Output Redirection 27](#__RefHeading___Toc336_2876409098)
 
-[Now let's look at using pipes to have multiple input streams to a single task! 26](#__RefHeading___Toc606_1004977946)
+[Let's Look at Pipes 29](#__RefHeading___Toc360_2876409098)
 
-[Summary of Pipes and Pipe Fitting or Tees as They Are Known in Some Shells 27](#__RefHeading___Toc26_820234672)
+[Summary of | and |> Output Messaging 29](#__RefHeading___Toc22_820234672)
 
-[Gambas Shell Reference 28](#__RefHeading___Toc29_820234672)
+[Now Let's Look at Using Pipes to Have Multiple Input Streams to a Single Task! 29](#__RefHeading___Toc606_1004977946)
 
-[How command classes and structures are handled 28](#__RefHeading___Toc232_2829647683)
+[Summary of Pipes and Pipe Fitting or Tees as They Are Known in Some Shells 30](#__RefHeading___Toc26_820234672)
 
-[gsh.image 28](#__RefHeading___Toc31_820234672)
+[Gambas Shell Reference 31](#__RefHeading___Toc29_820234672)
 
-[profile.gsh contains system wide definitions 28](#__RefHeading___Toc234_2829647683)
+[How Command Classes and Structures are Handled 31](#__RefHeading___Toc232_2829647683)
 
-[gsh.rc contains all user specific definitions 28](#__RefHeading___Toc236_2829647683)
+[gsh.image 31](#__RefHeading___Toc31_820234672)
 
-[onstartup() executed at start of interactive session 28](#__RefHeading___Toc35_820234672)
+[profile.gsh contains system wide definitions 31](#__RefHeading___Toc234_2829647683)
 
-[onexit() executed at end of interactive session 28](#__RefHeading___Toc134_2829647683)
+[gsh.rc contains all user specific definitions 31](#__RefHeading___Toc236_2829647683)
 
-[Global Variables 29](#__RefHeading___Toc37_820234672)
+[onstartup() executed at start of interactive session 31](#__RefHeading___Toc35_820234672)
 
-[$VarName = <value> 29](#__RefHeading___Toc39_820234672)
+[onexit() executed at end of interactive session 31](#__RefHeading___Toc134_2829647683)
 
-[$0 to $n gsh command line parameter 29](#__RefHeading___Toc105_222107296)
+[Shell Global Variables 32](#__RefHeading___Toc37_820234672)
 
-[$# gsh command line parameter count 29](#__RefHeading___Toc107_222107296)
+[$VarName = <value> 32](#__RefHeading___Toc39_820234672)
 
-[$result 29](#__RefHeading___Toc41_820234672)
+[$0 to $n gsh command line parameter 32](#__RefHeading___Toc105_222107296)
 
-[$trace 29](#__RefHeading___Toc43_820234672)
+[$# gsh command line parameter count 32](#__RefHeading___Toc107_222107296)
 
-[$prompt 29](#__RefHeading___Toc45_820234672)
+[$result 32](#__RefHeading___Toc41_820234672)
 
-[$editor 30](#__RefHeading___Toc47_820234672)
+[$trace Use the traceon or traceoff command to set this 32](#__RefHeading___Toc43_820234672)
 
-[$hexeditor 30](#__RefHeading___Toc49_820234672)
+[$prompt 32](#__RefHeading___Toc45_820234672)
 
-[$alias 30](#__RefHeading___Toc51_820234672)
+[$editor 33](#__RefHeading___Toc47_820234672)
 
-[$profile 30](#__RefHeading___Toc190_3705831925)
+[$hexeditor 33](#__RefHeading___Toc49_820234672)
 
-[$blockindent 30](#__RefHeading___Toc55_820234672)
+[$alias 33](#__RefHeading___Toc51_820234672)
 
-[$maxhistory 30](#__RefHeading___Toc57_820234672)
+[$profile 33](#__RefHeading___Toc190_3705831925)
 
-[$historycurrent 30](#__RefHeading___Toc59_820234672)
+[$blockindent 33](#__RefHeading___Toc55_820234672)
 
-[$history 30](#__RefHeading___Toc61_820234672)
+[$maxhistory 33](#__RefHeading___Toc57_820234672)
 
-[$pwd 30](#__RefHeading___Toc63_820234672)
+[$historycurrent 33](#__RefHeading___Toc59_820234672)
 
-[$env 30](#__RefHeading___Toc65_820234672)
+[$history 33](#__RefHeading___Toc61_820234672)
 
-[$helpdisplay 30](#__RefHeading___Toc67_820234672)
+[$pwd 33](#__RefHeading___Toc63_820234672)
 
-[$ 30](#__RefHeading___Toc608_1004977946)
+[$env 33](#__RefHeading___Toc65_820234672)
 
-[$UID 30](#__RefHeading___Toc610_1004977946)
+[$helpdisplay 33](#__RefHeading___Toc67_820234672)
 
-[$GID 30](#__RefHeading___Toc612_1004977946)
+[$$ 33](#__RefHeading___Toc608_1004977946)
 
-[Shell operators 31](#__RefHeading___Toc45_3411073610)
+[$UID 33](#__RefHeading___Toc610_1004977946)
 
-[! or | Direct the stdout from one task/process/function to another 31](#__RefHeading___Toc614_1004977946)
+[$GID 33](#__RefHeading___Toc612_1004977946)
 
-[Input Output Redirection targets 32](#__RefHeading___Toc156_2829647683)
+[Shell Operators 34](#__RefHeading___Toc45_3411073610)
 
-[Files: Files may be the source or destination of redirection. Specified as follows 32](#__RefHeading___Toc158_2829647683)
+[! or | Direct the stdout from one task/process/function to another 34](#__RefHeading___Toc614_1004977946)
 
-[Variables : Output or input may be send/recieved from/to any global variable 32](#__RefHeading___Toc160_2829647683)
+[Input Output Redirection Targets 35](#__RefHeading___Toc156_2829647683)
 
-[Functions: Output to any function who's parameter is a string 32](#__RefHeading___Toc162_2829647683)
+[Files: Files may be the source or destination of redirection. Specified as follows. 35](#__RefHeading___Toc158_2829647683)
 
-[Functions: Input from any function that returns a string 32](#__RefHeading___Toc164_2829647683)
+[Variables : Output or input may be sent/received from/to any global variable 35](#__RefHeading___Toc160_2829647683)
 
-[Constants: Any string or numeric constant or inline array of such types 32](#__RefHeading___Toc166_2829647683)
+[Functions: Output to any function who's parameter is a string 35](#__RefHeading___Toc162_2829647683)
 
-[< Redirect input from file/sub/variable 32](#__RefHeading___Toc49_3411073610)
+[Functions: Input from any function that returns a string 35](#__RefHeading___Toc164_2829647683)
 
-[> >> Redirect output to file/sub/variable 32](#__RefHeading___Toc51_3411073610)
+[Constants: Any string or numeric constant or inline array of such types 35](#__RefHeading___Toc166_2829647683)
 
-[&> &>> Redirect Error Output to file/sub/variable 32](#__RefHeading___Toc53_3411073610)
+[< Redirect input from file/sub/variable 35](#__RefHeading___Toc49_3411073610)
 
-[|< |> Pipe fitting output or input from multiple tasks/processes/functions 33](#__RefHeading___Toc55_3411073610)
+[\> >> Redirect output to file/sub/variable 35](#__RefHeading___Toc51_3411073610)
 
-[:> Store the return code from this process to a variable 33](#__RefHeading___Toc136_2829647683)
+[&> &>> Redirect Error Output to file/sub/variable 35](#__RefHeading___Toc53_3411073610)
 
-[HistoryEntryNumber! 33](#__RefHeading___Toc57_3411073610)
+[|< |> Pipe fitting output or input from multiple tasks/processes/functions 36](#__RefHeading___Toc55_3411073610)
 
-[[0]findpattern/replacepattern/ 33](#__RefHeading___Toc616_1004977946)
+[:> Store the return code from this process to a variable 36](#__RefHeading___Toc136_2829647683)
 
-["#{expression}" 34](#__RefHeading___Toc618_1004977946)
+[HistoryEntryNumber! 36](#__RefHeading___Toc57_3411073610)
 
-[? Same as print 34](#__RefHeading___Toc63_3411073610)
+[\[0\]findpattern/replacepattern/ 36](#__RefHeading___Toc616_1004977946)
 
-[& Start the command/function as a detached process 34](#__RefHeading___Toc65_3411073610)
+["#{expression}" 37](#__RefHeading___Toc618_1004977946)
 
-[Global Commands/Functions/Classes 35](#__RefHeading___Toc73_3411073610)
+[? Same as print 37](#__RefHeading___Toc63_3411073610)
 
-[get <Command> <Command> … <obsolete> 35](#__RefHeading___Toc75_3411073610)
+[& Start the command/function as a detached process 37](#__RefHeading___Toc65_3411073610)
 
-[edit class|function|variable 35](#__RefHeading___Toc77_3411073610)
+[:; Used to separate Gambas statements 37](#__RefHeading___Toc169_297940400)
 
-[run "Scriptname" 36](#__RefHeading___Toc624_1004977946)
+[$\[Var\],$gshVar Passes a Gambas variable into a Linux command (CLI) 37](#__RefHeading___Toc171_297940400)
 
-[quit 36](#__RefHeading___Toc103_2315703034)
+[Global Commands/Functions/Classes 38](#__RefHeading___Toc73_3411073610)
 
-[alias text substitution of values before evaluation 37](#__RefHeading___Toc296_3411073610)
+[get <Command> <Command> … This is now Mostly Obsolete 38](#__RefHeading___Toc75_3411073610)
 
-[compile <Output Script Name> 38](#__RefHeading___Toc298_3411073610)
+[edit \[class|function|variable\] 38](#__RefHeading___Toc77_3411073610)
 
-[@GlobalVariableName(don't include $) 39](#__RefHeading___Toc300_3411073610)
+[run \["Scriptname"\] 39](#__RefHeading___Toc624_1004977946)
 
-[Parameters $0-$n and $# 39](#__RefHeading___Toc87_3411073610)
+[Quit 39](#__RefHeading___Toc103_2315703034)
 
-[Sub/Function/Procedure and Class/Structures 39](#__RefHeading___Toc626_1004977946)
+[alias text substitution of values before evaluation 40](#__RefHeading___Toc296_3411073610)
 
-[{ } or Lambda … end 40](#__RefHeading___Toc105_2315703034)
+[compile or program <Output Script Name> 41](#__RefHeading___Toc298_3411073610)
 
-[Code Blocks Defined/Described 40](#__RefHeading___Toc620_1004977946)
+[@GlobalVariableName(don't include $) 42](#__RefHeading___Toc300_3411073610)
 
-[Commands – Plugins from subs/class/struct Directories 41](#__RefHeading___Toc93_3411073610)
+[Parameters $0-$n and $# 42](#__RefHeading___Toc87_3411073610)
 
-[cd directorypath - change the current working directory 41](#__RefHeading___Toc95_3411073610)
+[Sub/Function/Procedure and Class/Structures 42](#__RefHeading___Toc626_1004977946)
 
-[clear Clears the screen 41](#__RefHeading___Toc97_3411073610)
+[Code Blocks Defined/Described 43](#__RefHeading___Toc194_297940400)
 
-[clearclass Clears all classes and structures from the image 41](#__RefHeading___Toc238_2829647683)
+[{ ... } or Lambda … end or Begin … End 44](#__RefHeading___Toc105_2315703034)
 
-[clearhist Clears the history of entered commands 41](#__RefHeading___Toc99_3411073610)
+[Commands – Plugins from subs/class/struct Directories 45](#__RefHeading___Toc93_3411073610)
 
-[clearsubs Clears all subs/functions/procedures from the image 41](#__RefHeading___Toc240_2829647683)
+[cd directorypath - Change the current working directory 45](#__RefHeading___Toc95_3411073610)
 
-[compload Loads a gambas3 component into the image 41](#__RefHeading___Toc242_2829647683)
+[clear Clears the screen 45](#__RefHeading___Toc97_3411073610)
 
-[fprint Print to a file the content of arrays or collections 41](#__RefHeading___Toc101_3411073610)
+[clearclass Clears all classes and structures from the image 45](#__RefHeading___Toc238_2829647683)
 
-[getfile “FileName” Loads a binary copy of the file into a global variable 41](#__RefHeading___Toc103_3411073610)
+[clearhist Clears the history of entered commands 45](#__RefHeading___Toc99_3411073610)
 
-[hist <start at><number of entries> Print a list input lines to the stdout 41](#__RefHeading___Toc105_3411073610)
+[clearsubs Clears all subs/functions/procedures from the image 45](#__RefHeading___Toc240_2829647683)
 
-[hh Lists the last 10 history entries only 42](#__RefHeading___Toc168_2829647683)
+[compload Loads a gambas3 component into the image 45](#__RefHeading___Toc242_2829647683)
 
-[jobs < pid | ON |OFF > Prints a list of current background jobs 42](#__RefHeading___Toc622_1004977946)
+[fprint Prints to a file the content of arrays or collections 45](#__RefHeading___Toc101_3411073610)
 
-[lclass <GlobalClassname> - prints a list of global classes 42](#__RefHeading___Toc107_3411073610)
+[getfile “FileName” Loads a binary copy of the file into a global variable 45](#__RefHeading___Toc103_3411073610)
 
-[lenv prints the current environment for exec 42](#__RefHeading___Toc109_3411073610)
+[hist <start at><number of entries> Prints a list input lines to the stdout 45](#__RefHeading___Toc105_3411073610)
 
-[dbload <"ImageFileName"> Loads and uses a memory image from a file . 42](#__RefHeading___Toc192_3705831925)
+[hh Lists the last 10 history entries only 46](#__RefHeading___Toc168_2829647683)
 
-[dbsave <"ImageFileName"> - Save the current image to a file 42](#__RefHeading___Toc170_2829647683)
+[jobs < pid | ON |OFF > Prints a list of current background jobs 46](#__RefHeading___Toc622_1004977946)
 
-[lprint Print the content of arrays, collections, Object or Classes 43](#__RefHeading___Toc113_3411073610)
+[lclass <GlobalClassname> - Prints a list of global classes. 46](#__RefHeading___Toc107_3411073610)
 
-[fprint Print the content of arrays, collections, Object or Classes to a file 43](#__RefHeading___Toc172_2829647683)
+[lenv Prints the current environment for exec. 46](#__RefHeading___Toc109_3411073610)
 
-[lcompsub List all subs/functions compiled and loaded 43](#__RefHeading___Toc174_2829647683)
+[dbload <"ImageFileName"> Loads and uses a memory image from a file . 46](#__RefHeading___Toc192_3705831925)
 
-[lenv list the current environment 43](#__RefHeading___Toc176_2829647683)
+[dbsave <"ImageFileName"> - Saves the current image to a file. 46](#__RefHeading___Toc170_2829647683)
 
-[lnotify List the variables the current task is waiting to be notified on change 43](#__RefHeading___Toc178_2829647683)
+[lprint Prints the content of arrays, collections, Object or Classes 47](#__RefHeading___Toc113_3411073610)
 
-[lsclasses List all the classes in the current environment 43](#__RefHeading___Toc115_3411073610)
+[fprint Prints the content of arrays, collections, Object or Classes to a file 47](#__RefHeading___Toc172_2829647683)
 
-[lsubs <GlobalSubName> - prints a list of global functions, subs, procs 43](#__RefHeading___Toc117_3411073610)
+[lcompsub Lists all subs/functions compiled and loaded 47](#__RefHeading___Toc174_2829647683)
 
-[lvars <$GlobalVarName> - list all variables or specific variable with content 43](#__RefHeading___Toc119_3411073610)
+[lenv Lists the current environment 47](#__RefHeading___Toc176_2829647683)
 
-[readto(GlobalVar as string) For next command redirect output to variable 44](#__RefHeading___Toc123_3411073610)
+[lnotify Lists the variables the current task is waiting to be notified on change 47](#__RefHeading___Toc178_2829647683)
 
-[resetdefaults Reset the system variables to their default value 44](#__RefHeading___Toc125_3411073610)
+[lsclasses Lists all the classes in the current environment 47](#__RefHeading___Toc115_3411073610)
 
-[resetenv Reset the current image to default 44](#__RefHeading___Toc127_3411073610)
+[lsubs <GlobalSubName> - Prints a list of global functions, subs, procs 47](#__RefHeading___Toc117_3411073610)
 
-[savesubs save all or some of the subs in memory to the ~/vars/subs directory 44](#__RefHeading___Toc244_2829647683)
+[lvars <$GlobalVarName> - Lists all variables or specific variable with content 47](#__RefHeading___Toc119_3411073610)
 
-[saveclasses save all/some of the classes to ~/vars/class or ~/vars/struct directories 44](#__RefHeading___Toc246_2829647683)
+[readto(GlobalVar as string) For next command redirects output to variable 48](#__RefHeading___Toc123_3411073610)
 
-[traceoff Turns off shell command tracing 44](#__RefHeading___Toc131_3411073610)
+[resetdefaults Resets the system variables to their default value 48](#__RefHeading___Toc125_3411073610)
 
-[traceon Turns on shell command tracing 44](#__RefHeading___Toc133_3411073610)
+[resetenv Resets the current image to default 48](#__RefHeading___Toc127_3411073610)
 
-[vardel “$globalvar” - Delete a global variable/Sub/Class/Struct 44](#__RefHeading___Toc135_3411073610)
+[savesubs Saves all or some of the subs in memory to the ~/vars/subs directory. 48](#__RefHeading___Toc244_2829647683)
 
-[varread $GlobalVarName <"filename"> - read a global variable value from a file 45](#__RefHeading___Toc107_2315703034)
+[saveclasses Saves all/some of the classes to ~/vars/class or ~/vars/struct directories 48](#__RefHeading___Toc246_2829647683)
 
-[varrd read a list of global variables from their default filenames 45](#__RefHeading___Toc248_2829647683)
+[traceoff Turns off shell command tracing. 48](#__RefHeading___Toc131_3411073610)
 
-[varstat varname display<true|false> - displays info about a variable 45](#__RefHeading___Toc109_2315703034)
+[traceon Turns on shell command tracing. 48](#__RefHeading___Toc133_3411073610)
 
-[varwrite $GlobalVarName <"filename"> - write a global variable value to a file 45](#__RefHeading___Toc141_3411073610)
+[vardel “$globalvar” - Deletes a global variable/Sub/Class/Struct. 48](#__RefHeading___Toc135_3411073610)
 
-[varwr Writes a list of global variables to their default files names 45](#__RefHeading___Toc250_2829647683)
+[varread $GlobalVarName <"filename"> - Reads a global variable value from a file> .&& 49](#__RefHeading___Toc107_2315703034)
 
-[Job control 46](#__RefHeading___Toc188_2829647683)
+[varrd Reads a list of global variables from their default filenames. 49](#__RefHeading___Toc248_2829647683)
 
-[jobs on turns on the job control and recording 46](#__RefHeading___Toc252_2829647683)
+[varstat varname display<true|false> - Displays info about a variable. 49](#__RefHeading___Toc109_2315703034)
 
-[jobs off turn off the job control and recording 46](#__RefHeading___Toc254_2829647683)
+[varwrite $GlobalVarName <"filename"> - Writes a global variable value to a file. 49](#__RefHeading___Toc141_3411073610)
 
-[jobs pid Lists the current state of the job with pid(process id) 46](#__RefHeading___Toc256_2829647683)
+[varwr Writes a list of global variables to their default files names. 49](#__RefHeading___Toc250_2829647683)
 
-[jobs by its self lists all terminated, running, suspended background jobs. 46](#__RefHeading___Toc258_2829647683)
+[Job control 50](#__RefHeading___Toc188_2829647683)
 
-[Sample Functions for Pipe Fitting 47](#__RefHeading___Toc148_3673232024)
+[jobs on Turns on the job control and recording 50](#__RefHeading___Toc252_2829647683)
 
-[Sub filter() ' this is a simple filter to do upper to lower case 47](#__RefHeading___Toc306_3411073610)
+[jobs off Turns off the job control and recording 50](#__RefHeading___Toc254_2829647683)
 
-[Sub injector(num as integer) Simple Example of a Data Injector 47](#__RefHeading___Toc308_3411073610)
+[jobs pid Lists the current state of the job with pid(process id) 50](#__RefHeading___Toc256_2829647683)
 
-[Sub Sink() ' simple example of a data sink receiver 48](#__RefHeading___Toc310_3411073610)
+[jobs By its self lists all terminated, running, suspended background jobs. 50](#__RefHeading___Toc258_2829647683)
 
-[Sample Functions for Stream Redirection 49](#__RefHeading___Toc150_3673232024)
+[Sample Functions for Pipe Fitting 51](#__RefHeading___Toc148_3673232024)
 
-[Sub DataSink(Data as string) ‘ example output data redirection sink 49](#__RefHeading___Toc152_3673232024)
+[Sub filter() ' this is a simple filter to do upper to lower case 51](#__RefHeading___Toc306_3411073610)
 
-[Sub DataSource(filename as string) as string ‘ example input redirection source 49](#__RefHeading___Toc154_3673232024)
+[Sub injector(num as integer) Simple Example of a Data Injector 51](#__RefHeading___Toc308_3411073610)
 
-</div>
+[Sub Sink() ' simple example of a data sink receiver 52](#__RefHeading___Toc310_3411073610)
 
-# <a name="__RefHeading___Toc209_2876409098"></a>Introduction
+[Sample Functions for Stream Redirection 53](#__RefHeading___Toc150_3673232024)
 
-Gambas Shell(**gsh**) is a general purpose shell much like bash or sh which may be used for interactive terminal sessions or job control. The major difference is the use of complete Gambas3 Basic syntax with a few exceptions that were required to be somewhat Posix compliant. Its real power is the ability to share data between running processes and to store the state and environment between invocations. **gsh** really brings into line a complete development and support environment based upon the single syntax and code base of Gambas.
+[Sub DataSink(Data as string) ‘ example output data redirection sink 53](#__RefHeading___Toc152_3673232024)
 
-Interactively function can be created and tested individually, and later compiled into a single Gambas script.
+[Sub DataSource(filename as string) as string ‘ example input redirection source 53](#__RefHeading___Toc154_3673232024)
 
-**gsh** required Gambas 3.14.90-3.15 be installed as its base Gambas release.
+  
 
-It only <span style="font-weight: normal">uses</span> the GAMBAS3-RUNTIME, **gambas3-eval-highlight.** No graphic classes are used at all.
+Introduction
+============
 
-But these can be <span style="font-weight: normal">used</span> if wanted or needed.
+Gambas Shell(**gsh**) is a general purpose command line interpreter that executes commands entered from the standard input or from a file much like bash or sh. It can be used for interactive terminal sessions or job control. The major difference is in the use of the complete Gambas3 Basic syntax with a few exceptions that were required to try and to add some Posix compliance. One of the important features is the ability to share and synchronize data between running processes and to store the state and environment between invocations. **gsh** simplifies shell script development with the simple yet powerful and consistent syntax provided by the Gambas3 language.
 
-Some of the differences are that redirection is directed to and from global variable or functions. These variable work through an in-memory database. Global variables may be saved to and loaded from files. The functions may open and feed data from a file or to a file, for example.
+  
 
-The in-memory database is utilized throughout the shell to store persistent values and uses the dollar sign variable name($varname Case matters) notation throughout scripts and interactive sessions. This is important to understand as gsh compiles and executes blocks of code as they are completed from the command line or read from a script file. Only global variables persist between code blocks.
+**Gsh** is not a Posix compliant shell. Of course it can be used to run Posix compliant scripts through the command line. But natively gsh uses Gambs3 syntax and constructs.
 
-Code blocks are defined as any statement or statements containing Gambas syntax block as examples for-next, if-endif etc. A single line is also considered a complete code block for execution.
+  
 
-To allow programs to be entered for one time use lambda-end notation has been added to the valid syntax.
+For Gambas users - **gsh** required Gambas 3.15.2 or greater be installed as its base Gambas3 . **gsh** requires a few Gambas3 modules **gambas3-runtime**, **gambas3-scripter**, **gambas3-eval-highlight.**
 
-The remainder of this document attempts to describe the Gambas shell interface and general usage.
+  
 
-The development of this shell started as a test program and fun project for the in-memory database development and sort of just grew. I enjoy using it now in day-to-day operations at work and home. Enjoy!
+Some of the notable extensions to Gambas3 syntax is the linux cli app interface which, on top of the expected forms of redirection, allows data to be redirected to and from user defined Gambas3 variables and functions. Gambas -user -defined subroutines and functions may be the target of piped input or output.
 
-Gambas shell 1.2 currently only supports a subset of Gambas syntax, outside of functions.
+  
+
+An in-memory database is utilized throughout the shell to store persistent values and uses the dollar sign variable name($varname) notation throughout scripts and interactive sessions. This is important to understand as gsh compiles and executes blocks of code as they are completed from the command line or read from a gsh script file. Only global variables persist between code blocks.
+
+  
+
+Code blocks are defined as any statement or statements containing Gambas syntax blocks as examples for-next, if-endif etc. A single line is also considered a complete code block for execution.
+
+To allow more complex command sequences to be entered for one time, use lambda-end or Begin-end notation haswhich been added to the valid gsh script syntax t. This is explained in later chapters.
+
+  
+
+The remainder of this document attempts to describe the Gambas shell command line interface and general usage.
+
+  
+
+The development of this shell started as a test program and a fun project for the in-memory database development and sort of just grew. I enjoy using it now in day-to-day operations at work and home. Enjoy!
+
+  
+
+Gambas shell 1.31 now supports and extended set of Gambas3 syntax integrating the Linux CLI into the Scripting syntax.
+
+  
 
 You can find Gambas syntax at:
 
-<font color="#000080"><span lang="zxx"><u>[http://gambaswiki.org/wiki](http://gambaswiki.org/wiki)</u></span></font>
+  
 
-The shell extends this syntax with command extensions and interactive compilations.
+[http://gambaswiki.org/wiki](http://gambaswiki.org/wiki)
 
-# <a name="__RefHeading___Toc209_1961539047"></a>Requirements
+  
+
+The Shell extensions are explained in this document, but the reader is directed to the wiki for gambas3 syntax. But if the reader is familiar with good old Basic syntax then the usage should not be too difficult.
+
+Requirements
+============
 
 Gsh has a few important requirements.
 
-Gambas3 version 3.14.90 or greater
+Gambas3 version 3.15.2 or greater
 
-Gambas3 and C libraries
+Gambas3 Modules used:
 
-Gambas3 libs:
+\- gambas3-runtime >= 3.15.2
 
-- gambas3-runtime >= 3.14.90
+\- gambas3-scripter >= 3.15.2
 
-- gambas3-scripter >= 3.14.90
+\- gambas3-dev >= 3.15.2
 
-- gambas3-dev >= 3.14.90
+\- gambas3-gb-signal >= 3.15.2
 
-- gambas3-gb-signal >= 3.14.90
+\- gambas3-gb-pcre >= 3.15.2
 
-- gambas3-gb-pcre >= 3.14.90
+\- gambas3-gb-eval-highlight >= 3.15.2
 
-- gambas3-gb-eval-highlight >= 3.14.90
+\- gambas3-gb-args >= 3.15.2
 
-- gambas3-gb-args >= 3.14.90
+\- sharedmem
 
-C Libs
+C Libs used:
+
+  
 
 libreadline7 or greater version depending on your OS
 
@@ -350,99 +385,282 @@ Libc6 or greater
 
 Libpthread-2.27 or greater
 
-sharedmem Component, included in the data section of gsh project files
+  
 
-An installable version of gsh and sharedmem are included the data section of project file
+sharedmem Component
+
+  
 
 Optionally the fortune app can be installed as the onstart() default startup will try to run it….
 
-# <a name="__RefHeading___Toc125_3216797651"></a>Installation
+From here:
+
+sudo apt install fortune
+
+Installation
+============
 
 Sharedmem and gsh may be downloaded from
 
-<font color="#000080"><span lang="zxx"><u>[<span style="font-variant: normal"><font face="Ubuntu"><font size="2" style="font-size: 10pt"><span style="letter-spacing: normal"><span style="font-style: normal">**https://github.com/justlostintime/GambasShell**</span></span></font></font></span>](https://github.com/justlostintime/GambasShell)</u></span></font>
+  
 
-<font color="#000080"><span lang="zxx"><font color="#000000"><span style="text-decoration: none">The Gambas Shell wiki can be found at</span></font></span></font>
+[**https://github.com/justlostintime/GambasShell**](https://github.com/justlostintime/GambasShell)
 
-<font color="#000080"><span lang="zxx"><u>[<span style="font-variant: normal"><font color="#5565af"><font face="Ubuntu"><font size="2" style="font-size: 10pt"><span style="letter-spacing: normal"><span style="font-style: normal">**https://github.com/justlostintime/GambasShell/wiki**</span></span></font></font></font></span>](https://github.com/justlostintime/GambasShell/wiki)</u></span></font>
+Download the correct version for your distro.
+
+  
+
+The Gambas Shell wiki with documentation and details can be found at
+
+[**https://github.com/justlostintime/GambasShell/wiki**](https://github.com/justlostintime/GambasShell/wiki)
+
+  
 
 Add repositories.
 
-<font face="Ubuntu"><font size="2" style="font-size: 10pt">**sudo add-apt-repository -y ppa:gambas-team/gambas-daily && sudo apt-get update**</font></font>
+**sudo add-apt-repository -y ppa:gambas-team/gambas3 && sudo apt-get update**
 
-<font face="Ubuntu"><font size="2" style="font-size: 10pt">Install Gambas.</font></font>
+  
 
-<font face="Ubuntu"><font size="2" style="font-size: 10pt">**sudo apt install gambas3**</font></font>
+Install Gambas.
+
+**sudo apt install gambas3**
+
+  
+
+Change the directory to where you downloaded gsh/sharedmem to.
+
+  
 
 Install shared memory library.
 
-<font face="Ubuntu"><font size="2" style="font-size: 10pt">**gambas3-westwood-sharedmem_3.14.87-0ubuntu1_all.deb**</font></font>
+**sudo apt install ./gambas3-westwood-sharedmem\_3.15-0ubuntu38\_all.deb**
+
+  
 
 Install Gambas shell gsh.
 
-<font face="Ubuntu"><font size="2" style="font-size: 10pt">**gsh_1.2.30-0ubuntu1_all.deb**</font></font>
+**Sudo apt install ./gsh\_1.3.1-0ubuntu18\_all.deb(or most current from site)**
 
-Make shell available as a login shell.
+  
 
-**Add an entry to the /**_**etc/**_<span style="font-style: normal">**shells**</span>
+To make gsh shell available as a login shell.
 
-You must add the line
+**sudo vi /**_**etc/**_**shells**
+
+  
+
+You must append this line to the end of the file
 
 **/usr/bin/gsh**
 
-to the end of the etc/shells file to enable gsh as a login shell
+  
 
-<span style="font-weight: normal">Then you may change the user’s default shell in the</span> **passwd** <span style="font-weight: normal">file or through the tool provided by your distro. Most distros include the 'chsh' command so the following command line should work</span>
+Then you may change the user’s default shell in the **passwd** file or through the tool provided by your distro. Most distros include the 'chsh' command so the following command line should work
 
-<span style="font-weight: normal">sudo chsh -s /</span>_<span style="font-weight: normal">usr/</span>_<span style="font-style: normal"><span style="font-weight: normal">bin/gsh UserName</span></span>
+  
 
-# <a name="__RefHeading___Toc354_2876409098"></a>Quick Overview
+**sudo chsh -s /**_**usr/**_**bin/gsh UserName**
 
-### <a name="__RefHeading___Toc215_2876409098"></a>Getting Started
+  
 
-Download and install gsh. The project is available from the Gambas farm. The data section of the contains an install .deb and .rpm file to install both the gsh shell and sharedmem lib required to run the Gambas shell. Each should install the other requirements as dependencies.
+Quick Overview
+==============
 
-Once installed you may change your default shell in your login configuration file. After you play with gsh for a while and are happy with it.
+### Getting Started
 
-Gsh uses two directories, ~/vars where all the files are stored, and ~/bin where created scripts are stored by default. On first startup of the gsh it will create these directories if the don’t exist.
+Download and install gsh. The project is available from the GambasShell github repository . See previous section for instructions.
 
-A copy of the default profile called profile.gsh will be copied into the ~/vars directory and loaded into and executed by gsh. This file defines most of the shell builtin commands. These commands are loaded as plugins after being compiled.
+  
+
+Once installed you may change your default shell in your login configuration file. Do this only after you play with gsh for a while and are familiar with it’s interface and scripts.
+
+  
+
+Gsh uses two directories,: ~/vars where all the files are stored, and ~/bin where created/compiled Gambas3 executable scripts are stored by default. On first startup of the gsh it will create these directories if they don’t exist.
+
+  
+
+A copy of the default profile called profile.gsh will be copied into the ~/vars directory and loaded into and executed by gsh. This file defines most of the shell default aliases. Gsh loads internal commands on demand from /usr/share/gsh/subs. These commands are loaded as plugins after being compiled. The user can override these by creating a function of the same name in ~/vars/subs. Gsh searchs user then system directories for the commands.
+
+  
 
 Three files will be created by the startup. These are:
 
+  
+
 **~/vars/gsh.image** – this is the default image used by the shell and will be updated as variables , functions and classes are added, as well as when gsh exits. This is the environment used by gsh on all future startups. The state of all global objects are stored here.
 
-<span style="font-style: normal">**/dev/shm/UserNamegsh**</span> <span style="font-style: normal">– this is the storage are for the in memory database strings, arrays and objects</span>
+  
 
-<span style="font-style: normal">**/dev/shm/UserNamegshCol** </span><span style="font-style: normal">– this is the Index/Storage area used to store simple variables and storage pointers.</span>
+**/dev/shm/UserNamegsh** – this is the storage area for the in -memory database strings, arrays and objects.
 
-These files are shared by all instances of the gsh shell for a single user, and may be used to communicate between tasks. It is possible to specify different shared memory databases at gsh start.
+  
 
-<span style="font-style: normal">When the gsh shell enters interactive mode, the onstart() function is executed. Commands and variables may be set here that are required by interactive sessions. The default startup tries to run</span> <span style="font-style: normal">**fortune**</span><span style="font-style: normal">...lol</span>
+**/dev/shm/UserNamegshCol** – this is the Index/Storage area used to store simple variables and storage pointers.
 
-<span style="font-style: normal">The default onstart() function is defined in the profile.gsh script. Almost all editable functions and variables may be edited with the built in</span> <span style="font-style: normal">**edit**</span> <span style="font-style: normal">command.</span>
+  
 
-### <a name="__RefHeading___Toc217_2876409098"></a>Getting Help Interactively for gsh
+These files are shared by all instances of the gsh shell for a single user, and may be used to communicate between tasks. It is possible to specify a different shared memory databases at gsh start.
 
-**help** – basically this document and functions defined in **profile.gsh** command summary
+It is also possible to use a private instance of the in-memory database shared only by tasks started by the current gsh shell.
+
+  
+
+When the gsh shell enters interactive mode, the onstart() function is executed. Commands and variables may be set here that are required by interactive sessions. The default startup tries to run **fortune**...lol
+
+  
+
+The default onstart() function is defined in the ~/vars/subs/onstart script or defaults to the system copy.
+
+  
+
+When in interactive mode onexit() function is executed just before the shell exits. Cleanup and other user -defined commands may be placed here.
+
+  
+
+The default onexit() function is defined in the ~/vars/subs/onexit script or defaults to the system copy.
+
+  
+
+Almost all editable functions and variables may be edited with the built in **edit** command.
+
+  
+
+One of the most important commands is **lsubs,** which will lists the loaded plugins/command scripts and the version of that command being used – system/user/in-mem. The gsh image is saved and loaded at each gsh invocation. Variables and subs are not stored to individual files unless explicitly directed by the user, everything remains in the image only. Savesubs is used to save a function/sub to disk. On the other hand everything created in an image is persistent unless it is explicitly deleted. This is by default. It is possible to override this behavior by invoking the gsh with the single option. In this case the image only persists while being used and is gone when the process running gsh exits.
+
+###   
+  
+
+### Help System - Gambas/Gsh/Linux CLI combined
+
+  
+
+**help** – basically displays a summary of this document and function description from each of the gsh function containing descriptions, followed by all valid gambas searchable keywords.
 
 or
 
 **help** <command name> - command name will print a more detailed description
 
-of the external commands loaded from the **profile.gsh**
+of any gsh/gambas/linux cli function/variable/command.
 
-### <a name="__RefHeading___Toc220_2876409098"></a>Overview of Interactive and Script Syntax
+  
 
-You may use most Gambas language and variables definitions.
+Information is displayed like a Linux man page.
 
-Regular Gambas variables will not persist between command blocks. Only global variables will denoted with a starting $. Global variables are created and type set on first use and may not change type during their lifetime. Global variables may be removed using
+  
 
-**vardel $variablename**
+If more than one match is found the user is prompted to enter the number next to the correct selection.
 
-then reassigned if data type changes.
+###### Example Help session
 
-**gsh** compiles and runs code blocks as a Gambas scripts unless the function or command has been compiled and loaded as a plugin. This happens automatically the first time a function compiles without error.
+\> Help var
+
+Please select Choice using number  
+0) CVariant  
+1) Local Variable Declaration  
+2) VarPtr  
+3) Variable  
+4) Variable Declaration  
+5) Variant\[\]  
+6) lvars  
+7) runvar  
+8) vardel  
+9) varrd  
+10) varread  
+11) varstat  
+12) varwr  
+13) varwrite
+
+\> 2
+
+  
+
+Output is display as a full text screen as follows:
+
+_**Help result is output using cli command less in the same format as man pages:**_
+
+  
+
+NAME  
+VarPtr  
+Pointer = VarPtr ( Variable )  
+Returns a pointer that points at the Variable contents in memory.  
+\* Variable must be a local variable, or a global variable of the current class.  
+\* The datatype of the variable must be a number, a date, or a pointer.  
+\* It can be a string only for global variables. In that case, the returned pointer is not the address of the string contents, but the address of a pointer that point  
+s at the string contents.  
+Since 3.15  
+\* Variable can be a Variant too. But beware, the returned pointer is guaranteed to be valid until the datatype of the variant changes.  
+Use this function when an extern function argument is a pointer to a numeric variable. For example, int \*, or void \*\*.  
+Do not use it to deal with char \*\*, because the contents of a Gambas string variable is read-only.  
+  
+See also  
+\* External\_Function\_Management  
+  
+  
+  
+  
+
+### **Documenting Built-Ins/Subs/Plugins**
+
+The documentation for each built -in command and user function is located inside the script file for that function and uses the following syntax:
+
+  
+
+  
+
+myssub() ‘ This one line will be printed in the help summary list
+
+‘’function description,,,
+
+‘’ more Details
+
+…..
+
+end
+
+example:
+
+Sub jobs(Optional varname As String = "") As Boolean ' Job Control
+
+''jobs <pid|on|off> prints a list of current background jobs
+
+‘' Or turns job control ON or OFF
+
+''
+
+'' This lists all the jobs currently running for a user
+
+'' That is every instance of a task started by gsh for a user
+
+'' Default is all processes or provide a pid for specific task
+
+'' pid can equal ON for using job control
+
+'' or OFF (default) no job control
+
+'' job info can be accessed by Process
+
+'' using sharedmem\["pid.p\[processid\]"\] example sharedmem\["pid.p098765"\]
+
+### Overview of Interactive and Script Syntax
+
+All Gambas3 syntax and variable types are available with Linux cli extensions.
+
+  
+
+Regular Gambas variables will not persist between command blocks. Only global variables persist between blocks and are identified by a starting $. Global variables are created and data type is set by the value assigned to it. Data types may change dynamically during execution. There is one exception to this rule in the case where a process has asked to be notified of the change in value of a variable In this case the data type is fixed until the variable is deleted.
+
+To delete a global variable use:
+
+**vardel $variablename** , … , ...
+
+  
+
+**gsh** compiles and runs code blocks as a Gambas3 scripts unless the function or command has been compiled and loaded as a plugin. This happens automatically the first time a function compiles without error.
+
+  
 
 **USE**, **INCLUDE** and **EXTERN** may be used in each function definition. Unlike Gambas programs where they must be at the beginning of the file.
 
@@ -450,199 +668,270 @@ All Subs and Classes are automatically **PUBLIC** and defined as global.
 
 Example Sub or Command definition
 
-<font size="2" style="font-size: 10pt">**sub ex(parm1 as variant) as variant**</font>
+  
 
-<font size="2" style="font-size: 10pt">**USE gb.gui,mybiz.comp**</font>
+**sub ex(parm1 as variant) as variant**
 
-<font size="2" style="font-size: 10pt">**extern malloc(size as integer, count as integer) as pointer in "libc:6"**</font>
+**USE gb.gui,mybiz.comp**
 
-<font size="2" style="font-size: 10pt">**Include xxx**</font>
+**extern malloc(size as integer, count as integer) as pointer in "libc:6"**
 
-<font size="2" style="font-size: 10pt">**while x=yy**</font>
+**Include xxx**
 
-<font size="2" style="font-size: 10pt">**......**</font>
+**while x=yy**
 
-<font size="2" style="font-size: 10pt">**......**</font>
+**......**
 
-<font size="2" style="font-size: 10pt">**wend**</font>
+**......**
 
-<font size="2" style="font-size: 10pt">**end**</font>
+**wend**
+
+**end**
 
 **gsh** takes care of creating and compiling the Gambas script correctly.
 
-When a function or class compiles correctly, it is loaded into the shell as a plugin and may be directly executed from the command line in the context of the shell with access to all classes, etc. If changes are made to the function after the plugin is loaded then the plugin is ignored and the new version is executed as a script. Gambas can not unload a plugin so the changes are not internal to the shell until the next start of gsh.
+  
 
-You may use a lambda expression as the syntax of a single simple inline function. This allows the definition of local variables, etc within a script section. More on lambda later. Remember that script lines or blocks i.e. (such as **for-next** <span style="font-weight: normal">or</span> **while**<span style="font-weight: normal">-</span>**wend** structure or any Gambas language component with a **begin** – **end** structure) are executed as they are encountered in a script. They are each essentially treated as a separate module with a main function in Gambas terms.
+When a function or class compiles correctly, it is loaded into the shell as a plugin and may be directly executed from the command line in the context of the shell with access to all classes, etc. If changes are made to the function after the plugin is loaded then the plugin is ignored and the new version is executed as a script. Gambas can not unload a plugin so the changes are not internal to the shell until the next start of gsh. So if you change a builtin command, you must clearsubs exit gsh and restart gsh to have them run correctly in the context of the shell.
+
+  
+
+You may use a lambda expression as the syntax of a single simple multi line function. This allows the definition of local variables, etc within a script section. More on lambda later. Remember that script lines or blocks i.e. (such as **for-next** or **while**\-**wend** structure or any Gambas language component with a **begin** – **end** structure) are executed as they are encountered in a script. They are each essentially treated as a separate module with a main function in Gambas terms.
+
+  
 
 For example
 
-<font size="2" style="font-size: 10pt">**lambda**</font>
+  
 
-<font size="2" style="font-size: 10pt">**dim a as string**</font>
+**lambda ' or use keyword Begin**
 
-<font size="2" style="font-size: 10pt">**a = “hello world”**</font>
+**dim a as string**
 
-<font size="2" style="font-size: 10pt">**print a**</font>
+**a = "hello world"**
 
-<font size="2" style="font-size: 10pt">**end**</font>
+**print a**
 
-Gambas variable are not accessible outside of a block. The above lamda function may also be expressed using global variables as follows. But remember that global variables are just that, available to every copy of gsh running for the current user upon creation.
+**end**
 
-<font size="2" style="font-size: 10pt">**$a = "Hello World"**</font>
+  
 
-<font size="2" style="font-size: 10pt">**? $a**</font>
+Gambas variable are not accessible outside of a block. The above lambda function may also be expressed using global variables as follows. But remember that global variables are just that, available to every copy of gsh running for the current user upon creation.
+
+  
+
+**$a = "Hello World"**
+
+**? $a**
+
+  
 
 This may not seem clear but writing a script full of individual lines is not the most efficient thing in the world.
 
-For example, writing the following is quite inefficient because it executes each line as an individual block. "[" & editnum & "]" &
+  
 
-<font size="2" style="font-size: 10pt">**$a = 24**</font>
+For example, writing the following is quite inefficient because it executes each line as an individual block. Which translates to an individual gambas3 script for each line.
 
-<font size="2" style="font-size: 10pt">**print $a**</font>
+  
 
-<font size="2" style="font-size: 10pt">**$b = $a**</font>
+**$a = 24**
 
-<font size="2" style="font-size: 10pt">**print $b**</font>
+**print $a**
 
-<font size="3" style="font-size: 12pt">This is better written as one block of code as follows, since it is executed as a single block of code.</font>
+**$b = $a**
 
-<font size="2" style="font-size: 10pt">**lambda**</font>
+**print $b**
 
-<font size="2" style="font-size: 10pt">**$a = 24**</font>
+  
 
-<font size="2" style="font-size: 10pt">**print $a**</font>
+This is better written as one block of code as follows, since it is executed as a single block of code. And a single gambas3 script.
 
-<font size="2" style="font-size: 10pt">**$b = $a**</font>
+  
 
-<font size="2" style="font-size: 10pt">**print $b**</font>
+**Begin**
 
-<font size="2" style="font-size: 10pt">**end**</font>
+**$a = 24**
 
-### <a name="__RefHeading___Toc222_2876409098"></a>gsh Command Line Parameters
+**print $a**
 
---help Display the help pages
+**$b = $a**
 
--a --about Display information about gsh
+**print $b**
 
--C --cleanup Force the close of the in-memory database then reopen.
+**end**
 
--c --command Used by the remote ssh or other access for Posix compliance, not used in other  
+  
+
+### gsh Command Line Parameters
+
+\--help Display the help pages
+
+\-a --about Displays information about gsh
+
+\-C --cleanup Forces the close of the in-memory database then reopen.
+
+\-c --command Used by the remote ssh or other access for Posix compliance, not used in other  
 cases.
 
--d --service Run Shell as a service point
+\-d --service Runs Shell as a service point
 
--D --dictsize Define the size of the space reserved for the in memory database dictionary.
+\-D --dictsize Defines the size of the space reserved for the in memory database dictionary.
 
 The default size is 1.5m.
 
--f --from Execute the content of a global variable. The global variable may contain any **gsh**  
+\-f --from Executes the content of a global variable. The global variable may contain any **gsh**  
 script
 
--h --help Get this information
+\-h --help Gets this information
 
--i --image Load a specific image from an image file upon start. The Image can be viewed
+\-i --image Loads a specific image from an image file upon start. The Image can be viewed
 
 as the total environment. It is possible to have many project environments saved.
 
--M --memsize Defines the starting allocated variable memory size for in memory database.
+\-M --memsize Defines the starting allocated variable memory size for in memory database.
 
 Defaults to 4.5m.
 
--m --manual Print the detailed extended help information.
+\-m --manual Prints the detailed extended help information.
 
--n --noload Do Not load the image, Its already loaded. This is used mainly if
+\-n --noload Does Not load the image, Its already loaded. This is used mainly if
 
 you are not using the default image. Mostly gsh will detect if the
 
 image is already loaded.
 
--r --runline Execute the following command line
+\-r --runline Executes the following command line.
 
--s --shmname The name of the in memory database to use. Defaults to username
+\-s --shmname The name of the in memory database to use. Defaults to username.
 
-Two in memory files are created, data segment and Index/Collection segment
+Two in -memory files are created, data segment and Index/Collection segment
 
--S --single Do Not Use Shared Memory, Only Shared with tasks/threads
+\-S --single Do Not Use Shared Memory, Only Shared with tasks/threads.
 
--t --trace Turn on tracing in scripts
+\-t --trace Turns on tracing in scripts.
 
--V --version Display the version number
+\-V --version Displays the version number.
 
--v --version Display the version information as gsh starts
+\-v --version Displays the version information as gsh starts.
 
-# <a name="__RefHeading___Toc226_2829647683"></a>Keyboard Input and Configuration
+  
 
-<span style="font-style: normal"><span style="font-weight: normal">gsh</span></span> uses the C readline function, and it is very configurable. For details on keyboard support and configuration, please see
+  
 
-<font color="#000080"><span lang="zxx"><u>[http://man7.org/linux/man-pages/man3/readline.3.html](http://man7.org/linux/man-pages/man3/readline.3.html)</u></span></font>
+Keyboard Input and Configuration
+================================
+
+gsh uses the C readline and history functions, and it is very configurable. For details on keyboard support and configuration, please see
+
+  
+[http://man7.org/linux/man-pages/man3/readline.3.html](http://man7.org/linux/man-pages/man3/readline.3.html)
+
+  
+
+  
 
 The readline7 or greater package must be installed for gsh to work correctly.
 
-The shell will run with readline 5 library but it does not pass the signals to the shell program. This causes the about ctrl-c to fail and other control seq to fail as well.
+The shell will run with readline 5 library but it does not pass the signals to the shell program. This causes the about ctrl-c to fail and other control sequences to fail as well.
 
-# <a name="__RefHeading___Toc228_2829647683"></a>Current working directory
+Current Working Directory
+=========================
 
 gsh manages the current working directory for the shell environment. The processes current working directory is set after each command execution. The env variable PWD and the global variable $pwd are set after each function to the current processes working directory.
 
 Some cli functions use the env variable PWD others use the process cwd current working directory. The shell attempts to keep both in sync.
 
+  
+
 Linux process table contains an inode reference to the current working directory. The shell keeps this in sync with the PWD environment variable.
 
-# <a name="__RefHeading___Toc230_2829647683"></a>File and path name expansion for Linux Cli commands
+File and Path Name Expansion for Linux Cli Commands
+===================================================
 
-The shell uses the glob library call to create all file expansion lists. It then takes the paths returned and turns them into absolute paths before passing them to and CLI or internal function running as a task.
+The shell uses the glob library call to create all file expansion lists. It then takes the paths returned and turns them into absolute paths before passing them to a CLI or internal function running as a task.
 
-For example : ls /*/*/gsh/subs would be expanded by the shell to _'/usr/share/gsh/subs' before being passed to ls._
+For example : ls /\*/\*/gsh/subs would be expanded by the shell to _'/usr/share/gsh/subs' before being passed to ls._
 
-_Another example would be to echo /*. this would echo a directory listing of the root directory_
+_Another example would be to echo /\*. this would echo a directory listing of the root directory_
 
-_echo /*_
+_echo /\*_
 
 _outputs:_
 
 _/bin/ /boot/ /cdrom/ /core /dev/ /etc/ /home/ /initrd.img /initrd.img.old /lib/ /lib32/ /lib64/ /libx32/ /lost+found/ /media/ /mnt/ /oldhome/ /oldSrvToo/ /opt/ /proc/ /root/ /run/ /sbin/ /srv/ /srvToo/ /sys/ /tmp/ /usr/ /var/ /vmlinuz /vmlinuz.old_
 
-# <a name="__RefHeading___Toc332_2876409098"></a>First Scripts: Examples
+  
+
+_echo \*\*/\* would recurse through all directories if .globstar=true_
+
+_simple expansion is also supported_
+
+_echo $”0..100” will print 0 to 100_
+
+_touch $”tm{0..10}” will touch tm0 … tm10_
+
+First Scripts: Examples
+=======================
+
+  
 
 The following is a simple example script. It attempts to include most of the syntax elements and may be entered from the interactive terminal. Follow the examples by entering them into the interactive shell. As you progress, it is hoped you will get a reasonably good feel for the gsh scripts and implementation.
 
-### <a name="__RefHeading___Toc338_2876409098"></a>Let’s Print “hello world”
+### Let’s Print "hello world"
 
 **? "hello world" '**Gambas3 supports the use of ? to print a value. “Hello world” is displayed
 
+  
+
 We may also do the same thing using the Linux **echo** command.
+
+  
 
 Try the following as well.
 
+  
+
 **echo "hello world"**
 
-gsh allows the embedding of Linux commands into your script.
+  
 
-### <a name="__RefHeading___Toc340_2876409098"></a>Let’s Print "hello world" Ten Times
+Furthermore, gsh allows the embedding of Linux commands into your script. Here is an example of that.
+
+### Let’s Print "hello world" Five Time in Basic and Five Times with CLI
 
 **for I as integer = 0 to 5**
 
-**? "print hello world" ' internal Gambas print**
+**? "hello world" ' internal Gambas print**
 
 **echo "echo Hello World" ' print with shell command**
 
 **next**
 
-This will display “hello world” ten times, 5 times from each command. If you made a mistake you need to start again! No editing here! We will talk about editing in the next section.
+  
 
-Right now you can use the up and down arrow to move back and forth through the history and correct the error.
+This will display “hello world” ten times, 5 times from each command. If you made a mistake just type edit on the command line by it’s self and make your changes, save the file. The block will be executed as soon as you leave the editor. We will talk about editing in the next section.
+
+  
+
+Right now you can also use the up and down arrow to move back and forth through the history and correct the error.
 
 You may have noticed that the shell auto indents the code at the beginning of each block.
+
+  
 
 You will notice the ability to use both Linux commands and Gambas3 commands in the same script.
 
 This is one of the most important additions to the Gambas syntax.
 
+  
+
 It should be noted that, if you’re using a Linux command, it must be the first thing on the line.
 
-### <a name="__RefHeading___Toc342_2876409098"></a>Let’s Look at History
+### Let’s Look at History
 
 You may recall lines and execute them from history by using the <HistoryLinenumber!> expression.
+
+  
 
 Enter:
 
@@ -652,19 +941,27 @@ or
 
 **hh** ‘an alias which displays the last 10 entries
 
+  
+
 This will display a list of everything we have entered so far
+
+  
 
 Look at the listing and find the line containing the start of the **for** loop. The output should look something like this:
 
-**[ 2]for I as integer = 0 to 10**
+  
 
-**[ 3] ? "hello world"**
+**\[ 2\]for I as integer = 0 to 10**
 
-**[ 4] echo "echo hello world"**
+**\[ 3\] ? "hello world"**
 
-**[ 5] next**
+**\[ 4\] echo "echo hello world"**
 
-<span style="font-weight: normal">Now enter the history number containing the</span> **for** <span style="font-weight: normal">keyword followed by an !</span>
+**\[ 5\] next**
+
+  
+
+Now enter the history number containing the **for** keyword followed by an !
 
 **2!**
 
@@ -672,23 +969,33 @@ You should see "hello world" ten more times.
 
 If you made an error when entering you can use the edit history expression to change and rerun it.
 
+  
+
 Let’s change "hello world" to "goodbye world."
 
-**[3]hello/goodbye/** <span style="font-weight: normal">‘This will change the “hello” to “goodbye”, using regular expressions and syntax</span>
+  
 
-**hh** <span style="font-weight: normal">‘We can see the change.</span>
+**\[3\]hello/goodbye/** ‘This will change the “hello” to “goodbye”, using regular expressions and syntax
+
+**hh** ‘We can see the change.
+
+  
 
 Let’s run it again.
 
 **2!**
 
-<span style="font-weight: normal">It</span> <span style="font-weight: normal">prints "goodbye world" 5 times and "hello world" 5 times.</span>
+  
 
-### <a name="__RefHeading___Toc344_2876409098"></a>Let's Define a Function/Sub/Procedure
+It prints "goodbye world" 5 times and "hello world" 5 times.
+
+### Let's Define a Function/Sub/Procedure
 
 All functions/sub/procedures are public so don’t use public keyword.
 
 Type the following:
+
+  
 
 **Sub mytest(msg as string) as string**
 
@@ -696,34 +1003,63 @@ Type the following:
 
 **end**
 
+  
+
 Again you will notice that the shell auto indents as you’re typing the function.
 
 Don’t forget the end!
 
+  
+
 Let's run our new function.
+
+  
 
 **? mytest("this is a message")** ‘This will print the message in upper case to the console
 
-### <a name="__RefHeading___Toc346_2876409098"></a>Let's Write a Simple Gambas Short Program Interactively
+  
+
+  
+
+### Let's Write a Simple Gambas Short Program Interactively
 
 Improper script code:
+
+  
 
 **dim a as string = "this"** ‘This will run but variable ’a’ goes away as soon as the line executes.  
 ‘The line was executed immediately after the <Enter> was pressed.
 
 **? a** ‘This will print an error. It dumps the compiled script with an unknown variable error.
 
+  
+
 To clear the screen, enter
+
+  
 
 **clear** ‘This will clear the screen.
 
+  
+
 or
 
-**cls** ‘This is an alias to for “clear” to clear the screen
+  
 
-Lets use a lambda expression. You may use { and } rather than lambda but they are the same. It is possible to pass parameters into a lambda expression. Have a look at the lambda section of this document.
+**cls** ‘This is an alias to for “clear” to clear the screen.
 
-<u>**Using Lambda Using Braces**</u>**  
+  
+
+  
+
+  
+  
+
+Let’s use a lambda expression. You may use { and } rather than lambda but they are the same. It is possible to pass parameters into a lambda expression. Have a look at the lambda section of this document.
+
+  
+
+**Using Lambda Using Braces****  
 lambda {**
 
 **dim a as string = "this" dim a as string = "this"**
@@ -732,55 +1068,100 @@ lambda {**
 
 **end** }
 
+  
+
 This will print the value of ‘a’ correctly.
+
+  
 
 We can add a call to our mytest in the lambda function by editing it.
 
-### <a name="__RefHeading___Toc348_2876409098"></a>Let's Look at the edit Command
+### Let's Look at the edit Command
 
 **? $editor** ‘This prints the editor defined as the default text editor.
 
+  
+
 You can change it now changing by setting the global variable $editor to your favorite editor.
+
+  
 
 **$editor = "/bin/nano"** ‘ I am just setting it to the default again.
 
+  
+
 **edit lambda** ‘ This opens the editor, defaults to nano.
+
+  
 
 We can change the **? a** line to read **? mytest(a)**
 
+  
+
 Save the file and it will execute as soon as you save it. You may only edit the most recent lambda expression.
+
+  
 
 Let's change our mytest function to do something else.
 
+  
+
 **edit mytest**
+
+  
 
 Change the return line to ‘return upper(msg) & “one more”.’
 
+  
+
 Save it. It will compile but not run the function.
+
+  
 
 Enter:
 
 **? mytest("this")** ‘ You should see ‘**THIS one more**’ printed to the console.
 
-### <a name="__RefHeading___Toc350_2876409098"></a>Summary of What We Learned So Far
+  
+
+  
+
+### Summary of What We Learned So Far
 
 So far we have learned that subroutines, functions and procedures become global as soon as they are created and persist in the environment. These sub routines become immediately available to all other running gsh sessions upon creation.
 
-You can see what’s loaded by executing the “lsubs” command .
+  
+
+You can see what’s loaded by executing the “**lsubs”** command .
+
+  
 
 We have also learned that each script line is executed as soon as the section of code is completed. And we learned that the lambda expression allows us to group Gambas code into related block for execution.
 
-### <a name="__RefHeading___Toc352_2876409098"></a>Let's Look at the Shell Interface to Linux Commands
+  
 
-To run a Linux CLI command just enter it on the command line.
+###   
+  
+
+### Let's Look at the Shell Interface to Linux Commands
+
+  
+
+To run a Linux CLI command, just enter it on the command line.
 
 For example:
 
 **ls -l**
 
+  
+
 This will produce the usual directory listing.
 
+  
+
 **gsh** looks for executable in the following order:
+
+  
 
 Gambas keywords Execute the line as a Gambas program
 
@@ -788,25 +1169,48 @@ Shell global functions Execute the sub as a Gambas function.
 
 Linux Command Line programs Execute the external program.
 
+  
+
 If there is a keyword or function with the same name as a linux cli command then you can force the command to be evaluated as a linux cli by adding a ! to the beginning of the line.
 
+  
+
 For example:
+
+  
 
 chmode "filename" to "rw-rw-rw"
 
 chmod 777 filename
 
-Both have the same name but executing the second line will give you an error regarding ‘to’ being missing. So to execute the cli use ! As follows
+  
+
+Both have the same name but executing the second line will give you an error regarding ‘to’ being missing. So to execute the cli use ! Aas follows
+
+  
 
 !chmod 777 filename
 
+  
+
 This will execute as expected.
+
+  
 
 In most cases the **gsh** shell will make the correct choice. Passing parameters from Gambas variables to Linux commands is a little more complicated than just putting them onto the command line.
 
-### <a name="__RefHeading___Toc334_2876409098"></a>Let's Look at Aliases and Alias Substitution
+  
+
+###   
+  
+
+### Let's Look at Aliases and Alias Substitution
+
+  
 
 Alias substitution is performed on the line before being passed to the shell parser. “ls” has an alias defined in the profile.gsh file.
+
+  
 
 Let’s look at the aliases currently defined as default aliases in the profile.gsh file.
 
@@ -834,15 +1238,20 @@ We should see "hello world" printed. Now let's delete our alias.
 
 **alias hello=**
 
-This deleted the definition, we can list them again and see its gone.
+This deleted the definition,; we can list them again and see that it’s gone.
 
 **alias**
 
 Changing an alias is simple process of redefining it.
 
-### <a name="__RefHeading___Toc356_2876409098"></a>Let's Look at Global Variables
+  
 
-Global variables persist across command blocks, Restarting **gsh**, and are available to tasks and processes using the same in memory database. By default all invocation of **gsh** by a user accesses the same in memory database.
+###   
+  
+
+### Let's Look at Global Variables
+
+Global variables persist across command blocks, Rrestarting **gsh**, and are available to tasks and processes using the same in -memory database. By default all invocation of **gsh** by a user accesses the same in memory database.
 
 By convention a $ starts a global variable and is seen by the pre-processor and converted to a database access. So be careful how you use the $. Global data types are defined at creation according to the type of data assigned to them. This can not be changed after creation.
 
@@ -852,7 +1261,7 @@ Enter:
 
 **? $a '** This will print $a.
 
-**$a = 2** ' This will print and error about change type.
+**$a = 2** ' This will print and error message about change type.
 
 **vardel $a '** This will delete the variable.
 
@@ -860,19 +1269,32 @@ Enter:
 
 **? $a '** Prints 2.
 
-**vardel $a** ' Remove it again.
+**vardel $a** ' Removes it again.
 
-**$a = "This string" '** Define it as a string.
+**$a = "This string" '** Defines it as a string.
 
 **? mytest($a) '** Prints the string in upper case and ‘one more.’
 
+  
+
 And of course we can use
 
-env["myvalue"] = "this" ' This stores Linux environment values.
+  
 
-### <a name="__RefHeading___Toc336_2876409098"></a>Let's Look at Input and Output Redirection
+env\["myvalue"\] = "this" ' This stores Linux environment values.
+
+  
+
+###   
+  
+
+### Let's Look at Input and Output Redirection
+
+  
 
 There are several forms of output redirection.
+
+  
 
 This is how you direct the output of a linux cli command to a global variable.(stdout)
 
@@ -882,31 +1304,49 @@ Enter:
 
 **? $a** ‘ Displays the listing.
 
+  
+
 This is how you add the output from a cli command to the end of a global variable
 
 value (concatenated from stdout)
+
+  
 
 **ls >> $a**
 
 **? $a** ‘ Displays the listing twice.
 
+  
+
 This is how to pass data from a global variable into a linux cli command(stdin from $a).
 
 **cat < $a** ‘ Displays the listing again.
 
+  
+
 This is how you capture the error output from a linux cli command into a global variable(stderr).
+
+  
 
 **ls nnnnvvvv &> $b** ‘ $b now contains the error file not found.
 
 **? $b** ‘ Prints the error message.
 
+  
+
 This is how to redirect output from stderr to a variable(concatenated).
+
+  
 
 **ls nnnnvvvv &>> $b** ‘ $b now contains the error file not found.
 
 **? $b** ‘ Will display both errors.
 
+  
+
 Now let's define a data sink function to receive data.
+
+  
 
 **sub echodata(data as string)**
 
@@ -916,11 +1356,19 @@ Now let's define a data sink function to receive data.
 
 **end**
 
+  
+
 Let's use this to display the output from ls …, just a simple example.
+
+  
 
 **ls > echodata** ‘ You should see the listing output like normal.
 
+  
+
 Let's define a null output function.
+
+  
 
 **sub devnull(data as string)**
 
@@ -928,23 +1376,37 @@ Let's define a null output function.
 
 **end**
 
-**ls > devnull** ' this will do nothing and throw away the data
+**ls > devnull** ' tThis will do nothing and throw away the data
+
+  
 
 Let's define a data source function.
 
+  
+
 **sub datasource() as string**
 
-**return** **"this is the data to\noutput\nto\nthe\nterminal\n"**
+**return** **"this is the data to\\noutput\\nto\\nthe\\nterminal\\n"**
 
 **end**
 
-**cat < datasource '** <span style="font-weight: normal">This will print the datasource data to the terminal</span>
+  
+
+**cat < datasource '** This will print the data source data to the terminal
+
+  
 
 Let's use our functions to send and receive data thru cat.
 
-**cat < datasource > echodata** <span style="font-weight: normal">' this should display the source data to the terminal</span>
+  
+
+**cat < datasource > echodata** ' tThis should display the source data to the terminal
+
+  
 
 Let's define a filter function that changes data as it is passed through.
+
+  
 
 **sub filterdata(data as string) as string**
 
@@ -952,17 +1414,32 @@ Let's define a filter function that changes data as it is passed through.
 
 **end**
 
-**ls > filterdata ' this should display everything in upper case**
+**ls > filterdata '** tThis should display everything in upper case
+
+  
 
 Let's save the output to multiple variables.
 
-**ls > $a > $b >> $c '** <span style="font-weight: normal">this will place the data into all of the variables and add it to the last</span>
+  
 
-**? $a, $b, $c** <span style="font-weight: normal">' this should display the data three times</span>
+**ls > $a > $b >> $c '** tThis will place the data into all of the variables and add it to
+
+the last
+
+**? $a, $b, $c** ' tThis should display the data three times
+
+  
 
 Let's send multiple data sources to the command.
 
-**cat < $a <$b < $c < datasource '** <span style="font-weight: normal">again it should display the data three times, and our source</span>
+  
+
+**cat < $a <$b < $c < datasource '** aAgain it should display the data three times, and our source
+
+  
+
+  
+  
 
 Let's define a fileread function to source filedata.
 
@@ -976,47 +1453,73 @@ Let's define a fileread function to source filedata.
 
 **end**
 
-**cat > filterdata < filesource(user.home &/ "/vars/profile.gsh") '**<span style="font-weight: normal">displays file in uppercase</span>
+**cat > filterdata < filesource(user.home &/ "/vars/profile.gsh") '**displays file in uppercase
 
-### <a name="__RefHeading___Toc360_2876409098"></a>Let's Look at Pipes
+  
 
-Pipes allow data to be sent from process to process or many processes
+### Let's Look at Pipes
 
-Let's do a simple pipe USING | OR ! BOTH WORK HERE
+Pipes allow data to be sent from process to process or many processes.
 
-**ls | less** <span style="font-weight: normal">‘ We should see a list of files in less.</span>
+Let's do a simple pipe USING | OR ! BOTH WORK HERE.
+
+  
+
+**ls | less** ‘ We should see a list of files in less.
+
+  
 
 Now let's send the data to a number of process for examples output to cat and less at the same time
 
-**ls |> cat > $b | less** <span style="font-weight: normal">‘ We can look at data with less.</span>
+**ls |> cat > $b | less** ‘ We can look at data with less.
 
-**? $b** <span style="font-weight: normal">‘</span> **cat** <span style="font-weight: normal">outputs to $b this should print listing again.</span>
+**? $b** ‘ **cat** outputs to $b this should print listing again.
+
+  
 
 Let's add one more process and add our filter function we defined earlier.
 
-**ls |> cat > $b |> cat > filterdata | less** <span style="font-weight: normal">‘ You will notice that the listing in uppercase was displayed</span>
+  
 
-‘<span style="font-weight: normal">if you press the up arrow in less the uppercase data will disappear</span>
+**ls |> cat > $b |> cat > filterdata | less** ‘ You will notice that the listing in uppercase was displayed
 
-#### <a name="__RefHeading___Toc22_820234672"></a>Summary of | and |> output messaging
+‘if you press the up arrow in less the uppercase data will disappear
+
+  
+
+#### Summary of | and |> Output Messaging
 
 We see here that we can send data to the next task using a | or !. We have also seen that we can send the same data to multiple tasks at the same time for processing.
 
-##### <a name="__RefHeading___Toc606_1004977946"></a>Now let's look at using pipes to have multiple input streams to a single task!
+  
+
+##### Now Let's Look at Using Pipes to Have Multiple Input Streams to a Single Task!
+
+  
 
 Let's do a simple multi input stream
 
 **cat |< ls |< ls -l | sort** ‘ This should put out a sorted list of both **ls** commands.
 
+  
+
 We have seen how we can do pipe fitting with |> and |< to pipe multiple processes into a single process or pipe the output from to many process.
+
+  
 
 Let's try something more complex.
 
+  
+
 **ls -1 |> sort -r > $a | sort > $b '** This will create two sorted lists.
 
-**? $a;"\n";$b '** <span style="font-weight: normal">We should see the two list one reverse order.</span>
+**? $a;"\\n";$b '** We should see the two list one reverse order.
+
+  
 
 Let's define a gambas function as a filter, we will call it dog and make it bark!
+
+  
 
 **Sub dog()**
 
@@ -1036,39 +1539,56 @@ Let's define a gambas function as a filter, we will call it dog and make it bark
 
 **end**
 
-Don’t forget you can just edit it if there is an error with ‘edit dog.’
+  
+
+Don’t forget you can just edit it if there is an error with ‘**edit** dog.’
+
+  
 
 Let's try it out.
 
+  
+
 **ls -1 | dog |> sort -r > $a | sort > $b**
 
-**? $a;"\n";$b '**<span style="font-weight: normal">We should see the two lists, one in reverse order.</span>
+**? $a;"\\n";$b '**We should see the two lists, one in reverse order.
+
+  
 
 ‘Let's try to bark twice
 
 ls -1 | dog |> sort -r > $a | sort | dog > $b
 
-**? $a;"\n";$b '**<span style="font-weight: normal">We should see the two list one reverse order</span>
+**? $a;"\\n";$b '**We should see the two list one reverse order.
 
-'the second list will be bark bark
+'the second list will be bark bark.
 
-#### <a name="__RefHeading___Toc26_820234672"></a>Summary of Pipes and Pipe Fitting or Tees as They Are Known in Some Shells
+  
+
+#### Summary of Pipes and Pipe Fitting or Tees as They Are Known in Some Shells
 
 So we have looked at creating pipes with filters and tees.
 
+  
+
 It is very simple to write Gambas functions and mix them with existing Linux commands.
+
+  
 
 The |> and |< are unique to gsh and replace the tee used in other shells.
 
-# <a name="__RefHeading___Toc29_820234672"></a>Gambas Shell Reference
+Gambas Shell Reference
+======================
 
-## <a name="__RefHeading___Toc232_2829647683"></a>How command classes and structures are handled
+How Command Classes and Structures are Handled
+----------------------------------------------
 
-In gsh each system command, user function, classes and structures are stored in the ~/vars/subs or ~/vars/class or ~/vars/struct in the users directory, these will hold the users functions etc. If the user wishes to modify one of the system commands then a copy saved here will override the default system version. The system versions of sub/class/struct reside in the _'/usr/share/gsh/subs', '/usr/share/gsh/subs', '/usr/share/gsh/subs'directories_
+In gsh each system command, user function, classes and structure is stored in the ~/vars/subs or ~/vars/class or ~/vars/struct in the users’ directory; these will hold the users’ functions, etc. If the user wishes to modify one of the system commands then a copy saved here will override the default system version. The system versions of sub/class/struct reside in the _'/usr/share/gsh/subs', '/usr/share/gsh/subs', '/usr/share/gsh/subs'directories_
 
 _Upon first use or reference the subs/classes/struct are loaded and compiled into the shell name space._
 
-## <a name="__RefHeading___Toc31_820234672"></a>gsh.image
+gsh.image
+---------
 
 At startup **gsh** loads the environment from the default image ~/vars/gsh.image if it is exists.
 
@@ -1078,53 +1598,63 @@ The gsh.image file is created when ever the gsh shell exits or save is called wi
 
 The gsh.image and ~/vars directory will be created if they do not exist upon first startup of **gsh**.
 
-## <a name="__RefHeading___Toc234_2829647683"></a>profile.gsh contains system wide definitions
+profile.gsh contains system wide definitions
+--------------------------------------------
 
 This script is checked at each startiup and if it has changed then it is executed upon startup and may be edited. This file is the system wide default profile. A copy is made in ~/vars and you may change it at your own risk.
 
-## <a name="__RefHeading___Toc236_2829647683"></a>gsh.rc contains all user specific definitions
+gsh.rc contains all user specific definitions
+---------------------------------------------
 
-This is run at every startup and is the place to put anything needed by your private image during runtime. It will be loaded into the image when ever it changes. This file is found in the ~/vars directory
+This is run at every startup and is the place to put anything needed by your private image during run time. It will be loaded into the image when ever it changes. This file is found in the ~/vars directory.
 
-## <a name="__RefHeading___Toc35_820234672"></a>onstartup() executed at start of interactive session
+onstartup() executed at start of interactive session
+----------------------------------------------------
 
-This function is executed at the beginning of every interactive session. It is defined in the onstartup file found in the ~/vars/subs directory
+This function is executed at the beginning of every interactive session. It is defined in the onstartup file found in the ~/vars/subs directory.
 
-## <a name="__RefHeading___Toc134_2829647683"></a>onexit() executed at end of interactive session
+onexit() executed at end of interactive session
+-----------------------------------------------
 
-This function is executed at the end of every interactive session. It is defined in the onexit file found in the ~/vars/subs directory
+This function is executed at the end of every interactive session. It is defined in the onexit file found in the ~/vars/subs directory.
 
-## <a name="__RefHeading___Toc37_820234672"></a>Global Variables
+  
+  
 
-Global variables start with $ for example $history. Case matters
+------
 
-These variables are not dim'd. Data type is assigned at first.
+Shell Global Variables
+----------------------
 
-Use And the type may not change after the first assignment.
+Shell Global variables start with $, for example ,$history. Case insensitive.
 
-Global variables persist and are saved at the time of closing the **gsh** shell.
+These variables are not dim'd. Data type is assigned dynamically.
 
-Global variables may be used the same way regular variables are used except for iteration
+The type may not change if the variable is being watched for changes.
 
-not allowed: for $i = 0 to 100 .....
+Shell Global variables persist and are saved at the time of closing the **gsh** shell.
 
-Global variables can be referenced in any process or sub process of **gsh**. They are system wide.
+Shell Global variables may be used the same way regular variables are used except for iteration evaluation this is not allowed: for $i = 0 to 100 .....
 
-Remember to vardel("varname") at the end of a session if you don't want it to appear when you next start **gsh**.
+Shell Global variables can be referenced in any process or sub process of **gsh**.
 
-##### <a name="__RefHeading___Toc39_820234672"></a>$VarName = <value>
+They are system wide.
 
-Global Variables Definition, value defines the type and must not change after first use.
+Remember to vardel ("varname") at the end of a session if you don't want it to appear when you next start **gsh**.
 
-##### <a name="__RefHeading___Toc105_222107296"></a>$0 to $n gsh command line parameter
+##### $VarName = <value>
+
+Global Variables Definition, value may be any type, and is set dynamically upon assignment.
+
+##### $0 to $n gsh command line parameter
 
 Parameters passed on the command line of a **gsh** script.
 
-##### <a name="__RefHeading___Toc107_222107296"></a>$# gsh command line parameter count
+##### $# gsh command line parameter count
 
 This is the number of parameters passed to a script, including the script name.
 
-##### <a name="__RefHeading___Toc41_820234672"></a>$result
+##### $result
 
 This reserved variable will have the returned value after each builtin function is called.
 
@@ -1132,17 +1662,17 @@ This may be used by your functions to return values.
 
 Note, you must VarDel "$result" if you change the type away from string type.
 
-##### <a name="__RefHeading___Toc43_820234672"></a>$trace
+##### $trace Use the traceon or traceoff command to set this
 
 Turn on or off shell script tracing. Writes line to stderr as they are executed.
 
-This Is Global And will affect system wide scripts On the fly
+This is global and will affect system wide scripts, on the fly.
 
-$trace = true ' turns on tracing
+$trace = true ' turns on tracing.
 
-$trace = false ' turn off tracing this is the default
+$trace = false ' turn off tracing. This is the default.
 
-##### <a name="__RefHeading___Toc45_820234672"></a>$prompt
+##### $prompt
 
 The prompt, it is displays as 'print eval($prompt);;' so can be edited with any valid eval statement to change the prompt just 'edit $prompt'. The change is apparent when the editor closes.
 
@@ -1150,257 +1680,281 @@ Be warned if the expression fails the prompt will be reset to the default.
 
 The default prompt is -
 
-<font size="2" style="font-size: 10pt">"\x1b[31m"&user.name&"@"&system.host&":\x1b[32m]"&env["PWD"]&"$\x1b[0m]"&gsh.blockindent</font>
+"\\x1b\[31m"&user.name&"@"&system.host&":\\x1b\[32m\]"&env\["PWD"\]&"$\\x1b\[0m\]"&gsh.blockindent
 
-##### <a name="__RefHeading___Toc47_820234672"></a>$editor
+##### $editor
 
-This variable contains the name of the default text editor.
+This variable contains the name of the default text editor. (nano)
 
-##### <a name="__RefHeading___Toc49_820234672"></a>$hexeditor
+##### $hexeditor
 
-This variable contains the default binary editor for binary information.
+This variable contains the default binary editor for binary information.(hexedit)
 
-##### <a name="__RefHeading___Toc51_820234672"></a>$alias
+##### $alias
 
 The collection of aliases.
 
-##### <a name="__RefHeading___Toc190_3705831925"></a>$profile
+##### $profile
 
-1.  <font face="Liberation Sans, Arial, sans-serif"><font size="2" style="font-size: 10pt"><font color="#000000"><font face="Liberation Serif, Times New Roman, serif"><font size="3" style="font-size: 12pt"><span lang="en-US"><span style="font-weight: normal">Set to true or false . Indicates if profile should be reloaded on next start.</span></span></font></font></font></font></font>
+1.  Set to true or false . Indicates if profile should be reloaded on next start.
+    
 
 “True” means is loaded. “False” means to load/reload profile.gsh.
 
-##### <a name="__RefHeading___Toc55_820234672"></a>$blockindent
+##### $blockindent
 
 This is the characters used when indenting block levels during interactive sessions.
 
-set to “ “ 2 spaces by default
+Set to “ “ 2 spaces by default
 
-##### <a name="__RefHeading___Toc57_820234672"></a>$maxhistory
+##### $maxhistory
 
 Maximum line entries to be kept as history
 
-##### <a name="__RefHeading___Toc59_820234672"></a>$historycurrent
+##### $historycurrent
 
 The current history entry, never roles over. Use clearhist to reset history
 
-##### <a name="__RefHeading___Toc61_820234672"></a>$history
+##### $history
 
 This is the collection of lines entered.
 
-##### <a name="__RefHeading___Toc63_820234672"></a>$pwd
+##### $pwd
 
 Current working directory.
 
-##### <a name="__RefHeading___Toc65_820234672"></a>$env
+##### $env
 
 The environment that is passed to the Tasks and processes
 
-##### <a name="__RefHeading___Toc67_820234672"></a>$helpdisplay
+##### $helpdisplay
 
-This is the command used to display the help text information
+This is the command used to display the help text information(less -c)
 
-##### <a name="__RefHeading___Toc608_1004977946"></a>$$
+##### $$
 
 This will substitute the current pid onto a command line
 
-##### <a name="__RefHeading___Toc610_1004977946"></a>$UID
+##### $UID
 
 This will substitute the user id onto the command line
 
-##### <a name="__RefHeading___Toc612_1004977946"></a>$GID
+##### $GID
 
 This will substitute the Group id onto the command line
 
-## <a name="__RefHeading___Toc45_3411073610"></a>Shell operators
+  
 
-##### <a name="__RefHeading___Toc614_1004977946"></a>! or | Direct the stdout from one task/process/function to another
+  
+
+Shell Operators
+---------------
+
+##### ! or | Direct the stdout from one task/process/function to another
 
 Is used at the beginning of a line to define an external command or force a function to be executed as a process.
 
-In nany cases the shell will detect an external command but using ! forces it to execute as a command or functions as a command | may only be used between commands not at the beginning of a line.
+In many cases the shell will detect an external command but using ! forces it to execute as a command or functions as a command | may only be used between commands, not at the beginning of a line. chmod and chown are examples of Gambas and cli both having same name.
 
-For example '!ls or 'ls' to list a directory.
+For example, type '!ls or 'ls' to list a directory.
 
-<font size="2" style="font-size: 10pt">**!ls > $a**</font>
+**!ls > $a** or just **ls -1 > $a**
 
-<font size="2" style="font-size: 10pt">or just</font>
+Wthis will store the returned value into the global value $a, ; if a local variable is used it needs to be dim'd first and will only persist during the command execution.
 
-<font size="2" style="font-size: 10pt">**ls -1 > $a**</font>
+This may also be used to pipe stdout to stdin of the next command.
 
-Will store the returned value into the global value $a, if a local variable is used it needs to be dim'd first and will only persist during the command execution.
+**!cat < $f | cat | cat | cat > $r**
 
-This may also be used to pipe stdout to stdin of next command.
+This will send output from the first to the second command and so on. The ! is not needed for the first command as gsh checks the first symbol to see if it’s external so from
 
-<font size="2" style="font-size: 10pt">**!cat < $f ! cat ! cat ! cat > $r**</font>
+**cat < $f | cat | cat | cat > $r ' will also work.**
 
-<font size="2" style="font-size: 10pt"><span style="font-weight: normal">or</span></font>
+Any function that reads or writes to stdin stderr or std out may be used in the pipe strin
 
-<font size="2" style="font-size: 10pt">**!cat < $f | cat | cat | cat > $r**</font>
+_Examples_ see sample functions at end of help.
 
-This will send output from first to second command and so on. The ! is not needed for the first command as gsh checks the first symbol to see if its external so from
+**cat < $f | SampleFilter() < $f | tr \[a-z\] \[A-Z\] | SampleReceiever()**
 
-<font size="2" style="font-size: 10pt">**cat < $f | cat | cat | cat > $r ' will also work.**</font>
+In the above case SampleFilter gets input from $f and cat at the same time
 
-Any function that reads or writes to stdin stderr or std out may be used in the pipe string
+**!SampleInjector | cat > $r | tr \[a-z\]\[A-Z\] | SampleReceiever()**
 
-Examples see sample finction at end of help
+The ! before the function is required to force the line to be treated as a pipe fitting. wWithout it the shell will pass this line to the Gambas compiler directly. This causes the shell to create a task with this function as the source. Agiven anty function n the pipe will cause the creation of a process with the function as the main process.
 
-<font size="2" style="font-size: 10pt">**cat < $f | SampleFilter() < $f | tr [a-z] [A-Z] | SampleReciever()**</font>
+**cat < DataSource() | less**
 
-In the above case SampleFilter get input from $f and cat at the same time
+FA functions may be used as an input to a command/function as long as it returns a string.
 
-<font size="2" style="font-size: 10pt">**!SampleInjector | cat > $r | tr [a-z][A-Z] | SampleReciever()**</font>
+**sub Datasource() as string**
 
-The ! before the function is required to force the line to be treated as a pipe fitting without it the shell will pass this line to the Gambas compiler directly. This causes the shell to create a task with this function as the source. Ant function n the pipe wil cause the creation of a process with the function as the main process.
+**return "MsgHeader"&application.name**
 
-<font size="2" style="font-size: 10pt">**cat < DataSource() | less**</font>
+**end**
 
-Functions may be used as an input to a command/function as long as it returns a string
+**cat < "hello" > datasink | less**
 
-<font size="2" style="font-size: 10pt">**sub Datasource() as string**</font>
+The datasink function will be called each time data is available from **cat**.
 
-<font size="2" style="font-size: 10pt">**return "MsgHeader"&application.name**</font>
+The function must receive a string as it only inputs parameters.
 
-<font size="2" style="font-size: 10pt">**end**</font>
+**sub datasink(data as string)**
 
-<font size="2" style="font-size: 10pt">**cat < "hello" > datasink | less**</font>
+**...... ' process data**
 
-The datasink function will be called each time data is available from cat
+**end**
 
-The function must recieve a string as it only input parameter
+  
 
-<font size="2" style="font-size: 10pt">**sub datasink(data as string)**</font>
-
-<font size="2" style="font-size: 10pt">**...... ' process data**</font>
-
-<font size="2" style="font-size: 10pt">**end**</font>
-
-##### <a name="__RefHeading___Toc156_2829647683"></a>Input Output Redirection targets
+##### Input Output Redirection Targets
 
 There are four types of targets or sources for input and output redirection.
 
-###### <a name="__RefHeading___Toc158_2829647683"></a>Files: Files may be the source or destination of redirection. Specified as follows
+###### Files: Files may be the source or destination of redirection. Specified as follows.
 
-may start with ./ ~/ / followed by path and filename. Or just a filename from the current working directory. If the file name conflicts with a command or keywork then a @ may be placed in front of the filename.
+It may start with ./ ~/ / followed by path and filename. Or just a filename from the current working directory. If the file name conflicts with a command or keyworkd then a @ may be placed in front of the filename.
 
 Examples: ./thisfile or ~/thisfile or _/usr… or @filename or filename_
 
-Shell substitution such as ~/*/filename will be expanded as required
+Shell substitution such as ~/\*/filename will be expanded as required
 
-###### <a name="__RefHeading___Toc160_2829647683"></a>Variables : Output or input may be send/recieved from/to any global variable
+###### Variables : Output or input may be sent/received from/to any global variable
 
-###### <a name="__RefHeading___Toc162_2829647683"></a>Functions: Output to any function who's parameter is a string
+###### Functions: Output to any function who's parameter is a string
 
-###### <a name="__RefHeading___Toc164_2829647683"></a>Functions: Input from any function that returns a string
+###### Functions: Input from any function that returns a string
 
-###### <a name="__RefHeading___Toc166_2829647683"></a>Constants: Any string or numeric constant or inline array of such types
+###### Constants: Any string or numeric constant or inline array of such types
 
-##### <a name="__RefHeading___Toc49_3411073610"></a>< Redirect input from file/sub/variable
+  
+
+##### < Redirect input from file/sub/variable
 
 Direct content of global variable or source function into external command.
 
-It is allowed to send multiple Variable contents to a command
+It is allowed to send multiple variable contents to a command.
 
-You may also send variable input to a command in a pipe sequence
+You may also send variable input to a command in a pipe sequence.
 
 Example:
 
 **cat < $f <$t | cat < $r | cat > $b | cat > $s**
 
-##### <a name="__RefHeading___Toc51_3411073610"></a>> >> Redirect output to file/sub/variable
+##### \> >> Redirect output to file/sub/variable
 
-Direct Output from an external command to a global variable or sink function
+Direct Output from an external command to a global variable or sink function.
 
-It is allowed to write the output to multiple variables and also pipe to next external command
+It is allowed to write the output to multiple variables and also to pipe to the next external command.
 
 Example:
 
 **cat < $f < $t > $g > $d | cat < $u > $s | cat | cat > $z**
 
-**>>** appends to variable content or calls a sink function
+**\>>** Appends to variable content or calls a sink function.
 
-**>** clears variable first then sets content, or calls sink function
+**\> C**lears variable first then sets content, or calls a sink function.
 
-##### <a name="__RefHeading___Toc53_3411073610"></a>&> &>> Redirect Error Output to file/sub/variable
+##### &> &>> Redirect Error Output to file/sub/variable
 
-Direct stderr to a global variable. It is allowed to send it to many variables as needed
+Direct stderr? to a global variable. It is allowed to send it to many variables, as needed.
 
 Example:
 
 **cc "myprog.c" > $g &> MyFunc() &> $cerr &>> $cerrhist | cat | cat | cat > $z**
 
-**&>>** appends to Variable content, Also may send data to a sink function
+**&>>** Appends to Vvariable content, Also may send data to a sink function.
 
-**&>** clears variable first then sets value. Also may send data to a sink function
+**&>** Clears variable first then sets value. Also may send data to a sink function.
 
-##### <a name="__RefHeading___Toc55_3411073610"></a>|< |> Pipe fitting output or input from multiple tasks/processes/functions
+#####   
+  
 
-These allow more that one input/output function.task to feed a command or one command to feed many tasks like a tee in pipe fitting.
+##### |< |> Pipe fitting output or input from multiple tasks/processes/functions
+
+These allow more that one input/output function./task to feed a command or one command to feed many tasks like a tee in pipe fitting.
+
+  
 
 Example:
 
 **NetMonitor |< NetConnect1() |< NetConnect2() |> netforward() | cat >> $logger**
 
-In this example network traffic is received by NetMonitor from NetConnect 1 and 2, NetMonitor output goes to netforward and Cat and finally appended into $logger database entry.
+  
+
+In this example, network traffic is received by NetMonitor from NetConnect 1 and 2. NetMonitor output goes to netforward and Cat and finally appended into $logger database entry.
 
 **|<** send data to a process from a source function or another process
 
 **|>** send data from a process to a sink function or another process.
 
-##### <a name="__RefHeading___Toc136_2829647683"></a>:> Store the return code from this process to a variable
+  
 
-Assign the result code from the command or process to a variable
+##### :> Store the return code from this process to a variable
+
+Assign the result code from the command or process to a Gsh shell variable.
 
 Example:
 
 **ls xvxdfdr :> $s**
 
-ls outputs the message : directory xvxdfdr not found
+ls outputs the message : directory xvxdfdr not found.
 
 **print $s** outputs 2 which is from **ls**. It means not found.
 
-The 2 is the **ls** commands exit code equivalent to the Gambas quit(2)
+The 2 is the **ls** commands exit code equivalent to the Gambas quit(2).
 
-##### <a name="__RefHeading___Toc57_3411073610"></a>HistoryEntryNumber!
+  
+
+##### HistoryEntryNumber!
 
 Will re-execute the command from history for example :
 
 **3!**
 
-##### <a name="__RefHeading___Toc616_1004977946"></a>[0]findpattern/replacepattern/
+##### \[0\]findpattern/replacepattern/
 
-Edit the content of history lines using regular expression regex.replace()
+Edit the content of history lines using regular expression regex.replace().
 
-[historyEntryNumber] is the history entry number enclosed in []
+\[historyEntryNumber\] is the history entry number enclosed in \[\].
 
 findpattern is a regular expression to locate in the history entry.
 
-replacepatern is the text to use to replace the matching entry.
+replacepattern is the text to use to replace the matching entry.
 
-##### <a name="__RefHeading___Toc618_1004977946"></a>"#{expression}"
+  
 
-Evaluate the expression immediately and replace text with evaluated expression
+#####   
+  
 
-example:
+##### "#{expression}"
+
+Evaluate the expression immediately and replace text with evaluated expression.
+
+Example:
 
 **"#{'print'}" application.name; User.name**
+
+  
 
 This translates to and executes this line
 
 **print application.name; user.name**
 
+  
+
 Inside expressions use single quote ' instead of double quote ".
 
 This example will be evaluated to 'print application.name; "stuff"..'
 
-After the evaluation the line will be executed
+After the evaluation, the line will be executed.
+
+  
 
 Example using the default prompt:
 
-**print "#{quote(Sharedmem['$pwd']&' $'&sharedmem['$blockindent'])}"**
+**print "#{quote(Sharedmem\['$pwd'\]&' $'&sharedmem\['$blockindent'\])}"**
 
-Remember the evaluation is executed in this context, the line is executed in its own context.
+Remember the evaluation is executed in this context. The line is executed in its own context.
 
 This allows to pass values from this context to the next.
 
@@ -1410,111 +1964,157 @@ Example:
 
 **print application.name** ‘this will print "execgbs"
 
-They happen in different contexts, global variables span contexts
+They happen in different contexts. Global variables span contexts.
 
-##### <a name="__RefHeading___Toc63_3411073610"></a>? Same as print
+  
+
+##### ? Same as print
 
 At the beginning of a line will print what ever follows this is a standard Gambas notation.
 
 For example ? $a;$b,c,d -- will print the content of these variables
 
-##### <a name="__RefHeading___Toc65_3411073610"></a>& Start the command/function as a detached process
+  
+
+##### & Start the command/function as a detached process
 
 Place this after the last line of your command to execute the command as an independent process.
 
-## <a name="__RefHeading___Toc73_3411073610"></a>Global Commands/Functions/Classes
+##### :; Used to separate Gambas statements
 
-##### <a name="__RefHeading___Toc75_3411073610"></a>get <Command> <Command> … <obsolete>
+This is used to separate multiple statements on single line, changed from : as Gambas name spaces now use the : in their definition.
 
-List of additional commands to be loaded these are complete modules having many functions only the provided command name may be called from the command line.
+##### $\[Var\],$gshVar Passes a Gambas variable into a Linux command (CLI)
+
+This format is used to pass a Gambas block local variable into a Linux command.
+
+Example : $a = 4 :; For I as integer = 0 to 5 :; echo the variables are $\[i\] and $a :; next
+
+gsh global variables are passed simply as : $myvar
+
+Global Commands/Functions/Classes
+---------------------------------
+
+##### get <Command> <Command> … This is now Mostly Obsolete
+
+List of additional commands to be loaded. These are complete modules having many functions. Only the provided command name may be called from the command line.
 
 Command may be a file name or filename and path as a file "/usr/bin/mycommand" or CommandName which is loaded from ~/vars.
 
 The interface entry point is the function with the same name as command
 
+  
+
 **Commands and subroutines/classes and structures are loaded as they are referenced**
 
-**in a command line or script. Location ~/vars/subs, ~/vars/class,~/vars/struct**
+**in a command line or script. Location ~/vars/subs, ~/vars/class,~/vars/struct. So this is really no longer required. Except when pointing to non standard locations.**
 
-##### <a name="__RefHeading___Toc77_3411073610"></a>edit class|function|variable
+##### edit \[class|function|variable\]
 
-Edit or create a class,function,string or string[] variable for your environment starts the editor defined in the $editor global variable classes and functions become part of the image and are linked to commands as needed.
+Edit or create a class,function,string or string\[\] variable for your environment. Starts the editor defined in the $editor global variable classes and functions become part of the image and are linked to commands as needed.
+
+  
 
 $editor - holds the name of the text editor to be used for texted based editing.
 
 $hexeditor - holds the name of the editor to be used for binary type variables.
 
+  
+
 Examples:
 
-sub test() is defined then 'edit test' will allow you to change this function
+sub test() is defined then 'edit test' will allow you to change this function.
 
-class test2 is defined then 'edit test2' will allow you to change this
+class test2 is defined then 'edit test2' will allow you to change this.
 
-$h = ["ddd","dddd"] then edit this like 'edit $h'
+$h = \["ddd","dddd"\] then edit this like 'edit $h'
 
 $h = "djjdjdjddj" then edit this like 'edit $h' the shell knows the base type and will save it in the same form.
 
-$h = new byte[] when you edit $h then the hex editor will open with content
+$h = new byte\[\] when you edit $h then the hex editor will open with content
 
 Edit a collection of string values in the same way eg edit $history.
 
 Edit the system prompt edit $prompt.
 
+  
+
 You can create a new variable, class, or function
 
-enter edit newname
+Enter edit newname&&
 
-You will be prompted to create a variable,class or function
+You will be prompted to create a variable,class or function.
+
+  
 
 In summary you can edit just about everything!
 
-##### <a name="__RefHeading___Toc624_1004977946"></a>run "Scriptname"
+If entered without any parameters then it will open the last executed block of code.
+
+$execprog is a special case of file name and will open the last generated gambas script.
+
+##### run \["Scriptname"\]
 
 Execute an external gsh script immediately. Scripts should return information in global variables. This is a Gambas shell script not a Gambas script.
 
-##### <a name="__RefHeading___Toc103_2315703034"></a>quit
+If run is entered without any parameters then the last valid code block is executed. That is the last thing you ran will be run again. Be carefull not to run 'run this way, as an infinite loop will result...
+
+  
+
+##### Quit
 
 End of execution or close gsh session. Gsh shells/scripts return values in global variables.
 
-##### <a name="__RefHeading___Toc296_3411073610"></a>alias text substitution of values before evaluation
+#####   
+  
 
-Alias replace a command at run time with the alias and are defined much the same as posix shell. The input is scanned and matching entries are replaced by the alias. The process is repeated after each substitution until all aliases have been checked ensuring that each is only applied once to the line. Currently aliases don’t support parameter substitution(functions).
+##### alias text substitution of values before evaluation
+
+An alias replaces a command at run time with the alias and are defined much the same as posix shell. The input is scanned and matching entries are replaced by the alias. The process is repeated after each substitution until all aliases have been checked ensuring that each is only applied once to the line. Currently aliases don’t support parameter substitution(functions).
+
+  
 
 Alias function are created by creating a sub of the name of the command its replacing.
 
-Examples of aliases from the profile.gsh defaults directly imported from .profile
+  
 
-<font size="2" style="font-size: 10pt">alias fgrep='fgrep --color=auto'</font>
+Examples of aliases from the profile.gsh . Defaults are directly imported from .profile.
 
-<font size="2" style="font-size: 10pt">alias grep='grep --color=auto'</font>
+alias fgrep='fgrep --color=auto'
 
-<font size="2" style="font-size: 10pt">alias l='ls -CF'</font>
+alias grep='grep --color=auto'
 
-<font size="2" style="font-size: 10pt">alias la='ls -A'</font>
+alias l='ls -CF'
 
-<font size="2" style="font-size: 10pt">alias ll='ls -alF'</font>
+alias la='ls -A'
 
-<font size="2" style="font-size: 10pt">alias ls='ls --color=auto'</font>
+alias ll='ls -alF'
 
-<font size="2" style="font-size: 10pt">alias cls='clear'</font>
+alias ls='ls --color=auto'
 
-<font size="2" style="font-size: 10pt">alias home='cd ~'</font>
+alias cls='clear'
 
-<font size="2" style="font-size: 10pt">alias pkill='!kill' ← need to use this as KILL is a Gambas language keyword</font>
+alias home='cd ~'
 
-<font size="2" style="font-size: 10pt">alias ps='ps -u'</font>
+alias pkill='!kill' ← need to use this as KILL is a Gambas language keyword
 
-<font size="2" style="font-size: 10pt">alias update='run "profile.gsh"'</font>
+alias ps='ps -al'
 
-<font size="2" style="font-size: 10pt">alias hh='hist -10'</font>
+alias update='run "profile.gsh"'
 
-<font size="2" style="font-size: 10pt">alias path='? env["PATH"]'</font>
+alias hh='hist -10'
 
-<font size="2" style="font-size: 10pt">alias exit='quit'</font>
+alias path='? env\["PATH"\]'
+
+alias exit='quit'
+
+  
 
 Aliases must be enclosed in ' single quotes and are applied only to command lines not
 
 program code.
+
+  
 
 Adding an alias:
 
@@ -1522,19 +2122,23 @@ The alias keyword followed by the alias name an equal sign and then a single quo
 
 alias xxx='this'
 
+  
+
 Remove an alias:
 
-Simply assign with no content
+Simply assign with no content.
 
 Example
 
 alias home ' this will remove the home alias
 
+  
+
 List all aliases:
 
-Just type the alias command by itself.
+Just type the **alias** command by itself.
 
-##### <a name="__RefHeading___Toc298_3411073610"></a>compile <Output Script Name>
+##### compile or program <Output Script Name>
 
 This will not execute the script entered but will produce an executable Gambas script.
 
@@ -1548,6 +2152,8 @@ In terms of functional programming.
 
 You may compile and test each function and then after the final test. Create a function which is the master function and compile it.
 
+  
+
 Example Session
 
 **sub asub1(printString as string) as string**
@@ -1556,43 +2162,55 @@ Example Session
 
 **end**
 
+  
+
 now let's test our new sub enter:
 
 _? asub1("this")_
 
 it works!
 
-Let's test it in a silly usage case
+  
 
-<font size="2" style="font-size: 10pt">**cat < asub1("This message to all\nNot Done\nJoy and life job\nNot hello") | tr [A-Z][a-z] | grep Not**</font>
+Let's test it in a simple usage case.
 
-<font size="3" style="font-size: 12pt">It now works how we want. So now let's produce a standalone Gambas script.</font>
+  
 
-<font size="3" style="font-size: 12pt">**Compile nntest**</font>
+**cat < asub1("This message to all\\nNot Done\\nJoy and life job\\nNot hello") | tr \[A-Z\]\[a-z\] | grep Not**
 
-<font size="3" style="font-size: 12pt">**for i as integer = 0 to 10**</font>
+  
 
-<font size="2" style="font-size: 10pt">**cat < asub1("This message to all\nNot Done\nJoy and life job\nhello") | tr [A-Z][a-z] | grep Not**</font>
+It now works how we want. So now let's produce a standalone Gambas script.
 
-<font size="2" style="font-size: 10pt">**next**</font>
+  
 
-<font size="2" style="font-size: 10pt">**end compile**</font>
+**<Compile | Program> nntest**
 
-<font size="3" style="font-size: 12pt">Let's run our standalone script:</font>
+**for i as integer = 0 to 10**
 
-<font size="2" style="font-size: 10pt">**nntest**</font>
+**cat < asub1("This message to all\\nNot Done\\nJoy and life job\\nhello") | tr \[A-Z\]\[a-z\] | grep Not**
+
+**next**
+
+**end compile**
+
+  
+
+Let's run our standalone script:
+
+**nntest**
 
 The script produced will be a ready to execute stand alone Gambas Script gbs type.
 
-##### <a name="__RefHeading___Toc300_3411073610"></a>@GlobalVariableName(don't include $)
+##### @GlobalVariableName(don't include $)
 
 This will execute the content of the variable as a program and place the text output into the current program line. Sort of self modifying code. It must return a string.
 
-eg. $j = "Print quote(\"hello\")" ‘this stores program"
+eg. $j = "Print quote(\\"hello\\")" ‘this stores program"
 
 ? @j ‘this prints hello
 
-###### <a name="__RefHeading___Toc87_3411073610"></a>Parameters $0-$n and $#
+##### Parameters $0-$n and $#
 
 This will contain all the parameters passed to the @variable(parm0...) call
 
@@ -1600,61 +2218,51 @@ eg $j = "Print quote($0)" ‘ this sets the code
 
 ? @j("hello") ‘ prints hello that was passed as a parameter
 
-##### <a name="__RefHeading___Toc626_1004977946"></a>Sub/Function/Procedure and Class/Structures
+  
 
-Each are compiled immediately after creation. If there are errors they are listed with the line number. Use ‘edit’ command to make changes to the code they are recompiled as soon as the editor exits. The syntax and definitions follow Gambas rules with the exception that USE for defining gambas components and shared libraries, Extern for defining external c,c++ libraries, may be defined inside the sub or function for which it is required. Public and private variables may be defined before the sub definition.
+_**Except when used on a CLI command line it's content will be used as a file name for redirection.**_
 
-If function is used as a command then they are executed in the context of the current shell
+  
+
+##### Sub/Function/Procedure and Class/Structures
+
+  
+
+Each are compiled immediately after creation. If there are errors they are listed with the line number. Use **edit** command to make changes to the code they are recompiled as soon as the editor exits. The syntax and definitions follow Gambas rules with the exception that USE for defining gambas components and shared libraries, Extern for defining external c,c++ libraries, may be defined inside the sub or function for which it is required. Public and private variables may be defined before the sub definition.
+
+  
+
+If function is used as a command then they are executed in the context of the current shell.
 
 Example:
 
 cd / ‘ changes the current working directory to the root directory
 
+  
+
 cd("/") ‘ this will cause the function cd to be linked to whatever script its called from.
 
-When compiled without error the function, class etc will be loaded as a memory resident plugin and executed withing context of the shell. It will also be linked to any function or class that calls it
+  
+
+When compiled without error the function, class etc will be loaded as a memory resident plugin and executed withing context of the shell. It will also be linked to any function or class that calls it.
+
+  
 
 If used as functions then they execute in the context of the block or app executed that is running at the time.
 
-Functions ,classes and structures may be edited with the ‘edit’ command.
+  
 
-##### <a name="__RefHeading___Toc105_2315703034"></a>{ } or Lambda … end
+Functions ,classes and structures may be edited with the **edit** command.
 
-Are used to create a block of executable code. Gsh will execute code as it is read.
+  
 
-Also any other block type command will start a block eg for .... next, while...do etc .
-
-example:
-
-<font size="2" style="font-size: 10pt">{ lambda("this\nthat") parm1 parm2 ...</font>
-
-<font size="2" style="font-size: 10pt">Dim i As String Dim i As String ‘as a use one time function</font>
-
-<font size="2" style="font-size: 10pt">i = "this\nthat" i = param[0]</font>
-
-<font size="2" style="font-size: 10pt">dim j as string[] dim j as string[]</font>
-
-<font size="2" style="font-size: 10pt">j = split(j,"\n") j = split(j,"\n")</font>
-
-<font size="2" style="font-size: 10pt">$e = j $e = j</font>
-
-<font size="2" style="font-size: 10pt">} <&> end <&></font>
-
-You may edit and execute the last lambda expression by using edit lambda.
-
-Parameters may be passed to a lambda expression using the param for Gambas ‘...’ functions
-
-This is basically a syntactic trick to let the editor know your entering code that should be executed as one block. By default gsh executes each line as it is entered.
-
-If used in gsh scripts variable declarations are only local to the lambda expression.
-
-Parameters are useful if the expression is executed within script called many times with changing values.
-
-##### <a name="__RefHeading___Toc620_1004977946"></a>Code Blocks Defined/Described
+##### Code Blocks Defined/Described
 
 Will execute independently in the order they appear in the script.
 
 eg if – endif, while - wend , lambda- end
+
+  
 
 In this document a code block is a single logically related section of code that is encased by any valid Gambas language construct.
 
@@ -1666,465 +2274,565 @@ Would be considered a singular block of code. And is executed as soon as it’s 
 
 The value of a is lost immediately after it executes.
 
-<font size="2" style="font-size: 10pt">**For I as integer = 0 to 100**</font>
+**For I as integer = 0 to 100**
 
-<font size="2" style="font-size: 10pt">**dim j as integer = i+1**</font>
+**dim j as integer = i+1**
 
-<font size="2" style="font-size: 10pt">**print I,j,i*j**</font>
+**print I,j,i\*j**
 
-<font size="2" style="font-size: 10pt">**next**</font>
+**next**
 
 This is an example of a multi line block of code. And would execute after the next keyword is read.
 
 And again all variables defined within this block disappear after the block executes.
 
-## <a name="__RefHeading___Toc93_3411073610"></a>Commands – Plugins from subs/class/struct Directories
+#####   
+  
 
-##### <a name="__RefHeading___Toc95_3411073610"></a>cd directorypath - change the current working directory
+##### { ... } or Lambda … end or Begin … End
 
-uses the global $pwd variable
+Are used to create a block of executable code. Gsh will normally execute code immediately as it is read. So using one of these shell notations allows the creation of a complete block before the shell begins execution. In this case execution begins as soon as the last <e_nd | }>_ statement is entered.
 
-updates the global $env variable PWD entry
+  
 
-Function cd("directory")
+Also any other block type command will start a block eg for .... next, while...do etc .
 
-Command cd "directory"
+  
 
-returns true if found, false otherwise
+Example:
+
+{ < parm1 parm2 … > \[Lambda | Begin\] < parm1 parm2 … >
+
+Dim i As String Dim i As String ‘as a use one time function
+
+i = "this\\nthat" i = param\[0\]
+
+dim j as string\[\] dim j as string\[\]
+
+j = split(j,"\\n") j = split(j,"\\n")
+
+$e = j $e = j
+
+} <&> end <&>
+
+  
+
+You may edit and execute the last lambda expression by using <edit | edit lambda >
+
+You may execute the lambda function again by using the run command with no parameters.
+
+  
+
+Parameters may be passed to a lambda expression using the param for Gambas ‘...’ functions
+
+If used in gsh scripts Gambas variable declarations are only local to the lambda expression. But Shell Global variables may be changed and created by lambda functions and will be available after the execution.
+
+  
+
+Parameters are useful if the expression is executed within a script which is called many times with changing values.
+
+  
+
+Adding the & to the last statement will cause the block to execute as an independent task with no wait.
+
+Commands – Plugins from subs/class/struct Directories
+-----------------------------------------------------
+
+##### cd directorypath - Change the current working directory
+
+Uses the global $pwd variable.
+
+Updates the global $env variable PWD entry.
+
+Function cd("directory").
+
+Command cd "directory."
+
+Returns ‘true’ if found, ‘false,’ otherwise.
 
 $result contains the error text or "OK"
 
-##### <a name="__RefHeading___Toc97_3411073610"></a>clear Clears the screen
+##### clear Clears the screen
 
-returns true if cleared, false otherwise
+Returns ‘true’ if cleared, ‘false,’ otherwise.
 
-$result contains the error text or "OK"
+$result contains the error text or "OK."
 
-##### <a name="__RefHeading___Toc238_2829647683"></a>clearclass Clears all classes and structures from the image
+##### clearclass Clears all classes and structures from the image
 
-##### <a name="__RefHeading___Toc99_3411073610"></a>clearhist Clears the history of entered commands
+##### clearhist Clears the history of entered commands
 
 Function clearhist()
 
 Command clearhist()
 
-returns true if found, false otherwise
+Returns ‘true’ if found, ‘false’ otherwise.
 
-$result contains the error text or "OK"
+$result contains the error text or "OK."
 
-##### <a name="__RefHeading___Toc240_2829647683"></a>clearsubs Clears all subs/functions/procedures from the image
+##### clearsubs Clears all subs/functions/procedures from the image
 
-##### <a name="__RefHeading___Toc242_2829647683"></a>compload Loads a gambas3 component into the image
+##### compload Loads a gambas3 component into the image
 
 Compload "componentname" …
 
-loads the list of components into the shell
+Loads the list of components into the shell.
 
-##### <a name="__RefHeading___Toc101_3411073610"></a>fprint Print to a file the content of arrays or collections
+##### fprint Prints to a file the content of arrays or collections
 
-or objects/classes with the special _print function
+&&or objects/classes with the special \_print function
 
-function fprint(filename,...) print the valiables
+Function fprint(filename,...) print the variables.
 
-command lprint filename ..... prints the variables
+Command lprint filename ..... prints the variables.
 
-returns true if found, false otherwise
+Returns ‘true’ if found, ‘false’ otherwise.
 
-$result contains the error text or "OK"
+$result contains the error text or "OK."
 
-##### <a name="__RefHeading___Toc103_3411073610"></a>getfile “FileName” Loads a binary copy of the file into a global variable
+##### getfile “FileName” Loads a binary copy of the file into a global variable
 
-Defaults to ~/vars/filename
+Defaults to ~/vars/filename.
 
-loaded file may be dumped using fprint
+Loaded file may be dumped using fprint.
 
-used a byte[] as the medium edit will hex edit this type
+Used a byte\[\] as the medium edit will hex edit this type.
 
-##### <a name="__RefHeading___Toc105_3411073610"></a>hist <start at><number of entries> Print a list input lines to the stdout
+##### hist <start at><number of entries> Prints a list input lines to the stdout
 
-as function hist(optional StartAt, NumberOfEntriesToDisplay)
+As function hist(optional StartAt, NumberOfEntriesToDisplay).
 
-as command hist startAt NumberOfEntriesToDisplay
+As command hist startAt NumberOfEntriesToDisplay.
 
-uses the global collection $history
+Uses the global collection $history.
 
-Start at can be negative meaning from most recent History back
+You can use a negative start up number to go back that number from the current line.
 
-returns true if read, false otherwise
+Returns ‘true’ if read, ‘false’ otherwise.
 
-$result contains the error text or "OK"
+$result contains the error text or "OK."
 
-##### <a name="__RefHeading___Toc168_2829647683"></a>hh Lists the last 10 history entries only
+##### hh Lists the last 10 history entries only
 
-##### <a name="__RefHeading___Toc622_1004977946"></a>jobs < pid | ON |OFF > Prints a list of current background jobs
+##### jobs < pid | ON |OFF > Prints a list of current background jobs
 
-Turns Job Control ON or OFF Default is OFF
+Turns Job Control ON or OFF Default is OFF.
 
-This lists all the jobs currently running for a user or requested PID
+This lists all the jobs currently running for a user or requested PID.
 
-That is every instance of a task started by all gsh sessions for a user
+That is every instance of a task started by all gsh sessions for a user.
 
-##### <a name="__RefHeading___Toc107_3411073610"></a>lclass <GlobalClassname> - prints a list of global classes
+##### lclass <GlobalClassname> - Prints a list of global classes.
 
-prints the content of specific class if name is provided
+Prints the content of specific class if name is provided.
 
-function lsub(<subname>)
+Function lsub(<subname>).
 
 Command lsub <subname>
 
-returns true if found, false otherwise
+Returns ‘true’ if found, ‘false’ otherwise.
 
-$result contains the error text or "OK"
+$result contains the error text or "OK."
 
-##### <a name="__RefHeading___Toc109_3411073610"></a>lenv prints the current environment for exec
+##### lenv Prints the current environment for exec.
 
-as function env()
+As function env().
 
-as command env
+As command env.
 
-uses the global $env string[] variable
+Uses the global $env string\[\] variable.
 
-returns true if found, false otherwise
+Returns 'true' if found, false otherwise.
 
-$result contains the error text or "OK"
+$result contains the error text or "OK."
 
-##### <a name="__RefHeading___Toc192_3705831925"></a>dbload <"ImageFileName"> Loads and uses a memory image from a file .
-
-Images may be saved to a file and loaded as needed
-
-Images may contain any application environment
-
-Function load(<"filename">)
-
-Command load <"filename">
-
-the default path is ~/vars/filename
-
-The default filename is gsh.image
-
-returns true if found, false otherwise
-
-$result contains the error text or "OK"
-
-##### <a name="__RefHeading___Toc170_2829647683"></a>dbsave <"ImageFileName"> - Save the current image to a file
+##### dbload <"ImageFileName"> Loads and uses a memory image from a file .
 
 Images may be saved to a file and loaded as needed.
 
 Images may contain any application environment.
 
-function save(<"filename">)
+Function load(<"filename">).
 
-Command save <"filename">
+Command load <"filename">.
 
-Returns true if found, false otherwise.
+The default path is ~/vars/filename.
 
-$result contains the error text or "OK"
+The default filename is gsh.image.
 
-##### <a name="__RefHeading___Toc113_3411073610"></a>  
-lprint Print the content of arrays, collections, Object or Classes
+Returns ‘true’ if found, ‘false’ otherwise.
 
-Having a special _print or write function
+$result contains the error text or "OK."
 
-function lprint(...) print the variables
+##### dbsave <"ImageFileName"> - Saves the current image to a file.
 
-command lprint ..... prints the variables
+Images may be saved to a file and loaded as needed.
 
-returns true if found, false otherwise
+Images may contain any application environment.
 
-$result contains the error text or "OK"
+Function save(<"filename">) .
 
-##### <a name="__RefHeading___Toc172_2829647683"></a>fprint Print the content of arrays, collections, Object or Classes to a file
+Command save <"filename">.
 
-Having a special _print or write function
+returns 'true' if found, false otherwise.
 
-function fprint(filename,...) print the variables
+$result contains the error text or "OK."
 
-command fprint filename ..... prints the variables
+#####   
+lprint Prints the content of arrays, collections, Object or Classes
 
-returns true if found, false otherwise
+Having a special \_print or write function.
 
-$result contains the error text or "OK"
+Function lprint(...) print the variables.
 
-##### <a name="__RefHeading___Toc174_2829647683"></a>lcompsub List all subs/functions compiled and loaded
+Command lprint ..... prints the variables.
 
-##### <a name="__RefHeading___Toc176_2829647683"></a>lenv list the current environment
+Returns 'true' if found, false otherwise.
 
-##### <a name="__RefHeading___Toc178_2829647683"></a>lnotify List the variables the current task is waiting to be notified on change
+$result contains the error text or "OK."
 
-##### <a name="__RefHeading___Toc115_3411073610"></a>lsclasses List all the classes in the current environment
+##### fprint Prints the content of arrays, collections, Object or Classes to a file
+
+Having a special \_print or write function.
+
+Function fprint(filename,...) print the variables.
+
+Command fprint filename ..... prints the variables.
+
+Returns 'true' if found, ‘false’ otherwise.
+
+$result contains the error text or "OK."
+
+  
+
+##### lcompsub Lists all subs/functions compiled and loaded
+
+##### lenv Lists the current environment
+
+##### lnotify Lists the variables the current task is waiting to be notified on change
+
+##### lsclasses Lists all the classes in the current environment
 
 This is the Gambas classes collection for the current application
 
-##### <a name="__RefHeading___Toc117_3411073610"></a>lsubs <GlobalSubName> - prints a list of global functions, subs, procs
+##### lsubs <GlobalSubName> - Prints a list of global functions, subs, procs
 
 Prints the content of function if name is provided.
 
-function lsub(<subname>)
+Function lsub(<subname>)
 
 Command lsub <subname>
 
-Returns true if found, false otherwise.
+Returns 'true' if found, false otherwise.
 
 $result contains the error text or "OK"
 
-##### <a name="__RefHeading___Toc119_3411073610"></a>lvars <$GlobalVarName> - list all variables or specific variable with content
+##### lvars <$GlobalVarName> - Lists all variables or specific variable with content
 
-function lvars(<varname>)
+Function lvars(<varname>)
 
-command lvars <varname>
+Command lvars <varname>
 
-list all if no parameter, other wise varname passed
+Lists all if no parameter, other wise varname passed
 
-returns true if found, false otherwise
+Returns 'true' if found, false otherwise
 
 $result contains the error text or "OK"
 
-##### <a name="__RefHeading___Toc123_3411073610"></a>readto(GlobalVar as string) For next command redirect output to variable
+##### readto(GlobalVar as string) For next command redirects output to variable
 
-##### <a name="__RefHeading___Toc125_3411073610"></a>resetdefaults Reset the system variables to their default value
+##### resetdefaults Resets the system variables to their default value
 
 This is not destructive and will change all gsh system variables to
 
 their default values.
 
-##### <a name="__RefHeading___Toc127_3411073610"></a>resetenv Reset the current image to default
+##### resetenv Resets the current image to default
 
 You must call save or quit to save this image to disk.
 
-function resetenv()
+Function resetenv().
 
-command resetenv
+Command resetenv.
 
-returns true if found, false otherwise.
+Returns 'true' if found, ‘false’ otherwise.
 
 $result contains the error text or "OK."
 
-##### <a name="__RefHeading___Toc244_2829647683"></a>savesubs save all or some of the subs in memory to the ~/vars/subs directory
+##### savesubs Saves all or some of the subs in memory to the ~/vars/subs directory.
 
-savesubs suba suba .. or just savesubs which with save them all
+savesubs suba suba .. or just savesubs which withll save them all
 
-##### <a name="__RefHeading___Toc246_2829647683"></a>saveclasses save all/some of the classes to ~/vars/class or ~/vars/struct directories
+##### saveclasses Saves all/some of the classes to ~/vars/class or ~/vars/struct directories
 
 saveclasses class1 struct1 … or just saveclasses to save them all
 
-##### <a name="__RefHeading___Toc131_3411073610"></a>traceoff Turns off shell command tracing
+##### traceoff Turns off shell command tracing.
 
 Will cause the printing of each input line with time stamp and required terminator.
 
-terminator is the current block termination string.
+Terminator is the current block termination string.
 
-command traceoff
+Command traceoff.
 
-Returns true if found, false otherwise
+Returns 'true' if found, ‘false’ otherwise.
 
-$result contains the error text or "OK"
+$result contains the error text or "OK."
 
-##### <a name="__RefHeading___Toc133_3411073610"></a>traceon Turns on shell command tracing
+##### traceon Turns on shell command tracing.
 
-Will cause the printing of each input line with time stamp and required terminator
+Will cause the printing of each input line with time stamp and required terminator.
 
-terminator is the current block termination string
+Terminator is the current block termination string.
 
-command traceon
+Command traceon
 
-returns true if found, false otherwise
-
-$result contains the error text or "OK"
-
-##### <a name="__RefHeading___Toc135_3411073610"></a>vardel “$globalvar” - Delete a global variable/Sub/Class/Struct
-
-as function vardel("varname")
-
-as command vardel "varname"
-
-global functions have format "sub.subname"
-
-global classes have format "class.classname"
-
-structures have format “struct.structname”
-
-returns true if found, false otherwise
+Returns 'true' if found, false otherwise
 
 $result contains the error text or "OK"
 
-##### <a name="__RefHeading___Toc107_2315703034"></a>varread $GlobalVarName <"filename"> - read a global variable value from a file
+##### vardel “$globalvar” - Deletes a global variable/Sub/Class/Struct.
+
+As function vardel("varname").
+
+As command vardel "varname."
+
+Global functions have format "sub.subname."
+
+Global classes have format "class.classname."
+
+Structures have format “struct.structname.”
+
+Returns 'true' if found, ‘false’ otherwise.
+
+$result contains the error text or "OK."
+
+##### varread $GlobalVarName <"filename"> - Reads a global variable value from a file> .&&
 
 Default File name = ~/var/varname
 
-as function - varread("varname <, "filename">)
+As function - varread("varname <, "filename">).
 
-as command - varread "varname" <"filename”>
+As command - varread "varname" <"filename”>.
 
-returns true if read, false otherwise ,$result contains the error text or "OK"
+Returns ‘true’ if read, ‘false’ otherwise ,$result contains the error text or "OK."
 
-##### <a name="__RefHeading___Toc248_2829647683"></a>varrd read a list of global variables from their default filenames
+##### varrd Reads a list of global variables from their default filenames.
 
 varrd $a $b ...
 
-##### <a name="__RefHeading___Toc109_2315703034"></a>varstat varname display<true|false> - displays info about a variable
+##### varstat varname display<true|false> - Displays info about a variable.
 
-varname with display=yes defaults to display info other wise just returns Stat
+varname with display=yes; defaults to display info other wise just returns Stat
 
-Displays the var type, class etc
+Displays the var type, class etc.
 
-##### <a name="__RefHeading___Toc141_3411073610"></a>varwrite $GlobalVarName <"filename"> - write a global variable value to a file
+##### varwrite $GlobalVarName <"filename"> - Writes a global variable value to a file.
 
-default file name = ~/var/varname
+Default file name = ~/var/varname
 
-as function - varwrite("varname <, "filename">)
+As function - varwrite("varname <, "filename">)
 
-as command - varwrite "varname" <"filename>
+As command - varwrite "varname" <"filename>
 
-returns true if write, false otherwise
+Returns ‘true’ if write, ‘false’ otherwise.
 
-$result contains the error text or "OK"
+$result contains the error text or "OK."
 
-##### <a name="__RefHeading___Toc250_2829647683"></a>varwr Writes a list of global variables to their default files names
+  
+
+##### varwr Writes a list of global variables to their default files names.
 
 varwr $a $b ….
 
-## <a name="__RefHeading___Toc188_2829647683"></a>Job control
+  
+  
+
+------
+
+Job control
+-----------
 
 Job control allows the user to keep track of jobs executing in background and collect statistics about the jobs execution time.
 
-<a name="__RefHeading___Toc252_2829647683"></a><font face="Liberation Sans, Arial, sans-serif"><font size="2" style="font-size: 10pt">**jobs on turns on the job control and recording**</font></font>
+  
 
-<a name="__RefHeading___Toc254_2829647683"></a><font face="Liberation Sans, Arial, sans-serif"><font size="2" style="font-size: 10pt">**jobs off turn off the job control and recording**</font></font>
+**jobs on Turns on the job control and recording**
 
-<a name="__RefHeading___Toc256_2829647683"></a><font face="Liberation Sans, Arial, sans-serif"><font size="2" style="font-size: 10pt">**jobs pid Lists the current state of the job with pid(process id)**</font></font>
+**jobs off Turns off the job control and recording**
 
-<a name="__RefHeading___Toc258_2829647683"></a><font face="Liberation Sans, Arial, sans-serif"><font size="2" style="font-size: 10pt">**jobs by its self lists all terminated, running, suspended background jobs.**</font></font>
+**jobs pid Lists the current state of the job with pid(process id)**
 
-Output looks like this after a job completes in forground
+**jobs By its self lists all terminated, running, suspended background jobs.**
 
-<font size="2" style="font-size: 9pt">Complete pid=10382 State=0 Value=0</font>
+  
 
-<font size="2" style="font-size: 9pt">Start=06/18/2020 22:08:52.509 End=06/18/2020 22:08:52.545 Duration=0.041630119085312</font>
+Output looks like this after a job completes in foreground
+
+  
+
+Complete pid=10382 State=0 Value=0
+
+Start=06/18/2020 22:08:52.509 End=06/18/2020 22:08:52.545 Duration=0.041630119085312
+
+  
 
 When background jobs complete an entry is made into list by entering the jobs command it returns a list of and status of all jobs. For example:
 
 jobs
 
-<font size="2" style="font-size: 9pt">18591 06/18/2020 19:20:03.468 06/18/2020 19:20:03.476 [Complete] result=0 Duration=0.009266659617424 "time" , "-v" , "ls"</font>
+  
 
-<font size="2" style="font-size: 9pt">18829 06/18/2020 19:22:03.923 06/18/2020 19:22:03.926 [Complete] result=0 Duration=0.003492459654808 "time" , "--help"</font>
+18591 06/18/2020 19:20:03.468 06/18/2020 19:20:03.476 \[Complete\] result=0 Duration=0.009266659617424 "time" , "-v" , "ls"
 
-<font size="2" style="font-size: 9pt">18915 06/18/2020 19:22:45.385 06/18/2020 19:22:45.388 [Complete] result=0 Duration=0.003445893526077 "ls" , "--color=auto"</font>
+18829 06/18/2020 19:22:03.923 06/18/2020 19:22:03.926 \[Complete\] result=0 Duration=0.003492459654808 "time" , "--help"
 
-<font size="2" style="font-size: 9pt">10388 06/18/2020 22:08:52.535 06/18/2020 22:08:52.542 [Complete] result=0 Duration=0.008102506399155 "ls" , "--color=auto" , "-l"</font>
+18915 06/18/2020 19:22:45.385 06/18/2020 19:22:45.388 \[Complete\] result=0 Duration=0.003445893526077 "ls" , "--color=auto"
 
-<font size="2" style="font-size: 9pt">10661 06/18/2020 22:11:11.243 06/18/2020 22:11:11.248 [Complete] result=0 Duration=0.005774199962616 "ls" , "--color=auto" , "-l"</font>
+10388 06/18/2020 22:08:52.535 06/18/2020 22:08:52.542 \[Complete\] result=0 Duration=0.008102506399155 "ls" , "--color=auto" , "-l"
 
-<font size="2" style="font-size: 9pt">10672 06/18/2020 22:11:12.697 06/18/2020 22:11:12.703 [Complete] result=0 Duration=0.006938353180885 "ls" , "--color=auto" , "-l"</font>
+10661 06/18/2020 22:11:11.243 06/18/2020 22:11:11.248 \[Complete\] result=0 Duration=0.005774199962616 "ls" , "--color=auto" , "-l"
 
-<font size="3" style="font-size: 12pt">After the jobs are listed any completed ones are removed from the list</font>
+10672 06/18/2020 22:11:12.697 06/18/2020 22:11:12.703 \[Complete\] result=0 Duration=0.006938353180885 "ls" , "--color=auto" , "-l"
 
-## <a name="__RefHeading___Toc148_3673232024"></a>Sample Functions for Pipe Fitting
+  
 
-These are simple templates for using Gambas functions as pipe elements
+After the jobs are listed any completed ones are removed from the list
 
-they can open network connections or a file anything you want to manipulate data.
+Sample Functions for Pipe Fitting
+---------------------------------
+
+These are simple templates for using Gambas functions as pipe elements.
+
+They can open network connections or a file, anything you want to manipulate data.
 
 An example might be
 
-<font size="2" style="font-size: 10pt">DataAnalizer |< ExternThermometer1 |< ExternThermometer2 |< WindSpeedMonitor | > DataReporter | DataRecorder</font>
+  
 
-<font size="2" style="font-size: 10pt">This will feed ExternThermometer1, ExternThermometer2 and WindSpeedMonitor to DataAnalizer</font>
+DataAnalizer |< ExternThermometer1 |< ExternThermometer2 |< WindSpeedMonitor | > DataReporter | DataRecorder
 
-<font size="2" style="font-size: 10pt">The Output from DataAnalyzer is sent to both DataReporter, and Datarecorder.</font>
+  
 
-Each function is run as an independent process. When used with the Compile command a standalone Gambas scripts can be created.
+This will feed ExternThermometer1, ExternThermometer2 and WindSpeedMonitor to DataAnalizer
 
-###### <a name="__RefHeading___Toc306_3411073610"></a>Sub filter() ' this is a simple filter to do upper to lower case
+The Output from DataAnalyzer is sent to both DataReporter, and Datarecorder.
 
-<font size="2" style="font-size: 10pt">'' these functions just have to read from std input and write to</font>
+  
 
-<font size="2" style="font-size: 10pt">'' standard output until the std input is closed</font>
+Each function is run as an independent process. When used with the Compile command a stand-alone Gambas scripts can be created.
 
-<font size="2" style="font-size: 10pt">dim buffer as string</font>
+  
 
-<font size="2" style="font-size: 10pt">while not eof()</font>
+###### Sub filter() ' this is a simple filter to do upper to lower case
 
-<font size="2" style="font-size: 10pt">try line input buffer</font>
+'' these functions just have to read from std input and write to
 
-<font size="2" style="font-size: 10pt">if error then break</font>
+'' standard output until the std input is closed
 
-<font size="2" style="font-size: 10pt">print upper(buffer)</font>
+dim buffer as string
 
-<font size="2" style="font-size: 10pt">wend</font>
+while not eof()
 
-<font size="2" style="font-size: 10pt">print "done"</font>
+try line input buffer
 
-<font size="2" style="font-size: 10pt">End</font>
+if error then break
 
-###### <a name="__RefHeading___Toc308_3411073610"></a>Sub injector(num as integer) Simple Example of a Data Injector
+print upper(buffer)
 
-<font size="2" style="font-size: 10pt">Brian Functions like this can be to inject data into a process stream. You just have to write to standard output.</font>
+wend
 
-<font size="2" style="font-size: 10pt">for i as integer = 0 to num</font>
+print "done"
 
-<font size="2" style="font-size: 10pt">print "Sub here";;i</font>
+End
 
-<font size="2" style="font-size: 10pt">next</font>
+  
 
-<font size="2" style="font-size: 10pt">quit 0</font>
+###### Sub injector(num as integer) Simple Example of a Data Injector
 
-<font size="2" style="font-size: 10pt">End</font>
+Brian Functions like this can be to inject data into a process stream. You just have to write to standard output.
 
-###### <a name="__RefHeading___Toc310_3411073610"></a>Sub Sink() ' simple example of a data sink receiver
+for i as integer = 0 to num
 
-<font size="2" style="font-size: 10pt">'' Functions like this can be to sink/receive data from a process stream</font>
+print "Sub here";;i
 
-<font size="2" style="font-size: 10pt">'' Just have to read from stdin</font>
+next
 
-<font size="2" style="font-size: 10pt">dim buffer as string</font>
+quit 0
 
-<font size="2" style="font-size: 10pt">while not eof()</font>
+End
 
-<font size="2" style="font-size: 10pt">line input a</font>
+  
 
-<font size="2" style="font-size: 10pt">' do something with data</font>
+######   
+  
 
-<font size="2" style="font-size: 10pt">wend</font>
+###### Sub Sink() ' simple example of a data sink receiver
 
-<font size="2" style="font-size: 10pt">quit 0</font>
+'' Functions like this can be to sink/receive data from a process stream
 
-<font size="2" style="font-size: 10pt">End</font>
+'' Just have to read from stdin
 
-## <a name="__RefHeading___Toc150_3673232024"></a>Sample Functions for Stream Redirection
+dim buffer as string
 
-Filter or Data Sink function both use the same interface. Filename is passed as a global variable.
+while not eof()
 
-###### <a name="__RefHeading___Toc152_3673232024"></a>Sub DataSink(Data as string) ‘ example output data redirection sink
+line input a
 
-<font size="2" style="font-size: 10pt">extern mopen(FileName as string, mode as integer) as integer in “libc:6” exec “open”</font>
+' do something with data
 
-<font size="2" style="font-size: 10pt">extern mwrite(filenum as integer,value as pointer, length as integer) as integer in “libc:6” exec “write”</font>
+wend
 
-<font size="2" style="font-size: 10pt">If $OpenFileNum = -1 then</font>
+quit 0
 
-<font size="2" style="font-size: 10pt">$OpenFileNum = mopen($filename,&x400 or 1 or &x0100)</font>
+End
 
-<font size="2" style="font-size: 10pt">endif</font>
+  
 
-<font size="2" style="font-size: 10pt">write($OpenFileNum,data,data.len)</font>
+  
+  
 
-<font size="2" style="font-size: 10pt">end</font>
+------
+
+Sample Functions for Stream Redirection
+---------------------------------------
+
+Filter or Data Sink functions both use the same interface. The filename is passed as a global variable.
+
+  
+
+###### Sub DataSink(Data as string) ‘ example output data redirection sink
+
+extern mopen(FileName as string, mode as integer) as integer in “libc:6” exec “open”
+
+extern mwrite(filenum as integer,value as pointer, length as integer) as integer in “libc:6” exec “write”
+
+If $OpenFileNum = -1 then
+
+$OpenFileNum = mopen($filename,&x400 or 1 or &x0100)
+
+endif
+
+write($OpenFileNum,data,data.len)
+
+end
+
+  
 
 The function parameter is not required. The function must return a string as the data to be written to the process.
 
-###### <a name="__RefHeading___Toc154_3673232024"></a>Sub DataSource(filename as string) as string ‘ example input redirection source
+  
 
-<font size="2" style="font-size: 10pt">dim a as string</font>
+###### Sub DataSource(filename as string) as string ‘ example input redirection source
 
-<font size="2" style="font-size: 10pt">a = file.load(filename)</font>
+dim a as string
 
-<font size="2" style="font-size: 10pt">return a</font>
+a = file.load(filename)
 
-<font size="2" style="font-size: 10pt">end</font>
+return a
 
-<div title="footer">
+end
 
-May 2020 <sdfield type="PAGE" subtype="RANDOM" format="PAGE">49</sdfield> of <sdfield type="DOCSTAT" subtype="PAGE" format="ARABIC">49</sdfield>
+  
 
-</div>
+October 2021 53 of 53
