@@ -1,7 +1,7 @@
 ## Tips And Tricks
 
-### Using : as a separator in a command line
-Since : is a separator for statements if used in a filename or other reason you need to escape it using \:
+### Using :; as a separator in a command line
+Since : is used for name space definition, we now use the :; to seperate multiple statements on a single line.
 
 ### Correcting Block after entering and error or Just changing block
 ```
@@ -34,6 +34,11 @@ The default editor is nano, to make your choice permanent you need to add it to 
 ~/.gshrc file
 By the way you can edit any, sub/class/struct/variable in gsh
 ```
+It is Possible to run the last block of code executed again by simply entering
+Run
+Without any parameters
+...
+
 ## What to do when things go south/gsh does unexplained things
 ```
 If the shell acts strange, delete the ~/var/gsh.image and any /dev/shm/'username'gsh 
