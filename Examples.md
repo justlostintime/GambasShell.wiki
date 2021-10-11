@@ -18,6 +18,13 @@ This is a gambas variable i and the the value = 8
 This is a gambas variable i and the the value = 9
 This is a gambas variable i and the the value = 10
 ```
+## Passing a Gambas Shell values to linux CLI
+```
+$a = "This Message"
+echo this is the message : $a
+Outputs:
+this is the message : This Message
+```
 
 ## Examples of expansion in scripts
 ```
