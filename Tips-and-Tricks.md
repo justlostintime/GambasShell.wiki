@@ -44,14 +44,13 @@ Without any parameters
 
 $[gambasVariablename]  Inserts a Gambas variable into the cli command line
 $ShellGlobalVariable   Inserts a Gsh global variable into the cli command line
-...
 
-Example:<br>
-for i as integer = 0 to 10<br>
-  $a = i<br>
-  dim a as integer = i<br>
-  echo This is the Gambas Variable $[a] and this is the gsh variable $a<br>
-next<br>
+Example:
+for i as integer = 0 to 10
+  $a = i
+  dim a as integer = i
+  echo This is the Gambas Variable $[a] and this is the gsh variable $a
+next
 ...
 
 ## What to do when things go south/gsh does unexplained things
