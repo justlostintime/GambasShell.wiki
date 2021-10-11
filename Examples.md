@@ -1,5 +1,24 @@
 # Gambas Shell Script Examples
 
+## Passing Gambas values to a Linux CLI
+```
+For i as integer = 0 to 10
+   echo This is a gambas variable i and the the value = $[i]
+next
+Outputs:
+This is a gambas variable i and the the value = 0
+This is a gambas variable i and the the value = 1
+This is a gambas variable i and the the value = 2
+This is a gambas variable i and the the value = 3
+This is a gambas variable i and the the value = 4
+This is a gambas variable i and the the value = 5
+This is a gambas variable i and the the value = 6
+This is a gambas variable i and the the value = 7
+This is a gambas variable i and the the value = 8
+This is a gambas variable i and the the value = 9
+This is a gambas variable i and the the value = 10
+```
+
 ## Examples of expansion in scripts
 ```
 ' Must use ! with mkdir as conflict with gambas mkdir which does not respect current directory
