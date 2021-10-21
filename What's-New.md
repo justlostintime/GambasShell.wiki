@@ -6,23 +6,18 @@ google - search for info online and display results in the firefox browser
 toclipboard - Copy a file to the clipboard, this used the xclip cli to do this, it must be installed. There is an alias tcb that can be used as a short form.
 
     tcb Thisfile                       ' Copy this file to the clipboard
-
     toclipboard ThisFile
 
 fromclipboard - copy the clipboard to the standard out. Useful for directing the clipboard to other tasks. The is a shortform alias fcb.
 
     !fcb > "thisfile"                  ' copy to a file
-
     !fcb | tc [a-z] [A-Z] | less       ' pass contents to a process
-
     !fcb > $a                          ' To a global variable for use in a script
-
     fromclipboard                      ' just print it to the terminal
 
 browse - open the system default file browser at the current or specified directory
 
     browse                             ' Opens the current directory with no wait
-
     browse /                           ' Opens the browser at the root directory
 
 
