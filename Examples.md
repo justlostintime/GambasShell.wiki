@@ -3,7 +3,7 @@
 ## Passing Gambas values to a Linux CLI
 ```
 For i as integer = 0 to 10
-   echo This is a gambas variable i and the the value = $[i]
+   echo This is a gambas variable i and the the value = {i}
 next
 Outputs:
 This is a gambas variable i and the the value = 0
@@ -103,7 +103,7 @@ ll        = 'ls -alF'
 ls        = 'ls --color=auto'
 path      = '? env["PATH"]'
 pkill     = '!kill'
-ps        = 'ps -u
+ps        = 'ps -l'
 ```
 #### To remove an alias
 ```
