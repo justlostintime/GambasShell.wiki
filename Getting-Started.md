@@ -1,4 +1,5 @@
 # Getting started, How to use gsh
+You can copy and paste any part of this directly into the gsh interactive shell
 ```
 ' gsh shell is useful as a shell for programming system management functions
 ' but is also very useful as a learning environment for programming.
