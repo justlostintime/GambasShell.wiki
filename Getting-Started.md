@@ -139,6 +139,15 @@ edit lambda
 ' again this executes as soon as we end the block with next
 run
 ' executes it again
-' We can mix Shell variables with gambas variables inside or code blocks
+' We can mix Shell variables with gambas variables inside our code blocks
+
+$a = ["a","b","c"]
+for i as integer = 0 to 10
+   echo the value of i {i} and the array is $a
+   next
+
+' Notice that array elements of gsh shell variables are expanded onto 
+' the cli command line
+
 
 ```
