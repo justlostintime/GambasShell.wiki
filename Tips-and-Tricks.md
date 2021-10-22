@@ -87,6 +87,8 @@ or many using
 varrd
 Then you can remove each from memory using vardel
 vardel xx
+or
+clearvars  ' this will delete all user created variables
 Variables are not loaded by reference you need to explicitly load them from storage.
 ```
 
