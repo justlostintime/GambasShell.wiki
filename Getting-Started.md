@@ -1,13 +1,10 @@
 # Getting started, How to use gsh
 You can copy and paste any part of this directly into the gsh interactive shell
 ```
-' gsh shell is useful as a shell for programming system management functions
-' but is also very useful as a learning environment for programming.
-' Exploring the language and programming concept. 
+' gsh shell is useful as a shell for programming system management functions.
+' But is also very useful as a learning environment for programming.
+' Both exploring programming and the Gambas language programming concept. 
  
-
-
-
 ' A few points to understand about gsh before we begin programming
 ' gsh saves and loads it's context at the beginning and end of each shell session
 ' so defined variables and subroutines persist form invocation to invocation
