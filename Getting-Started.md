@@ -91,7 +91,9 @@ inc $b               ' works just fine
 dim a as integer = 1 ' this will go out of scope/ undefined as soon as a block of code exits
 ? a                  ' this fails as it is already out of scope
 
-
+```
+### Looking at what a code block is
+```
 ' perhaps this is a good time to cover blocks of code in a scripts
 ' gsh executes blocks of code as they are entered, so when we entered
 dim as as integer = 1 
