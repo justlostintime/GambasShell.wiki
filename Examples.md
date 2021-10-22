@@ -25,7 +25,73 @@ echo this is the message : $a
 Outputs:
 this is the message : This Message
 ```
+## Pipe fitting with gsh
+Here are some examples of using the full features of the gsh cli interface
+```
+' Listing with all names uppercase and sent to less
+ls -l | tr [a-z] [A-Z] | less
 
+' Listing with all name uppercase and sent to a variable
+ls -l | tr [a-z] [A-Z] > $a
+? $a
+
+' Listing using our own filter and output to less
+' there is a test plugin called filter we will use here
+' feel free to 'edit filter' to make it do what ever you want
+' or copy it as a template. It is just a gsh script.
+ls -l | filter | less
+
+' Output to a file, notice we need to use a quotes string as the file name
+ls -l > "myfile1"
+cat myfile1
+
+' now how to capture the result code of a cli command
+' It is not possible to put a cli inline with gambas code yet so
+' capturing and testing will have to do for now 
+begin
+ls -l > "myfile1" !> $a
+if $a = 0 then print "ok"
+end
+
+' of course we could write for ok
+ls -l && echo ok || echo failed
+' and failed
+ls -l /wweww && echo ok || echo failed
+' so the && and || operators are supported for cli interface statements
+' it would be perfectly valid to put a gsh function into this line
+' lets define some simple functions
+
+sub mygood() :; print "good" :; end
+sub mybad() :; print "no good" :; end
+
+' lets run an example both good and bad
+ls -l && mygood || mybad
+ls -l /dfssdfhg && mygood || mybad 
+
+' those are some basics of the cli but we can do much more
+' pipefitting is built into the cli interface
+
+' lets create two pipeline for processing the data
+' One result is uppercase and one is all lower case
+ls -l |> tr [a-z] [A-Z] > $b |> tr [A-Z] [a-z] > $c
+? $b
+? $c
+' the |> and |< operators allow multiple sources and sinks for each pipeline
+' this line will input both ls and ls / into cat which is piped to less
+cat |< ls -l |< ls -l / | less
+
+' of course we can use gsh subroutines in these pipelines as well
+' lets define a simple example 
+sub numgen() :; for i as integer = 0 to 10 :; print i :; next :; end
+' lets test it
+numgen
+' It printed 1 to 10 so far so good
+' so lets use it as a source in the pipe stream
+cat |< numgen |< ls / | less
+
+' you can mix and match all of the above
+
+```
 ## Examples of expansion in scripts
 ```
 ' Must use ! with mkdir as conflict with gambas mkdir which does not respect current directory
