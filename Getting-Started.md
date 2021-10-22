@@ -253,7 +253,7 @@ help             ' display all the information about the shell
                  ' includes all subs/plugins and gambas keywords
 help str         ' display help for str
 help lvars       ' display information about lvars
-' all gambas and gsh unctions and keywords are supported
+' all gambas and gsh functions and keywords are supported
 ```
 ### Help from the internet
 ```
