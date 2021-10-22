@@ -19,7 +19,8 @@ You can copy and paste any part of this directly into the gsh interactive shell
 ' At Startup gsh will check if the system .profile.gsh has changed and ask you to run the
 ' update command if you want the latest changes.
 
-' Then the local .gshrc file is executed if it has changed.. remember gsh, loads a context with the last state
+' Then the local .gshrc file is executed if it has changed.. remember gsh, loads a context 
+' with the last state
 
 ' After this if this is a terminal process then the onstart function is executed
 ' End the end of a shell session the onexit function is executed.
@@ -41,16 +42,20 @@ You can copy and paste any part of this directly into the gsh interactive shell
 ' Lets get started with the most basic 
 
 ' Create Variables
-$a = 100               ' create a gsh Shell variable. Can Be accessed from all open gsh shells by default
+$a = 100               ' create a gsh Shell variable. Can Be accessed from all open gsh shells 
+                       ' by default
 ? $a                   ' ? mark is short form for print
-' If gsh is started with the -s flag then gsh shell variables will only be available to this process and its child tasks
-' gsh shell Variables are stored in the gsh shell context, and saved and loaded by default at each shell exit and start
+' If gsh is started with the -s flag then gsh shell variables will only be available to this process
+' and its child tasks.
+' gsh shell Variables are stored in the gsh shell context, and saved and loaded by default at each 
+' shell exit and start
 ' gsh shell variables are dynamically types at runtime, and may contain most gambas data types.
 ' arrays and object data type are immutable, that is they may not be updated after being saved.
 ' so the following method of updating these must be used
 $a = ["this", "and", "that"]    ' create an arrays
 ?? $a                           ' ?? is short form for print contents of and object or arrays
-edit a                          ' this will allow us to directly edit the content of the variable Notice the $ is not used
+edit a                          ' this will allow us to directly edit the content of the variable
+                                ' Notice the $ is not used
 
 ' so we can access the elements in the normal way
 ? $a[1]
@@ -59,12 +64,13 @@ edit a                          ' this will allow us to directly edit the conten
 $a[1] = "more"                    ' this does not work
 
 ? $a[1]
-set a "this" 1                    ' this will update the value of the array, only supports up to 3 dimensions
+set a "this" 1                    ' this will update the value of the array, only supports 
+                                  ' up to 3 dimensions
 
 ' Not any method which returns information about or from the array or object will work normally
 ?? $a.count                       ' This works just fine
 ?? $a.extract(1,2)                ' This works just fine to
-' it is only methods that change the content that we need to special methods to update
+' it is only methods that change the content that we need to  use special methods to update
 ?? $a.sort()                      ' this does not work
 ' This returns the sorted array, but does not actually change the $a array order
 ?? $a                             ' this is not sorted
@@ -75,15 +81,16 @@ $a = $a.sort()
 ' the ref(SrcObj, method,values,....) function to operate on the actual data entry
 $a = ref($a,"add","Boxxy")            ' this will directly create an updated object and return it
 ' in most cases this is not really required
-' Simple gsh variables work as normal
+' Simple gsh variables work as normal gambas variables
 $b = 1
 inc $b               ' works just fine
 
 
-' lets look at using gambas variables in our scripts
+' lets look at using Gambas variables in our scripts:
 
 dim a as integer = 1 ' this will go out of scope/ undefined as soon as a block of code exits
 ? a                  ' this fails as it is already out of scope
+
 
 ' perhaps this is a good time to cover blocks of code in a scripts
 ' gsh executes blocks of code as they are entered, so when we entered
@@ -98,8 +105,8 @@ while true
   break
   wend
 ' notice the auto indent as you type
-' anyway the While - wend form a code block that contains the a and it is valid in the scope of
-' of the Block of gambas code
+' anyway the While - wend form a code block that contains the a and it is valid in the
+'  scope of the Block of gambas code.
 
 ' now this can be a but clumsy so the shell provides a begin.end or { .. }
 ' these actually do nothing during execution only let the shell know to execute all
@@ -132,4 +139,6 @@ edit lambda
 ' again this executes as soon as we end the block with next
 run
 ' executes it again
+' We can mix Shell variables with gambas variables inside or code blocks
+
 ```
