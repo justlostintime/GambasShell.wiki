@@ -48,7 +48,7 @@ Example:
 for i as integer = 0 to 10
   $a = i
   dim a as integer = i
-  echo This is the Gambas Variable $[a] and this is the gsh variable $a
+  echo This is the Gambas Variable {a} and this is the gsh variable $a
 next
 ```
 
