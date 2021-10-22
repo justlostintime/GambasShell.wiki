@@ -25,7 +25,7 @@ echo this is the message : $a
 Outputs:
 this is the message : This Message
 ```
-## Pipe fitting with gsh
+## Pipe fitting in the Gambas Shell
 Here are some examples of using the full features of the gsh cli interface
 ```
 ' Listing with all names uppercase and sent to less
