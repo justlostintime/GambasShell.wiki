@@ -14,7 +14,7 @@ You can copy and paste any part of this directly into the gsh interactive shell
 ' and the context is shared by default by all instances of a running gsh shell.
 ' these a similar to bash or csh environment variables.
 
-' The gsh Shell is not a POSIX compliant, but in most cases single cli command lines are.
+' The gsh Shell is not POSIX compliant, but in most cases single cli command lines are.
 
 ' At Startup gsh will check if the system .profile.gsh has changed and ask you to run the
 ' update command if you want the latest changes.
