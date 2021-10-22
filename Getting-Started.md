@@ -147,7 +147,20 @@ for i as integer = 0 to 10
    next
 
 ' Notice that array elements of gsh shell variables are expanded onto 
-' the cli command line
+' the cli command line. Also take note of how gambas variable and gsh shell 
+' variables are passed to the cli {} are used to surround the gambas expression, and a $ is 
+' used to denote the gsh shell variable.
+' here is a more complex example:
+
+$a = ["a","b","c"]
+for i as integer = 0 to 10
+   echo the value of i {(i*20)} {($a[1] & "obby")} and the array is $a
+   next
+
+' take not that if an expression is inside the cli then it must be farther 
+' surrounded by () so {(expr)} is the correct syntax for an expression.
+ 
+ 
 
 
 ```
