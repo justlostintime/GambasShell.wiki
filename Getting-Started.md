@@ -92,7 +92,7 @@ dim a as integer = 1 ' this will go out of scope/ undefined as soon as a block o
 ? a                  ' this fails as it is already out of scope
 
 ```
-### Looking at what a code block is
+## Looking at what a code block is
 ```
 ' perhaps this is a good time to cover blocks of code in a scripts
 ' gsh executes blocks of code as they are entered, so when we entered
@@ -162,7 +162,7 @@ for i as integer = 0 to 10
 ' take not that if an expression is inside the cli then it must be farther 
 ' surrounded by () so {(expr)} is the correct syntax for an expression.
 ```
-### Iteration Using the expansion variable $"expansion rules"
+## Iteration Using the expansion variable $"expansion rules"
 ```
 'There is a special variable in the shell which is $"expansion expression"
 ' this will be expanded using posix rules to an array of values
@@ -211,7 +211,7 @@ for each i as string in $"base{1..4}with{1..3,20}"
 ' base4with3
 ' base4with20
 ```
-### Expansion with files
+## Expansion with files
 ```
 'We can also iterate through all the file in a directory using $"..."
 
@@ -231,7 +231,7 @@ for each filename as string in $"b*,e*"
 ' we also used enumeration in that statement, b*,e* this listed
 ' both file starting with b and starting with e 
 ```
-### Some Useful gsh commands
+## Some Useful gsh commands
 ```
 ' So we want to find out what we have created/defined
 lvars            ' this lists all the variables in the memory database
@@ -247,7 +247,7 @@ shm              ' will list all the variables stored in the memory database
 
 ' I guess a help command is important
 ```
-### How to get help
+## How to get help
 ```
 help             ' display all the information about the shell
                  ' includes all subs/plugins and gambas keywords
@@ -255,7 +255,7 @@ help str         ' display help for str
 help lvars       ' display information about lvars
 ' all gambas and gsh functions and keywords are supported
 ```
-### Help from the internet
+## Help from the internet
 ```
 google "my search term"    ' this will open the webbrowser with the search results
 
