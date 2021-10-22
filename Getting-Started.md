@@ -159,8 +159,32 @@ for i as integer = 0 to 10
 
 ' take not that if an expression is inside the cli then it must be farther 
 ' surrounded by () so {(expr)} is the correct syntax for an expression.
- 
- 
+```
+### Iteration Using the expansion variable $"expansion rules"
+```
+'There is a special variable in the shell which is $"expansion expression"
+' this will be expanded using posix rules to an array of values
+' it can be used like this
+for each i as integer in $"0..10"
+  echo {i}
+  next
+' this just prints a list of numbers
+echo $"0..10" works too Passing all to cli at once
 
+' Here is a more practical example
+!mkdir stmp
+for each filename as string in $"stmp/MyFile{0..10}"
+  touch {filename}
+  next
+ls stmp
+for each filename as string in $"stmp/MyFile{0..10}"
+  rm {filename}
+  next
+ls stmp
+!rmdir stmp
+
+' notice here the some commands begin with a !. This causes the shell to ignore the 
+' internal function mkdir for instance and use the cli version instead. the ! will
+' always look for the cli version before looking for the internal version.
 
 ```
