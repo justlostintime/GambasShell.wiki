@@ -2,6 +2,8 @@
 
 [Read Gambas Shell Documentation Click Here](https://github.com/justlostintime/GambasShell/wiki/Documentation).
 
+[Getting Started Guide - step by step learning to use gsh shell - Click Here](https://github.com/justlostintime/GambasShell/wiki/Getting-Started).
+
 [See Gambas Shell Examples Click here](https://github.com/justlostintime/GambasShell/wiki/examples).<br>
 [See Shell Code Here](https://github.com/justlostintime/gsh).<br>
 [See SharedMem Code Here](https://github.com/justlostintime/sharedmem).<br>
