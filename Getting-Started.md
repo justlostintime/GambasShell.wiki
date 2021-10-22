@@ -188,5 +188,55 @@ ls stmp
 ' notice here the some commands begin with a !. This causes the shell to ignore the 
 ' internal function mkdir for instance and use the cli version instead. the ! will
 ' always look for the cli version before looking for the internal version.
+' Expansions may be nested and contain pre and post strings.
+for each i as string in $"base{1..4}with{1..3,20}"
+  print i
+  next
+' So the itteration is is nested by each set.
+' this outputs:
+' base1with1
+' base1with2
+' base1with3
+' base1with20
+' base2with1
+' base2with2
+' base2with3
+' base2with20
+' base3with1
+' base3with2
+' base3with3
+' base3with20
+' base4with1
+' base4with2
+' base4with3
+' base4with20
+```
+### Expansion with files
+```
+'We can also iterate through all the file in a directory using $"..."
+```
+for each filename as string in $"*"
+  print "Print File Name = " ;filename
+  echo file name = {filename}
+  next
+
+' Notice that you can mix and match cli and gambas statements
+' this time only starting with a 'b'
+
+for each filename as string in $"b*,e*"
+  print "Print File Name = " ;filename
+  echo file name = {filename}
+  next
+
+' we also used enumeration in that statement, b*,e* this listed
+' both file starting with b and starting with e 
+
+
+
+
+
+
+
+
 
 ```
