@@ -5,6 +5,9 @@ You can copy and paste any part of this directly into the gsh interactive shell
 ' but is also very useful as a learning environment for programming.
 ' Exploring the language and programming concept. 
  
+
+
+
 ' A few points to understand about gsh before we begin programming
 ' gsh saves and loads it's context at the beginning and end of each shell session
 ' so defined variables and subroutines persist form invocation to invocation
@@ -34,7 +37,7 @@ You can copy and paste any part of this directly into the gsh interactive shell
 ' with a env!PWD
 '
 ' 
-' We will assume the user is familure with other linux shell environments
+' We will assume the user is familiar with other linux shell environments
 ' Lets get started with the most basic 
 
 ' Create Variables
@@ -46,7 +49,7 @@ $a = 100               ' create a gsh Shell variable. Can Be accessed from all o
 ' arrays and object data type are immutable, that is they may not be updated after being saved.
 ' so the following method of updating these must be used
 $a = ["this", "and", "that"]    ' create an arrays
-?? $a                           ' ?? is shortform for print contents of and object or arrays
+?? $a                           ' ?? is short form for print contents of and object or arrays
 edit a                          ' this will allow us to directly edit the content of the variable Notice the $ is not used
 
 ' so we can access the elements in the normal way
@@ -87,7 +90,7 @@ dim a as integer = 1 ' this will go out of scope/ undefined as soon as a block o
 dim as as integer = 1 
 ' as soon as we pressed return it was executed and immediately when out of scope
 ' this is because there was no surrounding code block.
-' these are any naturale cambas code structure . if - endif, while - wend, etc
+' these are any natural gambas code structure . if - endif, while - wend, etc
 ' so the following would be valid
 while true
   dim a as integer = 1
