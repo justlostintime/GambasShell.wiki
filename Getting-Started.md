@@ -214,7 +214,7 @@ for each i as string in $"base{1..4}with{1..3,20}"
 ### Expansion with files
 ```
 'We can also iterate through all the file in a directory using $"..."
-```
+
 for each filename as string in $"*"
   print "Print File Name = " ;filename
   echo file name = {filename}
@@ -230,12 +230,34 @@ for each filename as string in $"b*,e*"
 
 ' we also used enumeration in that statement, b*,e* this listed
 ' both file starting with b and starting with e 
+```
+### Some Useful gsh commands
+```
+' So we want to find out what we have created/defined
+lvars            ' this lists all the variables in the memory database
+lsubs            ' this lists all the subroutines/plugins in gsh
+lclass           ' this lists all the classes defined in gsh
+lsclasses        ' this will list all the classes and thier 
+                 ' methods/variables
+' Not that all these commands can accept a variable/class/sub name as well
+clearvars        ' Clears all gsh shell variables created by the user
+clearsubs        ' clears all loaded subs from memory. they are reloaded when needed
+                 ' be careful if you have not saved your work it is lost
+shm              ' will list all the variables stored in the memory database
 
-
-
-
-
-
+' I guess a help command is important
+```
+### How to get help
+```
+help             ' display all the information about the shell
+                 ' includes all subs/plugins and gambas keywords
+help str         ' display help for str
+help lvars       ' display information about lvars
+' all gambas and gsh unctions and keywords are supported
+```
+### Help from the internet
+```
+google "my search term"    ' this will open the webbrowser with the search results
 
 
 
