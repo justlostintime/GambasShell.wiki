@@ -25,7 +25,7 @@ echo this is the message : $a
 Outputs:
 this is the message : This Message
 ```
-## Stdout StdIn StdErr redirection in gsh
+## Stdout StdIn StdErr redirection in Gambas Shell
 ```
 ' Method for inputing data into a cli command
 ' gsh shell variable
