@@ -162,12 +162,25 @@ for i as integer = 0 to 10
 ## Iteration Using the expansion variable $"expansion rules"
 ```
 'There is a special variable in the shell which is $"expansion expression"
-' this will be expanded using posix rules to an array of values
+' this will be expanded using bash/csh expansion rules to an array of values
 ' it can be used like this
 for each i as integer in $"0..10"
   echo {i}
   next
-' this just prints a list of numbers
+
+for each i as string in $"a..z"
+  echo {i}
+  next
+
+for each i as integer in $"10..0"
+  echo {i}
+  next
+
+for each i as string in $"z..a"
+  echo {i}
+  next
+
+' this just prints a list of numbers or letters
 echo $"0..10" works too Passing all to cli at once
 
 ' Here is a more practical example
