@@ -35,13 +35,12 @@ cat < $a
 for i as integer = 0 to 2
 cat < i
 next
-' a string of text as input
-cat < "this is a string of text"
 
-' a file as input, it must begin with a ./ or contain some / ~ characters or it is assumed to be a gambas variable
+' a file as input, it must begin with a ./,  ~/ or / or be enclosed in quotes or it is assumed to be a Gambas variable
 cat < ./thisfile
 cat < ~/thisfile
 cat < ../ThisFile
+cat < "thisfile"
 
 ' From a gsh function
 cat < ThisFunc(xxx)
