@@ -37,8 +37,9 @@ You can copy and paste any part of this directly into the gsh interactive shell
 ' 
 ' We will assume the user is familiar with other linux shell environments
 ' Lets get started with the most basic 
-
-' Create Variables
+```
+## ' Creating Variables
+```
 $a = 100               ' create a gsh Shell variable. Can Be accessed from all open gsh shells 
                        ' by default
 ? $a                   ' ? mark is short form for print
