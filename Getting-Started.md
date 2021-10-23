@@ -151,18 +151,18 @@ for i as integer = 0 to 10
 ' used to denote the gsh shell variable.
 ' here is a more complex example:
 
-$a = ["a","b","c"]
+$a = ["a","b","c", "d","e","f","g","h","i","j"]
 for i as integer = 0 to 10
-   echo the value of i {(i*20)} {($a[1] & "obby")} and the array is $a
+   echo the value of i {(i*20)} {($a[i] & "obby")} and the array is $a
    next
 
 ' take not that if an expression is inside the cli then it must be farther 
 ' surrounded by () so {(expr)} is the correct syntax for an expression.
 ```
-## Iteration Using the expansion variable $"expansion rules"
+## Iteration Using the enumeration variable $"Expansion/Enumerate rules"
 ```
-'There is a special variable in the shell which is $"expansion expression"
-' this will be expanded using bash/csh expansion rules to an array of values
+'There is a special variable in the shell which is $"expansion/enumerate expression"
+' this will be expanded/enumerated using bash/csh expansion/enumerate rules to an array of values
 ' it can be used like this
 for each i as integer in $"0..10"
   echo {i}
@@ -180,8 +180,11 @@ for each i as string in $"z..a"
   echo {i}
   next
 
-' this just prints a list of numbers or letters
-echo $"0..10" works too Passing all to cli at once
+' The above examples just print a list of enumerated 
+' numbers or letters
+
+echo $"0..10" 
+' works too Passing enumerated all the values to cli at once.
 
 ' Here is a more practical example
 !mkdir stmp
@@ -198,11 +201,12 @@ ls stmp
 ' notice here the some commands begin with a !. This causes the shell to ignore the 
 ' internal function mkdir for instance and use the cli version instead. the ! will
 ' always look for the cli version before looking for the internal version.
-' Expansions may be nested and contain pre and post strings.
+' Expansions/Enumeration may be nested and contain pre and post strings.
+
 for each i as string in $"base{1..4}with{1..3,20}"
   print i
   next
-' So the itteration is is nested by each set.
+' So the iteration is is nested by each set.
 ' this outputs:
 ' base1with1
 ' base1with2
@@ -221,7 +225,18 @@ for each i as string in $"base{1..4}with{1..3,20}"
 ' base4with3
 ' base4with20
 ```
-## Expansion with files
+## Expansion/Enumeration using variables
+```
+' In order to use variables as part of the enumeration rules, your will need 
+' to use the enumerate function. $".." is just a short form for this.
+$a  = "a..z"
+$b  = ",10..4"
+for each b as string in enumerate($a & $b)
+  print b
+  next
+
+```
+## Expansion/Enumeration with files
 ```
 'We can also iterate through all the file in a directory using $"..."
 
