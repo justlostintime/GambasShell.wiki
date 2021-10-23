@@ -25,6 +25,47 @@ echo this is the message : $a
 Outputs:
 this is the message : This Message
 ```
+## Stdout StdIn StdErr redirection in gsh
+```
+' Method for inputing data into a cli command
+' gsh shell variable
+$a = "this is an input string"
+cat < $a
+' Gambas Variable
+for i as integer = 0 to 2
+cat < i
+next
+' a string of text as input
+cat < "this is a string of text"
+
+' a file as input, it must begin with a ./ or contain some / ~ characters or it is assumed to be a gambas variable
+cat < ./thisfile
+cat < ~/thisfile
+cat < ../ThisFile
+
+' From a gsh function
+cat < ThisFunc(xxx)
+
+' Redirected output and error output in gsh
+' Shell variable
+ls -l > $a
+print $a
+'Gambas variable
+begin
+ dim a as string
+ ls -l  > a
+ print a
+end
+
+' To a file , the name must start with a ./ ~/ or /  or be enclosed in ".."
+ls -l > ./thisfile
+ls -l > ~/thisfile
+ls -l > "bin/thisfile"
+
+' to a gsh function
+ls -l > myfunc()          ' this function will be call repeatedly for each write from the cli
+
+```
 ## Pipe fitting in the Gambas Shell
 Here are some examples of using the full features of the gsh cli interface
 ```
