@@ -43,7 +43,7 @@ cat < ../ThisFile
 cat < "thisfile"
 
 ' From a gsh function
-cat < ThisFunc(xxx)
+cat < ThisFunc parm1              ' notice that you don't use () to enclose the parameters
 
 ' Redirected output and error output in gsh
 ' Shell variable
@@ -62,7 +62,13 @@ ls -l > ~/thisfile
 ls -l > "bin/thisfile"
 
 ' to a gsh function
-ls -l > myfunc()          ' this function will be call repeatedly for each write from the cli
+ls -l > myfunc            ' this function will be call repeatedly
+                          ' for each write from the cli
+
+' In all cases it is possible to use {} on the command line to cause the 
+' runtime evaluation of some value
+ls - l > { $a & "this"}
+cat < { $a * "this"}
 
 ```
 ## Pipe fitting in the Gambas Shell
