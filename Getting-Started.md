@@ -47,11 +47,11 @@ $a = 100               ' create a gsh Shell variable. Can Be accessed from all o
 ' and its child tasks.
 ' gsh shell Variables are stored in the gsh shell context, and saved and loaded by default at each 
 ' shell exit and start
-' gsh shell variables are dynamically types at runtime, and may contain most gambas data types.
+' gsh shell variables are dynamically types at runtime, and may contain most Gambas data types.
 ' arrays and object data type are immutable, that is they may not be updated after being saved.
 ' so the following method of updating these must be used
 $a = ["this", "and", "that"]    ' create an arrays
-?? $a                           ' ?? is short form for print contents of and object or arrays
+?? $a                           ' ?? is short form for print contents of an object or arrays
 edit a                          ' this will allow us to directly edit the content of the variable
                                 ' Notice the $ is not used
 
@@ -97,7 +97,7 @@ dim a as integer = 1 ' this will go out of scope/ undefined as soon as a block o
 dim as as integer = 1 
 ' as soon as we pressed return it was executed and immediately when out of scope
 ' this is because there was no surrounding code block.
-' these are any natural gambas code structure . if - endif, while - wend, etc
+' these are any natural Gambas code structure . if - endif, while - wend, etc
 ' so the following would be valid
 while true
   dim a as integer = 1
@@ -106,7 +106,7 @@ while true
   wend
 ' notice the auto indent as you type
 ' anyway the While - wend form a code block that contains the a and it is valid in the
-'  scope of the Block of gambas code.
+'  scope of the Block of Gambas code.
 
 ' now this can be a but clumsy so the shell provides a begin.end or { .. }
 ' these actually do nothing during execution only let the shell know to execute all
@@ -128,8 +128,8 @@ run
 ' enter 
 edit lambda
 ' this will open the last executed block of code you entered
-' Now I am going to assume you have done some gambas programming
-' Inside a block of code any gambas code is valid, also linux cli commands can be used
+' Now I am going to assume you have done some Gambas programming
+' Inside a block of code any Gambas code is valid, also linux cli commands can be used
 ' as part of the code block
 
  for i as integer = 0 to 10
@@ -139,7 +139,7 @@ edit lambda
 ' again this executes as soon as we end the block with next
 run
 ' executes it again
-' We can mix Shell variables with gambas variables inside our code blocks
+' We can mix Shell variables with Gambas variables inside our code blocks
 
 $a = ["a","b","c"]
 for i as integer = 0 to 10
@@ -246,7 +246,7 @@ for each filename as string in $"*"
   echo file name = {filename}
   next
 
-' Notice that you can mix and match cli and gambas statements
+' Notice that you can mix and match cli and Gambas statements
 ' this time only starting with a 'b'
 
 for each filename as string in $"b*,e*"
@@ -263,7 +263,7 @@ for each filename as string in $"b*,e*"
 lvars            ' this lists all the variables in the memory database
 lsubs            ' this lists all the subroutines/plugins in gsh
 lclass           ' this lists all the classes defined in gsh
-lsclasses        ' this will list all the classes and thier 
+lsclasses        ' this will list all the classes and their 
                  ' methods/variables
 ' Not that all these commands can accept a variable/class/sub name as well
 clearvars        ' Clears all gsh shell variables created by the user
@@ -283,7 +283,7 @@ help lvars       ' display information about lvars
 ```
 ## Help from the internet
 ```
-google "my search term"    ' this will open the webbrowser with the search results
+google "my search term"    ' this will open the web browser with the search results
 
 
 
