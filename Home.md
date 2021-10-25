@@ -8,7 +8,7 @@
 [See Shell Code Here](https://github.com/justlostintime/gsh).<br>
 [See SharedMem Code Here](https://github.com/justlostintime/sharedmem).<br>
 
-**Gsh** is a general purpose shell much like bash or sh which may be used for interactive terminal sessions or job control. The major difference being the use of complete Gambas3 Basic syntax with language extension to allow cli pipes and redirection  where required. 
+**Gsh** is a general purpose shell much like bash or sh which may be used for interactive terminal sessions or job control. The major difference being the use of complete Gambas3 Basic syntax with language extension to allow cli pipes and redirection when required. 
 
 One of it's extended features is the ability to share data between running processes and to store the state and environment between invocations.
 Interactively function can be created and tested individually. And later compiled into a single Gambas script.
