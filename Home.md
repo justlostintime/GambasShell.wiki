@@ -1,7 +1,7 @@
 # **Gambas Shell(gsh)** 
 
 [Read Gambas Shell Documentation Click Here](https://github.com/justlostintime/GambasShell/wiki/Documentation).
-
+[Whats new in latest release]https://github.com/justlostintime/GambasShell/wiki/WhatsNew)
 [Getting Started Guide - step by step learning to use gsh shell - Click Here](https://github.com/justlostintime/GambasShell/wiki/Getting-Started).
 
 [See Gambas Shell Examples Click here](https://github.com/justlostintime/GambasShell/wiki/examples).<br>
