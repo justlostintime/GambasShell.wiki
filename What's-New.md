@@ -1,4 +1,4 @@
-## CLi command can now be inline with Gambas/gsh statements
+## Cli command line can now be inline with Gambas/gsh statements
 It is now possible to include a linux command line into a gambas statement with the use of back ticks \`
 as a simple example:
 ```
