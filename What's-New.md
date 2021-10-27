@@ -7,7 +7,7 @@ if `ls -l | tr [a-z] [A-Z] > $a` = 0 then
 else
     echo the command failed
 endif
-
+```
 Unlike bash, csh and sh, back ticks return the exit code of the last command executed.
 
 ## Added some Useful Plugins/commands
