@@ -12,7 +12,7 @@ Gambas Shell V1.3
 
 **Gambas Shell - gsh - 1.3 - Table of Contents**
 
-` `TOC \f \o "1-9" \h[Introduction	6](#__RefHeading___Toc209_2876409098)
+[Introduction	6](#__RefHeading___Toc209_2876409098)
 
 [Requirements	8](#__RefHeading___Toc209_1961539047)
 
@@ -156,7 +156,7 @@ Gambas Shell V1.3
 
 [\[0\]findpattern/replacepattern/	36](#__RefHeading___Toc616_1004977946)
 
-[`Linux cli` Back Ticks - Execute cli and return exit code	36](#__RefHeading___Toc139_3697558090)
+[\`Linux cli\` Back Ticks - Execute cli and return exit code	36](#__RefHeading___Toc139_3697558090)
 
 ["#{expression}"	37](#__RefHeading___Toc618_1004977946)
 
