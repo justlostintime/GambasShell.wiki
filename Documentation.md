@@ -1409,14 +1409,14 @@ findpattern 				is a regular expression to locate in the history entry.
 
 replacepattern 			is the text to use to replace the matching entry.
 
-##### **`Linux cli`  Back Ticks - Execute cli and return exit code**
+##### **\`Linux cli\`  Back Ticks - Execute cli and return exit code**
 ` `This will Execute the the linux command line and returns the exit code of the last command
 
 example:
 
-if `ls / > $a` = 0 then  print " the command worked\n" ; $a
+if \`ls / > $a\` = 0 then  print " the command worked\n" ; $a
 
-This may be used Anywhere a gambas function may be called
+This may be used Anywhere a gambas function may be called.
 
 ##### **"#{expression}"**
 Evaluate the expression immediately and replace text with evaluated expression.
