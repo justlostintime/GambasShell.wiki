@@ -1,3 +1,15 @@
+## CLi command can now be inline with Gambas/gsh statements
+It is now possible to include a linux command line into a gambas statement with the use of back ticks \`
+as a simple example:
+```
+if `ls -l | tr [a-z] [A-Z] > $a` = 0 then
+    print $a
+else
+    echo the command failed
+endif
+
+Unlike bash, csh and sh, back ticks return the exit code of the last command executed.
+
 ## Added some Useful Plugins/commands
 google - search for info online and display results in the firefox browser
 
