@@ -1,3 +1,10 @@
+## Automated update process more completely
+Corrected how gsh detected new updates, correctly updates the base subs and classes of the gsh environment.
+
+## ClearSubs and ClearClass , lsubs, lclass updated
+clearsubs and clearclass  both now prompt for unsaved classes
+lcass, lsub both now display in same formatted way
+
 ## Cli command line can now be inline with Gambas/gsh statements
 It is now possible to include a linux command line into a gambas statement with the use of back ticks \`
 as a simple example:
