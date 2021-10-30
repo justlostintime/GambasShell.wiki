@@ -453,6 +453,7 @@ One of the most important commands is **lsubs,** which will lists the loaded plu
 ######
 ######
 ###### ***Example Help session***
+```
 \> Help var
 
 Please select Choice using number 
@@ -472,7 +473,7 @@ Please select Choice using number
 \13) varwrite
 
 \> 2
-
+```
 Output is display as a full text screen as follows:
 
 ***Help result is output using cli command  less in the same format as man pages:***
