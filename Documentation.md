@@ -477,7 +477,7 @@ Please select Choice using number
 Output is display as a full text screen as follows:
 
 ***Help result is output using cli command  less in the same format as man pages:***
-
+```
 NAME 
 VarPtr 
 Pointer = VarPtr ( Variable ) 
@@ -493,10 +493,13 @@ Do not use it to deal with char \*\*, because the contents of a Gambas string va
 
 See also 
 `	`\* External\_Function\_Management
+
+```
+
 ### **Documenting Built-Ins/Subs/Plugins**
 `	`The documentation for each built -in command and user function is located inside the script file for that function and uses the following syntax:
 
-
+```
 myssub() ‘ This one line will be printed in the help summary list
 
 ‘’function description,,,
@@ -530,6 +533,7 @@ Sub jobs(Optional varname As String = "") As Boolean ' Job Control
 ''          job info can be accessed by Process
 
 ''                  using sharedmem["pid.p[processid]"] example sharedmem["pid.p098765"]
+```
 ### **Overview of Interactive and Script Syntax**
 All Gambas3 syntax and variable types are available with Linux cli extensions.
 
