@@ -12,7 +12,7 @@
 
 **Gambas Shell - gsh - 1.3 - Table of Contents**
 
-[Introduction	6](#__RefHeading___Toc209_2876409098)
+[Introduction	6](#Introduction)
 
 [Requirements	8](#__RefHeading___Toc209_1961539047)
 
