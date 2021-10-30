@@ -6,13 +6,12 @@ Version 1.3
 
 Gambas Shell - gsh - 1.3 - Table of Contents
 
-[Introduction 6](#introduction)
-[Requirements 8](#requirements)
-[Installation 9](#installation)
-[Quick Overview 10](#quick-overview)
-[Getting Started 10](#getting-started)
-[Help System - Gambas/Gsh/Linux CLI combined
-12](#help-system---gambasgshlinux-cli-combined)
+[Introduction 6](#introduction)\
+[Requirements 8](#requirements)\
+[Installation 9](#installation)\
+[Quick Overview 10](#quick-overview)\
+[Getting Started 10](#getting-started)\
+[Help System - Gambas/Gsh/Linux CLI combined12](#help-system---gambasgshlinux-cli-combined)\
 
 [Example Help session 12](#example-help-session)
 
