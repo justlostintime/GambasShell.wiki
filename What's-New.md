@@ -1,3 +1,5 @@
+## Extended editable datatypes, improved display of more, datatypes
+
 ## Automated update process more completely
 Corrected how gsh detected new updates, correctly updates the base subs and classes of the gsh environment.
 
