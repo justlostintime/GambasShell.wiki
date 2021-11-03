@@ -1,3 +1,5 @@
+## Cleaner, hopefully more complete update process
+
 ## Extended editable datatypes, improved display of more, datatypes
 
 ## Automated update process more completely
