@@ -1,5 +1,19 @@
 # Gambas Shell Script Examples
 
+## Calling a shell variable as if it were a function
+Shell variables can be called as if they were functions with the use of the @ operator\
+This allows any variable to be executed, any output from this call is returned in a string[] array.\
+Parameters may be passed into the variable call by adding a (var1,.....).\
+Parameters inside the variable function are referenced as $0...$n
+```
+Defined as: 
+   $a = "For i as integer = 0 to 2\nprint i, $0, $1\nnext"
+   ?? @a("This message",34)
+output:
+   0 This Message 34
+   1 This Message 34
+   2 This Message 34
+```
 ## Passing Gambas values to a Linux CLI
 ```
 For i as integer = 0 to 10
@@ -67,8 +81,9 @@ ls -l > myfunc            ' this function will be call repeatedly
 
 ' In all cases it is possible to use {} on the command line to cause the 
 ' runtime evaluation of some value
+As of 1.3.98 no longer supported
 ls - l > { $a & "this"}
-cat < { $a * "this"}
+cat < { $a & "this"}
 
 ```
 ## Pipe fitting in the Gambas Shell
@@ -137,6 +152,17 @@ cat |< numgen |< ls / | less
 
 ' you can mix and match all of the above
 
+```
+## Using Enumeration and Expansion in a gambas script
+It is possible to use both expansion and enumeration in a gambas program line in script.
+The following section detail the syntax of a enumeration or expansion. Here we outline how to
+use it in gambas script.
+```
+for each i as integer in $"0..10"                ' this is an enumeration
+for each s as string in $"Dname{1..3}ext{a..c}"  ' this is a textual enumeration
+For each s as string in $"*.*"                   ' this is a file name expansion
+For each s as string in $"**/*.*"                ' This is a recursive file expansion if globstar is true
+for each s as string in $"dir{a..c}/*.*"         ' this is an enumerated file expansion
 ```
 ## Examples of expansion in scripts
 ```
