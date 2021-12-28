@@ -1,3 +1,15 @@
+## Release  1.3.98
+Updates to variable and function identifiers to correctly allow _ or $ as part of the name, be careful as a $ in front still
+caused the use of shell variables.\
+Added function objdef which will return the text class/type name of an object of variable.\
+Cleaned up using a variable as a function, parameter passing using $0...$n\
+Calls now return string[] one entry for each line returned
+```
+   $a = "for i as integer = 0 to 9\nprint i;;$0;;\nnext"
+   ?? @a("This msg")
+outputs:
+   1 This msg 2 This msg 3 This msg 4 This msg 5 This msg 6 This msg 7 This msg 8 This msg 9 This msg
+```
 ## Cleaner, hopefully more complete update process
 
 ## Extended editable datatypes, improved display of more, datatypes
