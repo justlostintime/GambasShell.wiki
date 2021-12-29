@@ -12,16 +12,16 @@
 **Gsh** is a general purpose shell much like bash or sh which may be used for interactive terminal sessions or job control. The major difference being the use of complete Gambas3 Basic syntax with language extension to allow cli pipes and redirection when required. 
 
 One of it's extended features is the ability to share data between running processes and to store the state and environment between invocations.
-Interactively function can be created and tested individually. And later compiled into a single Gambas script.
+Interactively functions can be created and tested individually. And later compiled into a single Gambas script.
 
-Gsh required Gambas version >= 3.15.3 or daily build be installed as it’s base Gambas release.
+Gsh required Gambas version >= 3.15.3 or the daily  build be installed as it’s base Gambas release.
 
 Some of the differences are that redirection is to and from Global variable or functions as well as files. These variable work through an in memory database. Global variables  may be loaded and saved to from files. The functions may open and feed data from a file for example.
 
-The in memory database is utilized though out the shell to store persistent values and use the $varname notation through out scripts and interactive sessions. This is important to understand as gsh compiles and executes blocks of code as they are completed from the command line or read from a script file.
+The in memory database is utilized throughout the shell to store persistent values and use the $varname notation throughout scripts and interactive sessions. This is important to understand as gsh compiles and executes blocks of code as they are completed from the command line or read from a script file.
 
 Code blocks are defined as any section of code containing Gambas syntax block as examples for-next, if-endif  etc.
-To allow programs to be entered for one time use lambda-end notation has been added to the valid syntax.
+To allow programs to be entered for one time use do ... done,  begin..end or { ..} notation has been added to the valid syntax.
 
 The remainder of this document attempts to describe the Gambas shell interface and general usage.
 
