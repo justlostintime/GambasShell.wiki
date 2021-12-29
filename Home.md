@@ -59,13 +59,13 @@ Optionally the  fortune app.  The onstart() default startup will try to run itâ€
 
 **# Installation**
 
-Updated for version 1.3.100 new install procedure
+Updated for version 1.3.100 new install procedure\
     from [Gambas Shell Repository](https://github.com/justlostintime/GambasShell)\
-    download the installer for you distribution
-    install the installer for example:
-       sudo apt install ./gshinstall_1.0.44-1_all.deb
-    then once that is installed:
-       sudo gshinstall
+    download the installer for you distribution\
+    install the installer for example:\
+       sudo apt install ./gshinstall_1.0.44-1_all.deb\
+    then once that is installed:\
+       sudo gshinstall\
     and follow directions.
 
 
