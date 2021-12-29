@@ -25,7 +25,9 @@ To allow programs to be entered for one time use do ... done,  begin..end or { .
 
 The remainder of this document attempts to describe the Gambas shell interface and general usage.
 
-The development of this shell started as a test program and fun project for the in memory database and sort of just grew. I enjoy using it now in the day to day operation at work and home.. enjoy!
+The development of this shell started as an interactive test program. It has now developed enough that I use it as my daily driver.
+
+Enjoy! 
 
 # **Requirements**
 
