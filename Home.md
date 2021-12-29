@@ -57,7 +57,7 @@ An installable version of gsh and sharedmem are included the data section of pro
 
 Optionally the  fortune app.  The onstart() default startup will try to run it…. 
 
-**# Installation**
+# **Installation**
 
 Updated for version 1.3.100 new install procedure\
     from [Gambas Shell Repository](https://github.com/justlostintime/GambasShell)\
@@ -68,6 +68,7 @@ Updated for version 1.3.100 new install procedure\
        sudo gshinstall\
     and follow directions.
 
+# Manual Install method
 
 Add Repositories for ubuntu/debian  based distros to install Gambas3 repository.
 
