@@ -269,7 +269,7 @@ lsclasses        ' this will list all the classes and their
 clearvars        ' Clears all gsh shell variables created by the user
 clearsubs        ' clears all loaded subs from memory. they are reloaded when needed
                  ' be careful if you have not saved your work it is lost
-shm              ' will list all the variables stored in the memory database
+lshm             ' will list all the variables stored in the memory database
 
 ' I guess a help command is important
 ```
