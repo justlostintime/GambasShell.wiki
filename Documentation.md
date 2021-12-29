@@ -107,7 +107,6 @@ From here:
 
 sudo apt install fortune
 
-# Installation
 # **Installation**
 
 Add Repositories for ubuntu/debian based distros to install Gambas3 repository.
@@ -128,13 +127,12 @@ Updated for version >= 1.3.50 new install procedure\
 ```
     and follow directions.
 
-# Manual Install method
+## Manual Install method
 
 Add Repositories for ubuntu/debian  based distros to install Gambas3 repository.
-
+```
 	sudo add-apt-repository ppa:gambas-team/gambas-daily && apt-get update
-
-Install shared memory library. These are available from this git repository. download and change to the directory containing the installation packages.
+```
 From Here Download [SharedMem](https://github.com/justlostintime/GambasShell/tree/master/components/SharedMem)
 ```
         sudo apt install ./gambas3-westwood-sharedmem_3.15.2-0ubuntu30_all.deb
@@ -142,52 +140,22 @@ From Here Download [SharedMem](https://github.com/justlostintime/GambasShell/tre
         dpkg --force-all -i gambas3-westwood-sharedmem_3.15.2-0ubuntu30_all.deb 
 ```
 From Here Download [gb.scripter](https://github.com/justlostintime/GambasShell/tree/master/components/gb.scripter)
+```
        sudo apt install ./gambas3-gb.scripter-3.16.90.tar.gz
-
+```
 Install Gambas shell gsh. From Here Download [gsh](https://github.com/justlostintime/GambasShell/tree/master/gsh)
 ```
         sudo apt install ./gsh_1.3.1-0ubuntu18_all.deb(or what ever latest version is)
       or
         dpkg -- force-all -i gsh_1.1-0ubuntu18_all.deb : if you need to force the install
 ```
-Making gsh your default shell:
+## Making gsh your default shell:
 ```
         sudo vi /etc/shells
         add /usr/bin/gsh   at end of file
         save the file
         chsh  -s /usr/bin/gsh
 ```
- 
-Sharedmem and gsh may be downloaded from
-
-[**https://github.com/justlostintime/GambasShell**](https://github.com/justlostintime/GambasShell)
-
-Download the correct version for your distro.
-
-The Gambas Shell wiki with documentation and details can be found at
-
-[**https://github.com/justlostintime/GambasShell/wiki**](https://github.com/justlostintime/GambasShell/wiki)
-
-Add repositories.
-
-**sudo add-apt-repository -y ppa:gambas-team/gambas3 && sudo apt-get
-update**
-
-Install Gambas.
-
-**sudo apt install gambas3**
-
-Change the directory to where you downloaded gsh/sharedmem.
-
-Install shared memory library.
-
-**sudo apt install ./gambas3-westwood-sharedmem_3.15-0ubuntu38_all.deb**
-
-Install Gambas shell gsh.
-
-**Sudo apt install ./gsh_1.3.1-0ubuntu18_all.deb(or most current from
-site)**
-
 To make gsh shell available as a login shell.
 
 **sudo vi /*etc/*shells**
@@ -263,7 +231,7 @@ script or defaults to the system copy.
 Almost all editable functions and variables may be edited with the built
 in **edit** command.
 
-One of the most important commands is **lsubs,** which willlists the
+One of the most important commands is **lsubs,** which will lists the
 loaded plugins/command scripts and the version of that command being
 used -- system/user/in-mem. The gsh image is saved and loaded at each
 gsh invocation. Variables and subs are not stored to individual files
