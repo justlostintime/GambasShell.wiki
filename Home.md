@@ -59,6 +59,12 @@ Optionally the  fortune app.  The onstart() default startup will try to run itâ€
 
 # **Installation**
 
+Add Repositories for ubuntu/debian based distros to install Gambas3 repository.
+```
+sudo add-apt-repository ppa:gambas-team/gambas-daily && apt-get update
+sudo apt-get upgrade
+```
+
 Updated for version 1.3.100 new install procedure\
     from [Gambas Shell Repository](https://github.com/justlostintime/GambasShell)\
     download the installer for you distribution\
