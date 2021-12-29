@@ -59,6 +59,16 @@ Optionally the  fortune app.  The onstart() default startup will try to run itâ€
 
 **# Installation**
 
+Updated for version 1.3.100 new install procedure
+    from [Gambas Shell Repository](https://github.com/justlostintime/GambasShell)\
+    download the installer for you distribution
+    install the installer for example:
+       sudo apt install ./gshinstall_1.0.44-1_all.deb
+    then once that is installed:
+       sudo gshinstall
+    and follow directions.
+
+
 Add Repositories for ubuntu/debian  based distros to install Gambas3 repository.
 
 	sudo add-apt-repository ppa:gambas-team/gambas-daily && apt-get update
@@ -66,8 +76,8 @@ Add Repositories for ubuntu/debian  based distros to install Gambas3 repository.
 Install shared memory library. These are available from this git repository. download and change to the directory containing the installation packages.
 
         sudo apt install ./gambas3-westwood-sharedmem_3.15.2-0ubuntu30_all.deb
-      or
-        dpkg --force-all -i gambas3-westwood-sharedmem_3.15.2-0ubuntu30_all.deb : if you need to force the install
+      or: if you need to force the install
+        dpkg --force-all -i gambas3-westwood-sharedmem_3.15.2-0ubuntu30_all.deb 
 
 Install Gambas shell gsh.
 
