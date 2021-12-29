@@ -80,9 +80,9 @@ Updated for version >= 1.3.50 new install procedure\
 # Manual Install method
 
 Add Repositories for ubuntu/debian  based distros to install Gambas3 repository.
-
+```
 	sudo add-apt-repository ppa:gambas-team/gambas-daily && apt-get update
-
+```
 Install shared memory library. These are available from this git repository. download and change to the directory containing the installation packages.
 From Here Download [SharedMem](https://github.com/justlostintime/GambasShell/tree/master/components/SharedMem)
 ```
