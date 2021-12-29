@@ -61,13 +61,12 @@ Optionally the  fortune app.  The onstart() default startup will try to run itâ€
 
 Add Repositories for ubuntu/debian based distros to install Gambas3 repository.
 ```
-sudo add-apt-repository ppa:gambas-team/gambas-daily && apt-get update
-sudo apt-get upgrade
+       sudo add-apt-repository ppa:gambas-team/gambas-daily && apt-get update
+       sudo apt-get upgrade
 ```
-
-Updated for version 1.3.100 new install procedure\
+Updated for version >= 1.3.50 new install procedure\
     from [Gambas Shell Repository](https://github.com/justlostintime/GambasShell)\
-    download the installer for you distribution\
+    download the installer for your distribution\
     install the installer for example:
 ```
        sudo apt install ./gshinstall_1.0.44-1_all.deb
@@ -85,22 +84,26 @@ Add Repositories for ubuntu/debian  based distros to install Gambas3 repository.
 	sudo add-apt-repository ppa:gambas-team/gambas-daily && apt-get update
 
 Install shared memory library. These are available from this git repository. download and change to the directory containing the installation packages.
-
+From Here Download [SharedMem](https://github.com/justlostintime/GambasShell/tree/master/components/SharedMem)
+```
         sudo apt install ./gambas3-westwood-sharedmem_3.15.2-0ubuntu30_all.deb
       or: if you need to force the install
         dpkg --force-all -i gambas3-westwood-sharedmem_3.15.2-0ubuntu30_all.deb 
+```
+From Here Download [gb.scripter](https://github.com/justlostintime/GambasShell/tree/master/components/gb.scripter)
+       sudo apt install ./gambas3-gb.scripter-3.16.90.tar.gz
 
-Install Gambas shell gsh.
-
+Install Gambas shell gsh. From Here Download [gsh](https://github.com/justlostintime/GambasShell/tree/master/gsh)
+```
         sudo apt install ./gsh_1.3.1-0ubuntu18_all.deb(or what ever latest version is)
       or
         dpkg -- force-all -i gsh_1.1-0ubuntu18_all.deb : if you need to force the install
-
+```
 Making gsh your default shell:
-
+```
         sudo vi /etc/shells
         add /usr/bin/gsh   at end of file
         save the file
         chsh  -s /usr/bin/gsh
-
+```
  
