@@ -108,13 +108,15 @@ while true
 ' anyway the While - wend form a code block that contains the a and it is valid in the
 '  scope of the Block of Gambas code.
 
-' now this can be a but clumsy so the shell provides a begin.end or { .. }
+' now this can be a but clumsy so the shell provides a Do...done
+' Where done is an alias for **loop until true**, 
+' Alternately you can use begin..end, {..} these create lambda expressions
 ' these actually do nothing during execution only let the shell know to execute all
 ' the instructions as one block. So lets re-write our example
-{
+do
   dim a as integer = 1
   ? a
-  }
+  done
 ' again notice the automatic indent as you enter the text
 ' and the bock executes immediately after the closing }
 ' if we made a mistake while we were entering the code we can just edit it
