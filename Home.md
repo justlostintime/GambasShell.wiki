@@ -14,7 +14,7 @@
 One of it's extended features is the ability to share data between running processes and to store the state and environment between invocations.
 Interactively functions can be created and tested individually. And later compiled into a single Gambas script.
 
-Gsh required Gambas version >= 3.15.3 or the daily  build be installed as it’s base Gambas release.
+Gsh required Gambas version >= 3.16.3 or the daily  build be installed as it’s base Gambas release.
 
 Some of the differences are that redirection is to and from Global variable or functions as well as files. These variable work through an in memory database. Global variables  may be loaded and saved to from files. The functions may open and feed data from a file for example.
 
@@ -71,6 +71,7 @@ Updated for version >= 1.3.50 new install procedure\
     download the installer for your distribution\
     install the installer for example:
 ```
+       sudo apt install gambas3-dev-tools       (this is required as gbc is no longer installed by default
        sudo apt install ./gshinstall_1.0.44-1_all.deb(or which ever is latest version)
 ```
     then once that is installed:
