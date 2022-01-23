@@ -21,9 +21,10 @@ by the Gambas3 language.
 Posix compliant scripts through the command line. But natively gsh uses
 Gambas3 syntax and constructs.
 
-For Gambas users - **gsh** required Gambas 3.15.2 or greater be
+For Gambas users - **gsh** required Gambas 3.16.3 or greater be
 installed as its base Gambas3 . **gsh** requires a few Gambas3 modules
-**gambas3-runtime**, **gambas3-scripter**, **gambas3-eval-highlight.**
+**gambas3-runtime**, **gambas3-scripter**, **gambas3-eval-highlight.**,
+**gambas3-dev-tools**
 
 Some of the notable extensions to Gambas3 syntax is the linux cli app
 interface which, on top of the expected forms of redirection, allows
@@ -147,9 +148,9 @@ From Here Download [gb.scripter](https://github.com/justlostintime/GambasShell/t
 ```
 Install Gambas shell gsh. From Here Download [gsh](https://github.com/justlostintime/GambasShell/tree/master/gsh)
 ```
-        sudo apt install ./gsh_1.3.1-0ubuntu18_all.deb(or what ever latest version is)
+        sudo apt install ./gsh_1.3.105-0ubuntu18_all.deb(or what ever latest version is)
       or
-        dpkg -- force-all -i gsh_1.1-0ubuntu18_all.deb : if you need to force the install
+        dpkg -- force-all -i gsh_1.105-0ubuntu18_all.deb : if you need to force the install
 ```
 ## Making gsh your default shell:
 ```
