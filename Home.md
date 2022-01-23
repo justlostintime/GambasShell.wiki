@@ -71,7 +71,7 @@ Updated for version >= 1.3.50 new install procedure\
     download the installer for your distribution\
     install the installer for example:
 ```
-       sudo apt install ./gshinstall_1.0.44-1_all.deb
+       sudo apt install ./gshinstall_1.0.44-1_all.deb(or which ever is latest version)
 ```
     then once that is installed:
 ```
@@ -93,7 +93,7 @@ From Here Download [SharedMem](https://github.com/justlostintime/GambasShell/tre
         dpkg --force-all -i gambas3-westwood-sharedmem_3.15.2-0ubuntu30_all.deb 
 ```
 From Here Download [gb.scripter](https://github.com/justlostintime/GambasShell/tree/master/components/gb.scripter)
-       sudo apt install ./gambas3-gb.scripter-3.16.90.tar.gz
+       sudo apt install ./gambas3-gb.scripter-3.16.90.deb
 
 Install Gambas shell gsh. From Here Download [gsh](https://github.com/justlostintime/GambasShell/tree/master/gsh)
 ```
