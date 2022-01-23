@@ -496,7 +496,7 @@ or
 
 gsh uses the C readline and history functions, and it is very
 configurable. For details on keyboard support and configuration, please
-see
+see:
 
 <http://man7.org/linux/man-pages/man3/readline.3.html>
 
@@ -541,7 +541,7 @@ listing of the root directory*
 /initrd.img.old /lib/ /lib32/ /lib64/ /libx32/ /lost+found/ /media/
 /mnt/ /oldhome/ /oldSrvToo/ /opt/ /proc/ /root/ /run/ /sbin/ /srv/
 /srvToo/ /sys/ /tmp/ /usr/ /var/ /vmlinuz /vmlinuz.old*
-
+```
 *echo \*\*/\* would recurse through all directories if \$globstar=true*
 
 *Bash Brace Expansion is also supported*
