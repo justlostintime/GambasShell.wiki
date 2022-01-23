@@ -40,6 +40,7 @@ Gambas3  and C libraries
 Gambas3 libs:
 	
 - gambas3-runtime			>= 3.16.3 
+- gambas3-dev-tools                     >= 3.16.3
 - gambas3-scripter			>= 3.16.3
 - gambas3-dev				>= 3.16.3
 - gambas3-gb-signal			>= 3.16.3
