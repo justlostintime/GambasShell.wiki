@@ -77,35 +77,23 @@ Gambas3 version 3.16.3 or greater
 
 Gambas3 Modules used:
 
-\- gambas3-dev-tools \>= 3.16.3
-
-\- gambas3-runtime \>= 3.16.3
-
-\- gambas3-scripter \>= 3.16.3
-
-\- gambas3-dev \>= 3.16.3
-
-\- gambas3-gb-signal \>= 3.16.3
-
-\- gambas3-gb-pcre \>= 3.16.3
-
-\- gambas3-gb-eval-highlight \>= 3.16.3
-
-\- gambas3-gb-args \>= 3.16.3
-
+\- gambas3-dev-tools \>= 3.16.3\
+\- gambas3-runtime \>= 3.16.3\
+\- gambas3-scripter \>= 3.16.3\
+\- gambas3-dev \>= 3.16.3\
+\- gambas3-gb-signal \>= 3.16.3\
+\- gambas3-gb-pcre \>= 3.16.3\
+\- gambas3-gb-eval-highlight \>= 3.16.3\
+\- gambas3-gb-args \>= 3.16.3\
 \- sharedmem
 
 C Libs used:
 
-libreadline7 or greater version depending on your OS
-
-GNU readline and history libraries
-
-Libc6 or greater
-
-Libpthread-2.27 or greater
-
-sharedmem Component
+**libreadline7** or greater version depending on your OS GNU readline and history libraries\
+**Libc6** or greater\
+**Libpthread-2.27** or greater\
+**westwood-sharedmem** Component\
+**gb.scripter** Component
 
 Optionally the fortune app can be installed as the onstart() default
 startup will try to run it....
@@ -114,10 +102,10 @@ If you want to improve the speed of your scripts then gcc should also be install
 the gambas3 jit to be used at runtime with caching of scripts.
 
 From here:
-
+```
 sudo apt install fortune
 sudo apt install gcc
-
+```
 # **Installation**
 
 Add Repositories for ubuntu/debian based distros to install Gambas3 repository.
