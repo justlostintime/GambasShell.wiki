@@ -1,8 +1,8 @@
 # Gambas Shell gsh
 
-Version 1.3
+Version 1.3.105
 
-**October** 2021
+**Jan 23 2022**
 
 # Introduction
 
@@ -19,7 +19,7 @@ by the Gambas3 language.
 
 **Gsh** is not a Posix compliant shell. Of course it can be used to run
 Posix compliant scripts through the command line. But natively gsh uses
-Gambs3 syntax and constructs.
+Gambas3 syntax and constructs.
 
 For Gambas users - **gsh** required Gambas 3.15.2 or greater be
 installed as its base Gambas3 . **gsh** requires a few Gambas3 modules
@@ -68,23 +68,25 @@ with good old Basic syntax then the usage should not be too difficult.
 
 Gsh has a few important requirements.
 
-Gambas3 version 3.15.2 or greater
+Gambas3 version 3.16.3 or greater
 
 Gambas3 Modules used:
 
-\- gambas3-runtime \>= 3.15.2
+\- gambas3-dev-tools \>= 3.16.3
 
-\- gambas3-scripter \>= 3.15.2
+\- gambas3-runtime \>= 3.16.3
 
-\- gambas3-dev \>= 3.15.2
+\- gambas3-scripter \>= 3.16.3
 
-\- gambas3-gb-signal \>= 3.15.2
+\- gambas3-dev \>= 3.16.3
 
-\- gambas3-gb-pcre \>= 3.15.2
+\- gambas3-gb-signal \>= 3.16.3
 
-\- gambas3-gb-eval-highlight \>= 3.15.2
+\- gambas3-gb-pcre \>= 3.16.3
 
-\- gambas3-gb-args \>= 3.15.2
+\- gambas3-gb-eval-highlight \>= 3.16.3
+
+\- gambas3-gb-args \>= 3.16.3
 
 \- sharedmem
 
@@ -119,7 +121,7 @@ Updated for version >= 1.3.50 new install procedure\
     download the installer for your distribution\
     install the installer for example:
 ```
-       sudo apt install ./gshinstall_1.0.44-1_all.deb
+       sudo apt install ./gshinstall_1.0.47-1_all.deb
 ```
     then once that is installed:
 ```
