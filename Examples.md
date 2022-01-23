@@ -1,5 +1,9 @@
 # Gambas Shell Script Examples
 
+##Videos
+
+[Simple introduction](https://youtu.be/RBBnSzquVu8)
+
 ## Calling a shell variable as if it were a function
 Shell variables can be called as if they were functions with the use of the @ operator\
 This allows any variable to be executed, any output from this call is returned in a string[] array.\
