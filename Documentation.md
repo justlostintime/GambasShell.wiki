@@ -475,63 +475,35 @@ or
   edit     ' with no parameters allows to change the last block of code entered
 ```
 ### gsh Command Line Parameters
-
-#### \--help Display the help pages
-#### -a \--about Displays information about gsh
-#### -C \--cleanup Forces the close of the in-memory database then reopen.
-#### -c \--command Used by the remote ssh or other access for Posix
-compliance, not used in other\
-cases.
-
--d \--service Runs Shell as a service point
-
--D \--dictsize Defines the size of the space reserved for the in memory
-database dictionary.
-
-The default size is 1.5m.
-
--f \--from Executes the content of a global variable. The global
-variable may contain any **gsh**\
-script
-
--h \--help Gets this information
-
--i \--image Loads a specific image from an image file upon start. The
-Image can be viewed
-
-as the total environment. It is possible to have many project
-environments saved.
-
--M \--memsize Defines the starting allocated variable memory size for in
-memory database.
-
-Defaults to 4.5m.
-
--m \--manual Prints the detailed extended help information.
-
--n \--noload Does Not load the image, Its already loaded. This is used
-mainly if
-
-you are not using the default image. Mostly gsh will detect if the
-
-image is already loaded.
-
--r \--runline Executes the following command line.
-
--s \--shmname The name of the in memory database to use. Defaults to
-username.
-
-Two in-memory files are created, data segment and Index/Collection
-segment
-
--S \--single Do Not Use Shared Memory, Only Shared with tasks/threads.
-
--t \--trace Turns on tracing in scripts.
-
--V \--version Displays the version number.
-
--v \--version Displays the version information as gsh starts.
-
+```
+  --help Display the help pages 
+  -a --about Displays information about gsh
+  -C --cleanup Forces the close of the in-memory database then reopen.
+  -c --command Used by the remote ssh or other access for Posix compliance, not used in other cases.
+  -d --service Runs Shell as a service point
+  -D --dictsize Defines the size of the space reserved for the in memory database dictionary.
+      The default size is 2.5m.
+  -f --from Executes the content of a global variable. 
+       The global variable may contain any gsh script
+  -h --help Gets this information.
+  -i --image Loads a specific image from an image file upon start. 
+       The Image can be viewed as the total environment. 
+       It is possible to have many project environments saved.
+  -M --memsize Defines the starting allocated variable memory size for in
+       memory database. Defaults to 20.5m.
+  -m --manual Prints the detailed extended help information.
+  -n --noload Does Not load the image, Its already loaded. 
+       This is used mainly if you are not using the default image.
+       Mostly gsh will detect if the image is already loaded.
+  -r --runline Executes the following command line.
+  -s --shmname The name of the in memory database to use.
+       Defaults to username. Two in-memory files are created, data segment and 
+       Index/Collection segment
+  -S --single Do Not Use Shared Memory, Only Shared with tasks/threads.
+  -t --trace Turns on tracing in scripts.
+  -V --version Displays the version number.
+  -v --version Displays the version information as gsh starts.
+```
 # Keyboard Input and Configuration
 
 gsh uses the C readline and history functions, and it is very
