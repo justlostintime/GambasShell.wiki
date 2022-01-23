@@ -436,7 +436,7 @@ remember that global variables are just that, available to every copy of
 gsh running for the current user upon creation unless gsh is started with the -S or --Single option.
 
 ```
-  $a = "Hello World\"
+  $a = "Hello World"
   ? $a                     ' ? is synonymous for print
 ```
 
@@ -448,9 +448,9 @@ executes each line as an individual block. Which translates to executing an
 individual gambas3 script for each line.
 ```
   $a = 24
-  print \$a
-  $b = \$a
-  print \$b
+  print $a
+  $b = $a
+  print $b
 ```
 
 This is better written as one block of code as follows, since it is
@@ -458,16 +458,16 @@ executed as a single block of code. And a single gambas3 script.
 ```
   Begin           ' creates a lambda function
     $a = 24
-    print \$a
-    $b = \$a
-    print \$b
+    print $a
+    $b = $a
+    print $b
   end
 or
   Do             ' simple code block
     $a = 24
-    print \$a
-    $b = \$a
-    print \$b
+    print $a
+    $b = $a
+    print $b
   done
 ```
 **Note**:If you make an error entering the code you can edit the whole block by simply entering:
@@ -476,7 +476,7 @@ or
 ```
 ### gsh Command Line Parameters
 ```
-  --help Display the help pages 
+  -h --help Display the help pages 
   -a --about Displays information about gsh
   -C --cleanup Forces the close of the in-memory database then reopen.
   -c --command Used by the remote ssh or other access for Posix compliance, not used in other cases.
@@ -515,13 +515,13 @@ see
 The readline7 or greater package must be installed for gsh to work
 correctly.
 
-The shell will run with readline 5 library but it does not pass the
+The shell will run with readline 5 or 6 library but it does not pass the
 signals to the shell program. This causes the about ctrl-c to fail and
 other control sequences to fail as well.
 
 # Current Working Directory
 
-gsh manages the current working directory for the shell environment. The
+Gsh manages the current working directory for the shell environment. The
 processes current working directory is set after each command execution.
 The env variable PWD and the global variable \$pwd are set after each
 function to the current processes working directory.
@@ -544,24 +544,29 @@ For example : ls /\*/\*/gsh/subs would be expanded by the shell to
 
 *Another example would be to echo /\*. this would echo a directory
 listing of the root directory*
-
-*echo /\**
-
+```
+  echo /**
+```
 *outputs:*
-
+```
 */bin/ /boot/ /cdrom/ /core /dev/ /etc/ /home/ /initrd.img
 /initrd.img.old /lib/ /lib32/ /lib64/ /libx32/ /lost+found/ /media/
 /mnt/ /oldhome/ /oldSrvToo/ /opt/ /proc/ /root/ /run/ /sbin/ /srv/
 /srvToo/ /sys/ /tmp/ /usr/ /var/ /vmlinuz /vmlinuz.old*
 
-*echo \*\*/\* would recurse through all directories if .globstar=true*
+*echo \*\*/\* would recurse through all directories if \$globstar=true*
 
-*simple expansion is also supported*
-
-*echo \$"0..100" will print 0 to 100*
-
-*touch \$"tm{0..10}" will touch tm0 ... tm10*
-
+*Bash Brace Expansion is also supported*
+```
+  echo $"0..100"        ' will print 0 to 100
+  touch $"tm{0..10}"    ' will touch files tm0 ... tm10
+  for each i as integer in $"1..10"
+     print i;;
+  next
+  for each s as string in $"tm{0..10}"
+    rm {s}              ' delete the files created by touch
+  next
+```
 # First Scripts: Examples
 
 The following is a simple example script. It attempts to include most of
