@@ -81,6 +81,8 @@ Updated for version >= 1.3.50 new install procedure\
 ```
     and follow directions.
 
+Video installing onto Kubunto 20.04 [Youtube video Install](https://youtu.be/2c3U2Bbxjnk)
+
 # Manual Install method
 
 Add Repositories for ubuntu/debian  based distros to install Gambas3 repository.
