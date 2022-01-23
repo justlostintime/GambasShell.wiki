@@ -414,66 +414,72 @@ Gambas language component with a **begin** -- **end** structure) are
 executed as they are encountered in a script. They are each essentially
 treated as a separate module with a main function in Gambas terms.
 
-For example
-
-**lambda \' or use keyword Begin**
-
-**dim a as string**
-
-**a = \"hello world\"**
-
-**print a**
-
-**end**
-
+For example A lambda expression is defined as:
+```
+  lambda ' or '{' or Begin
+    dim a as string
+    a = "hello world"
+    print a
+  end ' or }
+```
+A simpler way wihout lambda expresions would be:
+```
+  do
+    dim a as string
+    a = "hello world"
+    print a
+  done  ' this is a gsh alias for  loop until true more on aliases later
+```
 Gambas variable are not accessible outside of a block. The above lambda
-function may also be expressed using global variables as follows. But
+function or do ..done may also be expressed using global variables as follows. But
 remember that global variables are just that, available to every copy of
-gsh running for the current user upon creation.
+gsh running for the current user upon creation unless gsh is started with the -S or --Single option.
 
-**\$a = \"Hello World\"**
-
-**? \$a**
+```
+  $a = "Hello World\"
+  ? $a                     ' ? is synonymous for print
+```
 
 This may not seem clear but writing a script full of individual lines is
 not the most efficient thing in the world.
 
 For example, writing the following is quite inefficient because it
-executes each line as an individual block. Which translates to an
+executes each line as an individual block. Which translates to executing an 
 individual gambas3 script for each line.
-
-**\$a = 24**
-
-**print \$a**
-
-**\$b = \$a**
-
-**print \$b**
+```
+  $a = 24
+  print \$a
+  $b = \$a
+  print \$b
+```
 
 This is better written as one block of code as follows, since it is
 executed as a single block of code. And a single gambas3 script.
-
-**Begin**
-
-**\$a = 24**
-
-**print \$a**
-
-**\$b = \$a**
-
-**print \$b**
-
-**end**
-
+```
+  Begin           ' creates a lambda function
+    $a = 24
+    print \$a
+    $b = \$a
+    print \$b
+  end
+or
+  Do             ' simple code block
+    $a = 24
+    print \$a
+    $b = \$a
+    print \$b
+  done
+```
+**Note**:If you make an error entering the code you can edit the whole block by simply entering:
+```
+  edit     ' with no parameters allows to change the last block of code entered
+```
 ### gsh Command Line Parameters
 
-\--help Display the help pages
-
--a \--about Displays information about gsh
-
--C \--cleanup Forces the close of the in-memory database then reopen.
-
--c \--command Used by the remote ssh or other access for Posix
+#### \--help Display the help pages
+#### -a \--about Displays information about gsh
+#### -C \--cleanup Forces the close of the in-memory database then reopen.
+#### -c \--command Used by the remote ssh or other access for Posix
 compliance, not used in other\
 cases.
 
