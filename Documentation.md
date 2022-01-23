@@ -44,7 +44,11 @@ syntax blocks as examples for-next, if-endif etc. A single line is also
 considered a complete code block for execution.
 
 To allow more complex command sequences to be entered for one time, use
-lambda-end or Begin-end notation which been added to the valid gsh
+lambda-end, Begin-end or {} may be used to create a lambda expression
+notation which been added to the valid gsh or alternatively wrap the code in a 
+```
+    do ... done(alias for loop)
+```
 script syntax. This is explained in later chapters.
 
 The remainder of this document attempts to describe the Gambas shell
@@ -54,7 +58,7 @@ The development of this shell started as a test program and a fun
 project for the in-memory database development and sort of just grew. I
 enjoy using it now in day-to-day operations at work and home. Enjoy!
 
-Gambas shell 1.31 now supports and extended set of Gambas3 syntax
+Gambas shell 1.3.105 now supports and extended set of Gambas3 syntax
 integrating the Linux CLI into the Scripting syntax.
 
 You can find Gambas syntax at:
@@ -106,9 +110,13 @@ sharedmem Component
 Optionally the fortune app can be installed as the onstart() default
 startup will try to run it....
 
+If you want to improve the speed of your scripts then gcc should also be installed to enable
+the gambas3 jit to be used at runtime with caching of scripts.
+
 From here:
 
 sudo apt install fortune
+sudo apt install gcc
 
 # **Installation**
 
@@ -192,8 +200,9 @@ they don't exist.
 A copy of the default profile called profile.gsh will be copied into the
 \~/vars directory and loaded into and executed by gsh. This file defines
 most of the shell default aliases. Gsh loads internal commands on demand
-from /usr/share/gsh/subs. These commands are loaded as plugins after
-being compiled. The user can override these by creating a function of
+from \~/vars/subs then /usr/share/gsh/subs if no user system version is found.
+These commands are loaded as plugins after being compiled.
+The user can override these system commands by creating a function of
 the same name in \~/vars/subs. Gsh searchs user then system directories
 for the commands.
 
@@ -204,10 +213,10 @@ will be updated as variables, functions and classes are added, as well
 as when gsh exits. This is the environment used by gsh on all future
 startups. The state of all global objects are stored here.
 
-**/dev/shm/UserNamegsh** -- this is the storage area for the in-memory
+**/dev/shm/<User Name>gsh** -- this is the storage area for the in-memory
 database strings, arrays and objects.
 
-**/dev/shm/UserNamegshCol** -- this is the Index/Storage area used to
+**/dev/shm/<User Name>gshCol** -- this is the Index/Storage area used to
 store simple variables and storage pointers.
 
 These files are shared by all instances of the gsh shell for a single
@@ -246,8 +255,6 @@ invoking the gsh with the single option. In this case the image only
 persists while being used and is gone when the process running gsh
 exits.
 
-###   {#section .list-paragraph}
-
 ### Help System - Gambas/Gsh/Linux CLI combined
 
 **help** -- basically displays a summary of this document and function
@@ -256,23 +263,13 @@ followed by all valid gambas searchable keywords.
 
 or
 
-**help** \<command name\> - command name will print a more detailed
-description
-
-of any gsh/gambas/linux cli function/variable/command.
+**help \<command name\>** - command name will print a more detailed
+description of any gambas3 keyword or of any gsh/gambas/linux cli function/variable/command.
 
 Information is displayed like a Linux man page.
 
 If more than one match is found the user is prompted to enter the number
 next to the correct selection.
-
-###### 
-
-###### 
-
-###### 
-
-###### 
 
 ###### Example Help session
 
@@ -310,8 +307,7 @@ current class.\
 \* The datatype of the variable must be a number, a date, or a pointer.\
 \* It can be a string only for global variables. In that case, the
 returned pointer is not the address of the string contents, but the
-address of a pointer that point\
-s at the string contents.\
+address of a pointer that points at the string contents.\
 Since 3.15\
 \* Variable can be a Variant too. But beware, the returned pointer is
 guaranteed to be valid until the datatype of the variant changes.\
@@ -323,45 +319,40 @@ string variable is read-only.\
 See also\
 \* External_Function_Management
 
-### **Documenting Built-Ins/Subs/Plugins** {#documenting-built-inssubsplugins .list-paragraph}
+### **Documenting Built-Ins/Subs/Plugins**
 
 The documentation for each built-in command and user function is located
 inside the script file for that function and uses the following syntax:
-
+```
 myssub() ' This one line will be printed in the help summary list
 
 ''function description,,,
-
 '' more Details
+'' more etc.........
 
 .....
 
 end
-
+```
 example:
 
+```
 Sub jobs(Optional varname As String = \"\") As Boolean \' Job Control
-
-\'\'jobs \<pid\|on\|off\> prints a list of current background jobs
-
-'\' Or turns job control ON or OFF
-
-\'\'
-
-\'\' This lists all the jobs currently running for a user
-
-\'\' That is every instance of a task started by gsh for a user
-
-\'\' Default is all processes or provide a pid for specific task
-
-\'\' pid can equal ON for using job control
-
-\'\' or OFF (default) no job control
-
-\'\' job info can be accessed by Process
-
-\'\' using sharedmem\[\"pid.p\[processid\]\"\] example
-sharedmem\[\"pid.p098765\"\]
+''  jobs \<pid\|on\|off\> prints a list of current background jobs
+''  Or turns job control ON or OFF
+''
+'' This lists all the jobs currently running for a user
+'' That is every instance of a task started by gsh for a user
+'' Default is all processes or provide a pid for specific task
+'' pid can equal ON for using job control
+'' or OFF (default) no job control
+'' job info can be accessed by Process
+'' using sharedmem["pid.p[processid]"] 
+'' example:
+'' sharedmem["pid.p098765"]
+....
+End
+```
 
 ### Overview of Interactive and Script Syntax
 
@@ -391,26 +382,17 @@ of the file.
 All Subs and Classes are automatically **PUBLIC** and defined as global.
 
 Example Sub or Command definition
-
-**sub ex(parm1 as variant) as variant**
-
-**USE gb.gui,mybiz.comp**
-
-**extern malloc(size as integer, count as integer) as pointer in
-\"libc:6\"**
-
-**Include xxx**
-
-**while x=yy**
-
-**\...\...**
-
-**\...\...**
-
-**wend**
-
-**end**
-
+```
+  sub ex(parm1 as variant) as variant
+    USE gb.gui,mybiz.comp
+    extern malloc(size as integer, count as integer) as pointer in "libc:6\"
+    Include xxx
+    while x=Something
+         print x
+         ...
+    wend
+  end
+```
 **gsh** takes care of creating and compiling the Gambas script
 correctly.
 
