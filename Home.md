@@ -33,19 +33,19 @@ Enjoy!
 
 Gsh has the a few important requirements.
 
-Gambas3 version 3.15.3 or greater.
+Gambas3 version 3.16.3 or greater.
 
 Gambas3  and C libraries
 
 Gambas3 libs:
 	
-- gambas3-runtime			>= 3.15.3 
-- gambas3-scripter			>= 3.15.3
-- gambas3-dev				>= 3.15.3
-- gambas3-gb-signal			>= 3.15.3
-- gambas3-gb-pcre			>= 3.15.3
-- gambas3-gb-eval-highlight	        >= 3.15.3
-- gambas3-gb-args			>= 3.15.3
+- gambas3-runtime			>= 3.16.3 
+- gambas3-scripter			>= 3.16.3
+- gambas3-dev				>= 3.16.3
+- gambas3-gb-signal			>= 3.16.3
+- gambas3-gb-pcre			>= 3.16.3
+- gambas3-gb-eval-highlight	        >= 3.16.3
+- gambas3-gb-args			>= 3.16.3
 
 C Libs:
 
