@@ -564,29 +564,28 @@ progress, it is hoped you will get a reasonably good feel for the gsh
 scripts and implementation.
 
 ### Let's Print \"hello world\"
-
-**? \"hello world\" \'**Gambas3 supports the use of ? to print a value.
-"Hello world" is displayed
-
+```
+  > ? "hello world"  '  Gambas3 supports the use of ? to print a value.
+Outputs:
+  Hello world
+  > _
+```
 We may also do the same thing using the Linux **echo** command.
 
 Try the following as well.
-
-**echo \"hello world\"**
-
+```
+  > echo hello world
+```
 Furthermore, gsh allows the embedding of Linux commands into your
 script. Here is an example of that.
 
 ### Let's Print \"hello world\" Five Time in Basic and Five Times with CLI
-
-**for I as integer = 0 to 5**
-
-**? \"hello world\" \' internal Gambas print**
-
-**echo \"echo Hello World\" \' print with shell command**
-
-**next**
-
+```
+ > for I as integer = 0 to 5
+ >   ? "hello world";;i         ' internal Gambas print
+ >   echo  Hello World  {i}     ' print with shell command notice how gambas variables are passed in {}
+ >   next                       ' notice the auto indent when typing this
+```
 This will display "hello world" ten times, 5 times from each command. If
 you made a mistake just type edit on the command line by it's self and
 make your changes, save the file. The block will be executed as soon as
@@ -596,7 +595,7 @@ Right now you can also use the up and down arrow to move back and forth
 through the history and correct the error.
 
 You may have noticed that the shell auto indents the code at the
-beginning of each block.
+beginning of each line depending on the depth of nested blocks.
 
 You will notice the ability to use both Linux commands and Gambas3
 commands in the same script.
@@ -609,50 +608,47 @@ first thing on the line.
 ### Let's Look at History
 
 You may recall lines and execute them from history by using the
-\<HistoryLinenumber!\> expression.
-
+```
+  > 20!              ' <HistoryLinenumber!>  expression.
+```
 Enter:
-
-**hist** ' which displays the entire history
-
+```
+  > hist             ' which displays the entire history
 or
-
-**hh** 'an alias which displays the last 10 entries
-
+  > hh               ' an alias which displays the last 10 entries
+```
 This will display a list of everything we have entered so far
 
 Look at the listing and find the line containing the start of the
 **for** loop. The output should look something like this:
-
-**\[ 2\]for I as integer = 0 to 10**
-
-**\[ 3\] ? \"hello world\"**
-
-**\[ 4\] echo \"echo hello world\"**
-
-**\[ 5\] next**
-
+```
+  > hh
+   [ 2]for I as integer = 0 to 10 
+   [ 3]  ? "hello world";;i
+   [ 4]  echo echoing hello world {i}
+   [ 5]  next
+```
 Now enter the history number containing the **for** keyword followed by
 an !
-
-**2!**
-
-You should see \"hello world\" ten more times.
+```
+  > 2!
+```
+You should see "hello world" ten more times.
 
 If you made an error when entering you can use the edit history
 expression to change and rerun it.
 
 Let's change \"hello world\" to \"goodbye world.\"
-
-**\[3\]hello/goodbye/** 'This will change the "hello" to "goodbye",
-using regular expressions and syntax
-
+```
+  > [3]hello/goodbye/            'This will change the "hello" to "goodbye"
+                                  using regular expressions and syntax
+```
 **hh** 'We can see the change.
 
 Let's run it again.
-
-**2!**
-
+```
+  > 2!
+```
 It prints \"goodbye world\" 5 times and \"hello world\" 5 times.
 
 ### Let\'s Define a Function/Sub/Procedure
