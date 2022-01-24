@@ -579,7 +579,7 @@ Try the following as well.
 Furthermore, gsh allows the embedding of Linux commands into your
 script. Here is an example of that.
 
-### Let's Print \"hello world\" Five Time in Basic and Five Times with CLI
+### Let's Print \"hello world\" Five Time in Basics and Five Times with CLI Command
 ```
  > for I as integer = 0 to 5
  >   ? "hello world";;i         ' internal Gambas print
@@ -656,89 +656,95 @@ It prints \"goodbye world\" 5 times and \"hello world\" 5 times.
 All functions/sub/procedures are public so don't use public keyword.
 
 Type the following:
-
-**Sub mytest(msg as string) as string**
-
-**return upper(msg) & "one more"**
-
-**end**
-
+```
+  > Sub mytest(msg as string) as string
+  >   return upper(msg) & "one more"
+  >   end
+```
 Again you will notice that the shell auto indents as you're typing the
 function.
 
 Don't forget the end!
 
 Let\'s run our new function.
-
-**? mytest(\"this is a message\")** 'This will print the message in
-upper case to the console
+```
+  > ? mytest("this is a message")  'This will print the message in upper case to the console
+```
 
 ### Let\'s Write a Simple Gambas Short Program Interactively
 
 Improper script code:
-
-**dim a as string = \"this\"** 'This will run but variable 'a' goes away
-as soon as the line executes.\
-'The line was executed immediately after the \<Enter\> was pressed.
-
-**? a** 'This will print an error. It dumps the compiled script with an
-unknown variable error.
-
-To clear the screen, enter
-
-**clear** 'This will clear the screen.
-
+```
+  > dim a as string = "this"       ' This will run but variable 'a' goes away
+  >                                ' as soon as the line executes.
+  > 'The line was executed immediately after the <Enter> was pressed.
+  > ? a                            ' This will print an error. It dumps the compiled script with an
+  >                                ' unknown variable error.
+```
+To clear the screen buffer, enter:
+```
+  > clear                          'This will clear the screen.
 or
+  > cls                            'This is an alias to for "clear" to clear the screen.
+```
 
-**cls** 'This is an alias to for "clear" to clear the screen.
-
-Let's use a lambda expression. You may use {and} rather than lambda but
+Let's use a lambda expression and a code block as an examples. 
+You may use begin .. end or { ... } rather than lambda but
 they are the same. It is possible to pass parameters into a lambda
 expression. Have a look at the lambda section of this document.
 
-**[Using Lambda Using Braces]{.ul}\
-lambda {**
-
-**dim a as string = \"this\" dim a as string = \"this\"**
-
-**? a ? a**
-
-**end** }
-
+###  defining lambda functions 3 possible notations
+```
+lambda                              begin                            {
+  dim a as string = "this"            dim a as string = "this"         dim a as string = "this"
+  ? a                                 ? a                              ? a
+  end                                 end                              }
+```
+### Defining a gambas code block
+```
+do
+  dim a as string = "this"
+  ? a 
+  done   ' alias for loop until true
+```
 This will print the value of 'a' correctly.
 
-We can add a call to our mytest in the lambda function by editing it.
+We can add a call to our mytest in the lambda function or code block by editing it.
 
 ### Let\'s Look at the edit Command
-
-**? \$editor** 'This prints the editor defined as the default text
-editor.
-
+```
+  > ? $editor      'This prints the editor defined as the default text editor.
+  nano
+```
 You can change it now changing by setting the global variable \$editor
 to your favorite editor.
-
-**\$editor = \"/bin/nano\"** ' I am just setting it to the default
-again.
-
-**edit lambda** ' This opens the editor, defaults to nano.
-
-We can change the **? a** line to read **? mytest(a)**
-
-Save the file and it will execute as soon as you save it. You may only
-edit the most recent lambda expression.
+```
+ > $editor = "/bin/nano"   ' I am just setting it to the default again.
+ > edit lambda  ' edits the last logical code block using nano.
+ > edit         ' same as above
+```
+In the editor we can change the code:
+```
+  ? a   line to read ? mytest(a)
+```
+Save the file to the provided file name and it will execute as soon as you save it. You may only
+edit the most recent lambda expression or logical code block.
 
 Let\'s change our mytest function to do something else.
-
-**edit mytest**
-
-Change the return line to 'return upper(msg) & "one more".'
-
+```
+  > edit mytest
+```
+Change the return line to
+``` 
+return upper(msg) & "one more".
+```
 Save it. It will compile but not run the function.
 
 Enter:
-
-**? mytest(\"this\")** ' You should see '**THIS one more**' printed to
-the console.
+```
+  > ? mytest("this")        ' You should see '**THIS one more**
+  >                         ' printed to the console.
+```
 
 ### Summary of What We Learned So Far
 
@@ -753,49 +759,58 @@ We have also learned that each script line is executed as soon as the
 section of code is completed. And we learned that the lambda expression
 allows us to group Gambas code into related block for execution.
 
-###   {#section-5 .list-paragraph}
-
 ### Let\'s Look at the Shell Interface to Linux Commands
 
 To run a Linux CLI command, just enter it on the command line.
 
 For example:
-
-**ls -l**
-
+```
+  > ls -l
+```
 This will produce the usual directory listing.
 
 **gsh** looks for executable in the following order:
 
-Gambas keywords Execute the line as a Gambas program
+Gambas keywords Execute the line as gambas code.
 
-Shell global functions Execute the sub as a Gambas function.
-
-Linux Command Line programs Execute the external program.
+Check statements in the following order:\
+```
+  Defined user functions 
+  Gambas functions 
+  Gambas statements
+  Linux Commands(cli)
+```
 
 If there is a keyword or function with the same name as a linux cli
 command then you can force the command to be evaluated as a linux cli by
 adding a ! to the beginning of the line.
 
 For example:
-
-chmod \"filename\" to \"rw-rw-rw\"
-
-chmod 777 filename
-
+```
+  > chmod "filename" to "rw-rw-rw"
+  > chmod 777 filename
+```
 Both have the same name but executing the second line will give you an
 error regarding 'to' being missing. So to execute the cli use ! as
 follows
-
-!chmod 777 filename
+```
+  > !chmod 777 filename
+```
 
 This will execute as expected.
 
 In most cases the **gsh** shell will make the correct choice. Passing
 parameters from Gambas variables to Linux commands is a little more
-complicated than just putting them onto the command line.
+complicated than just putting them onto the command line. you must surround
+them in braces for example:
+```
+  > echo {myvar}
+```
+If you want the content evaluated you must us braces and brackets
+```
+  > echo {(myvar + 5)}    ' more on this later
+```
 
-###   {#section-6 .list-paragraph}
 
 ### Let\'s Look at Aliases and Alias Substitution
 
@@ -806,38 +821,37 @@ Let's look at the aliases currently defined as default aliases in the
 profile.gsh file.
 
 Enter the following command:
+```
+  > alias
+```
 
-**alias**
-
-'You should see a list of current aliases. You may create or delete
-aliases using the **alias** command.
+You should see a list of current aliases. 
+You may create or delete aliases using the **alias** command.
 
 For example:
-
-**alias hello=\'? \"hello world\"\'**
-
-Notice the single quote around the definition. This is required.
-
+```
+  > alias hello='? "hello world"'
+```
+Notice the single quote around the definition. This is required.\
 Enter:
-
-**alias**
-
-You should see our new alias listed. Now enter:
-
-**hello**
-
+```
+  > alias
+```
+You should see our new alias listed.\
+Now enter:
+```
+  > hello
+```
 We should see \"hello world\" printed. Now let\'s delete our alias.
-
-**alias hello=**
-
+```
+  > alias hello=
+```
 This deleted the definition; we can list them again and see that it's
 gone.
-
-**alias**
-
+```
+  > alias
+```
 Changing an alias is simple process of redefining it.
-
-###   {#section-7 .list-paragraph}
 
 ### Let\'s Look at Global Variables
 
@@ -849,34 +863,25 @@ memory database.
 By convention a \$ starts a global variable and is seen by the
 pre-processor and converted to database access. So be careful how you
 use the \$. Global data types are defined at creation according to the
-type of data assigned to them. This can not be changed after creation.
+type of data assigned to them. These are dynamically typed and may be changes
+except when a process has asked to be notified if the variable changes.
 
-Enter:
-
-**\$a = \"this is a string\" \'** This will work well.
-
-**? \$a \'** This will print \$a.
-
-**\$a = 2** \' This will print an error message about change type.
-
-**vardel \$a \'** This will delete the variable.
-
-**\$a = 2** \' This works.
-
-**? \$a \'** Prints 2.
-
-**vardel \$a** \' Removes it again.
-
-**\$a = \"This string\" \'** Defines it as a string.
-
-**? mytest(\$a) \'** Prints the string in upper case and 'one more.'
-
-And of course we can use
-
-env\[\"myvalue\"\] = \"this\" \' This stores Linux environment values.
-
-###   {#section-8 .list-paragraph}
-
+Enter at the  >  prompt:
+```
+  $a = "this is a string"    ' This will work well.
+  ? $a                       ' This will print $a.
+  $a = 2                     ' This will print an error message about change type.
+  vardel  $a                 ' This will delete the variable.
+  $a = 2                     ' This works.
+  ? $a                       ' Prints 2.
+  vardel $a                  ' Removes it again.
+  $a = "This string"         ' Defines it as a string.
+  ? mytest($a)               ' Prints the string in upper case and 'one more.'
+```
+And of course we can use:
+```
+  env["myvalue"] = "this"   ' This stores Linux environment values.
+```
 ### Let\'s Look at Input and Output Redirection
 
 There are several forms of output redirection.
@@ -884,91 +889,74 @@ There are several forms of output redirection.
 This is how you direct the output of a linux cli command to a global
 variable.(stdout)
 
-Enter:
-
-**ls \> \$a**
-
-**? \$a** ' Displays the listing.
-
+Enter at the > prompt:
+```
+  ls > $a            ' save the listing to a Shell variable
+  ? \$a              ' Displays the listing.
+```
 This is how you add the output from a cli command to the end of a global
 variable
 
 value (concatenated from stdout)
-
-**ls \>\> \$a**
-
-**? \$a** ' Displays the listing twice.
-
+```
+  ls /etc >> $a           ' add etc to variable
+  ? \$a                   ' Displays the combined listing.
+```
 This is how to pass data from a global variable into a linux cli
-command(stdin from \$a).
-
-**cat \< \$a** ' Displays the listing again.
-
+command(stdin from $a).
+```
+   cat < $a               ' Displays the listing again.
+```
 This is how you capture the error output from a linux cli command into a
 global variable(stderr).
-
-**ls nnnnvvvv &\> \$b** ' \$b now contains the error file not found.
-
-**? \$b** ' Prints the error message.
-
+```
+  ls nnnnvvvv &> $b         ' $b now contains the error file not found.
+  ? $b                      ' Prints the error message.
+```
 This is how to redirect output from stderr to a variable(concatenated).
-
-**ls nnnnvvvv &\>\> \$b** ' \$b now contains the error file not found.
-
-**? \$b** ' Will display both errors.
-
+```
+  ls nnnnvvvv &>> $b        ' $b now contains the error file not found.
+  ? $b                      ' Will display both errors.
+```
 Now let\'s define a data sink function to receive data.
-
-**sub echodata(data as string)**
-
-**print data;**
-
-**flush**
-
-**end**
-
+```
+  sub echodata(data as string)
+    print data;
+    flush
+    end
+```
 Let\'s use this to display the output from ls ..., just a simple
 example.
-
-**ls \> echodata** ' You should see the listing output like normal.
-
+```
+  ls > echodata                  ' You should see the listing output like normal.
+```
 Let\'s define a null output function.
-
-**sub devnull(data as string)**
-
-**\' do nothing**
-
-**end**
-
-**ls \> devnull** \' This will do nothing and throw away the data
-
+```
+  sub devnull(data as string)
+     ' do nothing
+     end
+  ls > devnull                   ' This will do nothing and throw away the data
+```
 Let\'s define a data source function.
+```
+  sub datasource() as string
+    return "this is a message\nto\nbe\nprinted\nto\nthe\nterminal\"
+    end
 
-**sub datasource() as string**
-
-**return \"this is the data to\\noutput\\nto\\nthe\\nterminal\\n\"**
-
-**end**
-
-**cat \< datasource \'**This will print the data source data to the
-terminal
-
+  cat < datasource       ' This will print the data source data to the terminal
+```
 Let\'s use our functions to send and receive data thru cat.
-
-**cat \< datasource \> echodata** \' This should display the source data
-to the terminal
-
+```
+  cat < datasource > echodata   ' This should display the source data to the terminal
+```
 Let\'s define a filter function that changes data as it is passed
 through.
-
-**sub filterdata(data as string) as string**
-
-**print upper(data)**
-
-**end**
-
-**ls \> filterdata** **\'** This should display everything in upper case
-
+```
+  sub filterdata(data as string) as string
+    print upper(data)
+    end
+  ls > filterdata       ' This should display everything in upper case
+```
 Let\'s save the output to multiple variables.
 
 **ls \> \$a \> \$b \>\> \$c \'** This will place the data into all of
