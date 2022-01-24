@@ -260,27 +260,27 @@ If more than one match is found the user is prompted to enter the number
 next to the correct selection.
 
 ###### Example Help session
-
+```
 \> Help var
 
-Please select Choice using number\
-0) CVariant\
-1) Local Variable Declaration\
-2) VarPtr\
-3) Variable\
-4) Variable Declaration\
-5) Variant\[\]\
-6) lvars\
-7) runvar\
-8) vardel\
-9) varrd\
-10) varread\
-11) varstat\
-12) varwr\
+Please select Choice using number
+0) CVariant
+1) Local Variable Declaration
+2) VarPtr
+3) Variable
+4) Variable Declaration
+5) Variant[]
+6) lvars
+7) runvar
+8) vardel
+9) varrd
+10) varread
+11) varstat
+12) varwr
 13) varwrite
 
-\> 2
-
+  > 2
+```
 Output is display as a full text screen as follows:
 
 ***Help result is output using cli command less in the same format as
@@ -317,9 +317,7 @@ myssub() ' This one line will be printed in the help summary list
 ''function description,,,
 '' more Details
 '' more etc.........
-
 .....
-
 end
 ```
 example:
@@ -341,7 +339,6 @@ Sub jobs(Optional varname As String = \"\") As Boolean \' Job Control
 ....
 End
 ```
-
 ### Overview of Interactive and Script Syntax
 
 All Gambas3 syntax and variable types are available with Linux cli
@@ -668,24 +665,24 @@ Don't forget the end!
 
 Let\'s run our new function.
 ```
-  > ? mytest("this is a message")  'This will print the message in upper case to the console
+   ? mytest("this is a message")  'This will print the message in upper case to the console
 ```
 
 ### Let\'s Write a Simple Gambas Short Program Interactively
 
 Improper script code:
 ```
-  > dim a as string = "this"       ' This will run but variable 'a' goes away
-  >                                ' as soon as the line executes.
-  > 'The line was executed immediately after the <Enter> was pressed.
-  > ? a                            ' This will print an error. It dumps the compiled script with an
-  >                                ' unknown variable error.
+   dim a as string = "this"       ' This will run but variable 'a' goes away
+                                  ' as soon as the line executes.
+   'The line was executed immediately after the <Enter> was pressed.
+   ? a                            ' This will print an error. It dumps the compiled script with an
+                                  ' unknown variable error.
 ```
 To clear the screen buffer, enter:
 ```
-  > clear                          'This will clear the screen.
-or
-  > cls                            'This is an alias to for "clear" to clear the screen.
+   clear                          'This will clear the screen.
+' or
+   cls                            'This is an alias to for "clear" to clear the screen.
 ```
 
 Let's use a lambda expression and a code block as an examples. 
@@ -695,10 +692,10 @@ expression. Have a look at the lambda section of this document.
 
 ###  defining lambda functions 3 possible notations
 ```
-lambda                              begin                            {
-  dim a as string = "this"            dim a as string = "this"         dim a as string = "this"
-  ? a                                 ? a                              ? a
-  end                                 end                              }
+lambda                            '  begin                            {
+  dim a as string = "this"        '    dim a as string = "this"         dim a as string = "this"
+  ? a                             '    ? a                              ? a
+  end                             '    end                              }
 ```
 ### Defining a gambas code block
 ```
@@ -707,7 +704,7 @@ do
   ? a 
   done   ' alias for loop until true
 ```
-This will print the value of 'a' correctly.
+Any of these will print the value of 'a' correctly.
 
 We can add a call to our mytest in the lambda function or code block by editing it.
 
@@ -719,31 +716,31 @@ We can add a call to our mytest in the lambda function or code block by editing 
 You can change it now changing by setting the global variable \$editor
 to your favorite editor.
 ```
- > $editor = "/bin/nano"   ' I am just setting it to the default again.
- > edit lambda  ' edits the last logical code block using nano.
- > edit         ' same as above
+  $editor = "/bin/nano"   ' I am just setting it to the default again.
+  edit lambda  ' edits the last logical code block using nano.
+  edit         ' same as above
 ```
 In the editor we can change the code:
 ```
-  ? a   line to read ? mytest(a)
+  ? a   ' line to read ? mytest(a)
 ```
 Save the file to the provided file name and it will execute as soon as you save it. You may only
 edit the most recent lambda expression or logical code block.
 
 Let\'s change our mytest function to do something else.
 ```
-  > edit mytest
+   edit mytest
 ```
 Change the return line to
 ``` 
-return upper(msg) & "one more".
+   return upper(msg) & "one more".
 ```
 Save it. It will compile but not run the function.
 
 Enter:
 ```
-  > ? mytest("this")        ' You should see '**THIS one more**
-  >                         ' printed to the console.
+   ? mytest("this")        ' You should see '**THIS one more**
+                           ' printed to the console.
 ```
 
 ### Summary of What We Learned So Far
@@ -765,7 +762,7 @@ To run a Linux CLI command, just enter it on the command line.
 
 For example:
 ```
-  > ls -l
+   ls -l
 ```
 This will produce the usual directory listing.
 
@@ -787,8 +784,8 @@ adding a ! to the beginning of the line.
 
 For example:
 ```
-  > chmod "filename" to "rw-rw-rw"
-  > chmod 777 filename
+   chmod "filename" to "rw-rw-rw"
+   chmod 777 filename
 ```
 Both have the same name but executing the second line will give you an
 error regarding 'to' being missing. So to execute the cli use ! as
@@ -796,7 +793,6 @@ follows
 ```
   > !chmod 777 filename
 ```
-
 This will execute as expected.
 
 In most cases the **gsh** shell will make the correct choice. Passing
@@ -804,11 +800,11 @@ parameters from Gambas variables to Linux commands is a little more
 complicated than just putting them onto the command line. you must surround
 them in braces for example:
 ```
-  > echo {myvar}
+   echo {myvar}
 ```
 If you want the content evaluated you must us braces and brackets
 ```
-  > echo {(myvar + 5)}    ' more on this later
+   echo {(myvar + 5)}    ' more on this later
 ```
 
 
@@ -822,7 +818,7 @@ profile.gsh file.
 
 Enter the following command:
 ```
-  > alias
+   alias
 ```
 
 You should see a list of current aliases. 
@@ -830,12 +826,12 @@ You may create or delete aliases using the **alias** command.
 
 For example:
 ```
-  > alias hello='? "hello world"'
+   alias hello='? "hello world"'
 ```
 Notice the single quote around the definition. This is required.\
 Enter:
 ```
-  > alias
+   alias
 ```
 You should see our new alias listed.\
 Now enter:
@@ -844,12 +840,12 @@ Now enter:
 ```
 We should see \"hello world\" printed. Now let\'s delete our alias.
 ```
-  > alias hello=
+   alias hello=
 ```
 This deleted the definition; we can list them again and see that it's
 gone.
 ```
-  > alias
+   alias
 ```
 Changing an alias is simple process of redefining it.
 
@@ -900,7 +896,7 @@ variable
 value (concatenated from stdout)
 ```
   ls /etc >> $a           ' add etc to variable
-  ? \$a                   ' Displays the combined listing.
+  ? $a                    ' Displays the combined listing.
 ```
 This is how to pass data from a global variable into a linux cli
 command(stdin from $a).
@@ -932,7 +928,7 @@ example.
 ```
 Let\'s define a null output function.
 ```
-  sub devnull(data as string)
+  sub devnull()
      ' do nothing
      end
   ls > devnull                   ' This will do nothing and throw away the data
@@ -940,10 +936,19 @@ Let\'s define a null output function.
 Let\'s define a data source function.
 ```
   sub datasource() as string
-    return "this is a message\nto\nbe\nprinted\nto\nthe\nterminal\"
+    return "this is a message\nto\nbe\nprinted\nto\nthe\nterminal\n"
+    end
+  cat < datasource       ' This will print the data source data to the terminal
+```
+  What if we want to pass data to the source function then you must use the the {}
+  But this is a simple example, you can send any data to a cli you want..
+``` 
+ sub datasource(...) as string
+    dim ExtraData as string[] = param.all
+    return "this is a message\nto\nbe\nprinted\nto\nthe\nterminal\n" & ExtraData.join("\n")
     end
 
-  cat < datasource       ' This will print the data source data to the terminal
+  cat < {datasource("this", "is", "also", "data")}       ' This will print the data source data to the terminal
 ```
 Let\'s use our functions to send and receive data thru cat.
 ```
@@ -958,123 +963,112 @@ through.
   ls > filterdata       ' This should display everything in upper case
 ```
 Let\'s save the output to multiple variables.
-
-**ls \> \$a \> \$b \>\> \$c \'** This will place the data into all of
-the variables and add it to
-
-the last
-
-**? \$a, \$b, \$c** \' This should display the data three times
-
+```
+  ls > $a > $b >> $c ' This will place the data into all of
+                     ' the variables and add it to the last
+  ? $a, $b, $c       ' This should display the data three times
+```
 Let\'s send multiple data sources to the command.
-
-**cat \< \$a \<\$b \< \$c \< datasource \'** Again it should display the
-data three times, and our source
-
+```
+  cat < $a <$b < $c < datasource    ' Again it should display the
+                                    ' data three times, and our source
+```
 Let\'s define a fileread function to source filedata.
+```
+   sub filesource(filename as string) as string
+     dim data as string
+     data = file.load(filename)
+     return data
+     end
 
-**sub filesource(filename as string) as string**
-
-**dim data as string**
-
-**data = file.load(filename)**
-
-**return data**
-
-**end**
-
-**cat \> filterdata \< filesource(user.home &/ \"/vars/profile.gsh\")
-\'**displays file in uppercase
-
+  '  display file in uppercase you could of course just input the file
+   cat > filterdata < { filesource(user.home &/ "/vars/profile.gsh")}
+```
 ### Let\'s Look at Pipes
 
 Pipes allow data to be sent from process to process or many processes.
 
-Let\'s do a simple pipe USING \| OR ! BOTH WORK HERE.
-
-**ls \| less** ' We should see a list of files in less.
-
+Let\'s do a simple pipe USING \|.
+```
+  ls | less                    ' We should see a list of files in less.
+```
 Now let\'s send the data to a number of process for examples output to
-cat and less at the same time
-
-**ls \|\> cat \> \$b \| less** ' We can look at data with less.
-
-**? \$b** ' **cat** outputs to \$b this should print listing again.
-
+cat and less at the same time using the \|\> special pipe function.
+And we will capture the data into $b as well.
+```
+  ls |> cat > $b | less        ' We can look at data with less.
+  ? $b                         ' cat outputs to $b this should print listing again.
+```
 Let\'s add one more process and add our filter function we defined
 earlier.
-
-**ls \|\> cat \> \$b \|\> cat \> filterdata \| less** ' You will notice
-that the listing in uppercase was displayed
-
-'if you press the up arrow in less the uppercase data will disappear
-
+```
+  ls |> cat > $b |> cat > filterdata | cat > $a  ' You will notice
+                                                 ' that the listing in uppercase was displayed
+  edit $a
+```
 #### Summary of \| and \|\> Output Messaging
 
-We see here that we can send data to the next task using a \| or !. We
+We see here that we can send data to the next task using a \| or \|\>. We
 have also seen that we can send the same data to multiple tasks at the
 same time for processing.
 
 ##### Now Let\'s Look at Using Pipes to Have Multiple Input Streams to a Single Task!
 
 Let\'s do a simple multi input stream
-
-**cat \|\< ls \|\< ls -l \| sort** 'This should put out a sorted list of
-both **ls** commands.
-
+```
+  cat |< ls |< ls -l | sort  > $a  'This should put out a sorted list of both **ls** commands.
+  edit $a
+```
 We have seen how we can do pipe fitting with \|\> and \|\< to pipe
 multiple processes into a single process or pipe the output from to many
 process.
 
 Let\'s try something more complex.
-
-**ls -1 \|\> sort -r \> \$a \| sort \> \$b \'** This will create two
-sorted lists.
-
-**? \$a;\"\\n\";\$b \'** We should see the two list one reverse order.
+```
+  ls -1 |> sort -r > $a | sort > $b ' This will create two sorted lists.
+  ? $a;"\n";$b                      ' We should see the two list one reverse order.
+  $c = $a & $b
+  edit $c                           ' we can see everything 
+```
 
 Let\'s define a gambas function as a filter, we will call it dog and
 make it bark!
-
-**Sub dog()**
-
-**dim buffer as string**
-
-**while not eof()**
-
-**try line input buffer**
-
-**if error then break**
-
-**print \"bark..\";buffer**
-
-**wend**
-
-**print \"Ruff Ruff!!\"**
-
-**end**
-
+```
+  Sub dog()
+    dim buffer as string
+    while not eof()
+       try line input buffer
+       if error then break
+       print "bark..";buffer
+    wend
+    print "Ruff Ruff!!"
+  end
+```
 Don't forget you can just edit it if there is an error with '**edit**
 dog.'
 
 Let\'s try it out.
-
-**ls -1 \| dog \|\> sort -r \> \$a \| sort \> \$b**
-
-**? \$a;\"\\n\";\$b \'**We should see the two lists, one in reverse
-order.
-
+```
+  $a = 1        ' clear our variables
+  $b = 1
+  ls -1 | dog |> sort -r > $a | sort > $b
+  ? $a;"\n";$b '  We should see the two lists, one in reverse order.
+```
 'Let\'s try to bark twice
-
-ls -1 \| dog \|\> sort -r \> \$a \| sort \| dog \> \$b
-
-**? \$a;\"\\n\";\$b \'**We should see the two list one reverse order.
-
-\'the second list will be bark bark.
-
+```
+  ls -1 | dog |> sort -r > $a | sort | dog > $b
+  ? $a;"\n";$b   '  We should see the two list one reverse order.
+  $c = $a & $b
+  edit $c        '  lets look in detail at output
+                 '  the second list will be bark bark.
+```
 #### Summary of Pipes and Pipe Fitting or Tees as They Are Known in Some Shells
 
 So we have looked at creating pipes with filters and tees.
+
+Note: when using a gambas function as the first element of a pipe stream it must be preceded by a !
+so that the shell knows that the line is to be a cli pipe stream. Else it will try to execute it as
+gambas script.
 
 It is very simple to write Gambas functions and mix them with existing
 Linux commands.
@@ -1133,8 +1127,6 @@ It is defined in the onstartup file found in the \~/vars/subs directory.
 
 This function is executed at the end of every interactive session. It is
 defined in the onexit file found in the \~/vars/subs directory.
-
-##   {#section-9 .list-paragraph}
 
 ## Shell Global Variables
 
