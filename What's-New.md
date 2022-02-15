@@ -1,3 +1,10 @@
+## Release  1.3.105
+Many Updates and improved stability,
+Extended some cli shell functionality.
+Extended the brace expansion, such that leading zero padding and bash 4 like step may be added
+One point here is that cli lines containing file name with -+ etc must have the names enclosed in quotes.
+
+
 ## Release  1.3.98
 Updates to variable and function identifiers to correctly allow _ or $ as part of the name, be careful as a $ in front still
 caused the use of shell variables.\
