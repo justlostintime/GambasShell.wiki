@@ -1,8 +1,13 @@
 ## Release  1.3.105
-Many Updates and improved stability,
-Extended some cli shell functionality.
-Extended the brace expansion, such that leading zero padding and bash 4 like step may be added
-One point here is that cli lines containing file name with -+ etc must have the names enclosed in quotes.
+Many Updates and improved stability!
+Extended some cli shell functionality.\
+Extended the brace expansion, such that leading zero padding and bash 4 like 'step' may be added:
+```
+  for each s as integer in $"0..1000..5"
+```
+Will enumerate from 0 to 1000 step 5.\
+ 
+One point here is that cli lines containing filename or parameters  with -+ etc embedded must be enclosed in quotes.
 
 
 ## Release  1.3.98
