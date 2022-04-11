@@ -1,3 +1,9 @@
+## Note before installing Gambas 3.17 and above 04/10/2022
+Due to a bug fix in Gambas 3.17, a bug was introduced into gsh < 1.3.106.
+The WAIT implementation was changed in Gambas 3.17 and above Requiring a fix to
+gsh.
+Ensure gsh 1.3.106 or above in installed before moving to Gambas 3.17 or above, if possible.
+
 ## Special Note 02/20/2022
 If you find that your alias substitution has stopped working and if you are using the latest PPA: gambas daily, there was a change in gambas3 as to how objects are written to memory, which seems to making the alias process fail. So to fix this you need to make sure that /dev/shm/ is empty and then ~/vars/gsh.image is deleted. The image contains the environment and used the old object format.
 
