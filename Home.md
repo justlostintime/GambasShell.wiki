@@ -28,6 +28,16 @@ The remainder of this document attempts to describe the Gambas shell interface a
 The development of this shell started as an interactive test program. It has now developed enough that I use it as my daily driver.
 
 Enjoy! 
+# **UPDATE 06/29/2022**
+Gambas 3.17 is now available as a backport for debian and ubuntu, even available for Raspberry OS!
+
+## Update - Ubuntu/Debian/RaspberryPi OS binary installation packages available to add to apt source list
+
+```
+curl -s --compressed "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/KEY.gpg" | sudo apt-key add -
+sudo curl -s --compressed -o /etc/apt/sources.list.d/gsh.list "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/gsh.list"
+sudo apt update
+```
 
 # **Requirements**
 
