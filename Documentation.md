@@ -2045,48 +2045,34 @@ Returns 'true' if found, 'false' otherwise.
 
 ##### dbsave \<\"ImageFileName\"\> - Saves the current image to a file.
 
-Images may be saved to a file and loaded as needed.
-
-Images may contain any application environment.
-
-Function save(\<\"filename\"\>) .
-
-Command save \<\"filename\"\>.
-
-returns \'true\' if found, false otherwise.
-
+Images may be saved to a file and loaded as needed.\
+Images may contain any application environment.\
+Function save(\<\"filename\"\>).\
+Command save \<\"filename\"\>.\
+returns \'true\' if found, false otherwise.\
 \$result contains the error text or \"OK.\"
 
 #####  lprint Prints the content of arrays, collections, Object or Classes
 
 Having a special \_print or write function.
 
-Function lprint(\...) print the variables.
-
-Command lprint \..... prints the variables.
-
-Returns \'true\' if found, false otherwise.
-
+Function lprint(\...) print the variables.\
+Command lprint \..... prints the variables.\
+Returns \'true\' if found, false otherwise.\
 \$result contains the error text or \"OK.\"
 
 ##### fprint Prints the content of arrays, collections, Object or Classes to a file
 
 Having a special \_print or write function.
 
-Function fprint(filename,\...) print the variables.
-
-Command fprint filename \..... prints the variables.
-
-Returns \'true\' if found, 'false' otherwise.
-
+Function fprint(filename,\...) print the variables.\
+Command fprint filename \..... prints the variables.\
+Returns \'true\' if found, 'false' otherwise.\
 \$result contains the error text or \"OK.\"
 
 ##### lcompsub Lists all subs/functions compiled and loaded
-
 ##### lenv Lists the current environment
-
 ##### lnotify Lists the variables the current task is waiting to be notified on change
-
 ##### lsclasses Lists all the classes in the current environment
 
 This is the Gambas classes collection for the current application
@@ -2099,20 +2085,15 @@ Function lsub(\<subname\>)
 
 Command lsub \<subname\>
 
-Returns \'true\' if found, false otherwise.
-
+Returns \'true\' if found, false otherwise.\
 \$result contains the error text or \"OK\"
 
 ##### lvars \<\$GlobalVarName\> - Lists all variables or specific variable with content
 
-Function lvars(\<varname\>)
-
-Command lvars \<varname\>
-
-Lists all if no parameter, other wise varname passed
-
-Returns \'true\' if found, false otherwise
-
+Function lvars(\<varname\>)\
+Command lvars \<varname\>\
+Lists all if no parameter, other wise varname passed\
+Returns \'true\' if found, false otherwise\
 \$result contains the error text or \"OK\"
 
 ##### readto(GlobalVar as string) For next command redirects output to variable
@@ -2126,33 +2107,26 @@ their default values.
 
 You must call save or quit to save this image to disk.
 
-Function resetenv().
-
-Command resetenv.
-
-Returns \'true\' if found, 'false' otherwise.
-
+Function resetenv().\
+Command resetenv.\
+Returns \'true\' if found, 'false' otherwise.\
 \$result contains the error text or \"OK.\"
 
 ##### savesubs Saves all or some of the subs in memory to the \~/vars/subs directory.
-
 savesubs suba suba .. or just savesubs which will save them all
 
 ##### saveclasses Saves all/some of the classes to \~/vars/class or \~/vars/struct directories
-
 saveclasses class1 struct1 ... or just saveclasses to save them all
 
 ##### traceoff Turns off shell command tracing.
 
 Will cause the printing of each input line with time stamp and required
-terminator.
-
+terminator.\
 Terminator is the current block termination string.
 
-Command traceoff.
+Command: traceoff
 
-Returns \'true\' if found, 'false' otherwise.
-
+Returns \'true\' if found, 'false' otherwise.\
 \$result contains the error text or \"OK.\"
 
 ##### traceon Turns on shell command tracing.
@@ -2162,35 +2136,26 @@ terminator.
 
 Terminator is the current block termination string.
 
-Command traceon
+Command traceon:
 
-Returns \'true\' if found, false otherwise
-
+Returns \'true\' if found, false otherwise\
 \$result contains the error text or \"OK\"
 
 ##### vardel "\$globalvar" - Deletes a global variable/Sub/Class/Struct.
 
-As function vardel(\"varname\").
-
-As command vardel \"varname.\"
-
-Global functions have format \"sub.subname.\"
-
-Global classes have format \"class.classname.\"
-
-Structures have format "struct.structname."
-
-Returns \'true\' if found, 'false' otherwise.
-
+As function vardel(\"varname\").\
+As command vardel \"varname.\"\
+Global functions have format \"sub.subname.\"\
+Global classes have format \"class.classname.\"\
+Structures have format "struct.structname."\
+Returns \'true\' if found, 'false' otherwise.\
 \$result contains the error text or \"OK.\"
 
 ##### varread \$GlobalVarName \<\"filename\"\> - Reads a global variable value from a file\> .&&
 
-Default File name = \~/var/varname
-
-As function - varread(\"varname \<, \"filename\"\>).
-
-As command - varread \"varname\" \<\"filename"\>.
+Default File name = \~/var/varname\
+As function - varread(\"varname \<, \"filename\"\>).\
+As command - varread \"varname\" \<\"filename"\>.\
 
 Returns 'true' if read, 'false' otherwise ,\$result contains the error
 text or \"OK.\"
