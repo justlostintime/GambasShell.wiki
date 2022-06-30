@@ -1,3 +1,9 @@
+## Many updates
+add Support << for inline input
+add Support <<< for inputting a string into a process
+cleanup process management
+bug fixes
+
 ## Note before installing Gambas 3.17 and above 04/10/2022
 Due to a bug fix in Gambas 3.17, a bug was introduced into gsh < 1.3.106.
 The WAIT implementation was changed in Gambas 3.17 and above Requiring a fix to
