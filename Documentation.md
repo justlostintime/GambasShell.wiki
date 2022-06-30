@@ -1,8 +1,8 @@
 # Gambas Shell gsh
 
-Version 1.3.105
+Version 1.3.111
 
-**Jan 23 2022**
+**Jun 30 2022**
 
 # Introduction
 
@@ -21,7 +21,7 @@ by the Gambas3 language.
 Posix compliant scripts through the command line. But natively gsh uses
 Gambas3 syntax and constructs.
 
-For Gambas users - **gsh** required Gambas 3.16.3 or greater be
+For Gambas users - **gsh** required Gambas 3.17.0 or greater be
 installed as its base Gambas3 . **gsh** requires a few Gambas3 modules
 **gambas3-runtime**, **gambas3-scripter**, **gambas3-eval-highlight.**,
 **gambas3-dev-tools**
@@ -58,7 +58,7 @@ The development of this shell started as a test program and a fun
 project for the in-memory database development and sort of just grew. I
 enjoy using it now in day-to-day operations at work and home. Enjoy!
 
-Gambas shell 1.3.105 now supports and extended set of Gambas3 syntax
+Gambas shell (gsh) 1.3.111 now supports and extended set of Gambas3 syntax
 integrating the Linux CLI into the Scripting syntax.
 
 You can find Gambas syntax at:
