@@ -2225,13 +2225,10 @@ varwr \$a \$b ....
 Job control allows the user to keep track of jobs executing in
 background and collect statistics about the jobs execution time.
 
-######### jobs on Turns on the job control and recording
-
-######### jobs off Turns off the job control and recording
-
-######### jobs pid Lists the current state of the job with pid(process id) 
-
-######### jobs By its self lists all terminated, running, suspended background jobs.
+######## jobs on Turns on the job control and recording
+######## jobs off Turns off the job control and recording
+######## jobs pid Lists the current state of the job with pid(process id) 
+######## jobs By its self lists all terminated, running, suspended background jobs.
 
 Output looks like this after a job completes in foreground
 ```
