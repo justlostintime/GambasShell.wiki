@@ -2325,6 +2325,7 @@ Sub Sink()
   wend
   quit 0
 End
+```
 
 ## Sample Functions for Stream Redirection
 
