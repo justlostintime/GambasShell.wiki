@@ -907,10 +907,11 @@ There are the standard Linux shell redirection constructors:
 ```
    cat < myfilename                   ' input from a file
    cat << EOF                         ' Read input from default input until text 
-                                      ' matches the provided text 'eof' in this case. 
-                                      ' The case of the text is ignored.
+                                      '   matches the provided text 'eof' in this case. 
+                                      '   The case of the text is ignored.
    cat <<< "This is the text string"  ' Input the text string to command stdin
-   echo "this" > myfile               ' Output to a file, Enclose name in quotes of contains special caracters
+   echo "this" > myfile               ' Output to a file, Enclose name in quotes of 
+                                      '   contains special characters
    echo "this" >> myfile              ' Append the output to the file
 
 ```
