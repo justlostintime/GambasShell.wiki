@@ -1866,32 +1866,35 @@ block executes.
 
 #####   {#section-13 .list-paragraph}
 
-##### { \... } or Lambda ... end or Begin ... End
+##### { \... } or Lambda ... end or Begin ... End or Do ... Done
 
 Are used to create a block of executable code. Gsh will normally execute
 code immediately as it is read. So using one of these shell notations
 allows the creation of a complete block before the shell begins
-execution. In this case execution begins as soon as the last \<e*nd \|
-}\>* statement is entered.
+execution. In this case execution begins as soon as the last [end, }, Done] 
+statement is entered.
 
-Also any other block type command will start a block eg for \.... next,
+Also any other block type gambas instruction will start a block eg for \.... next,
 while\...do etc .
 
 Example:
+```
+{ < parm1 parm2 ... > or [[Lambda | Begin] or  Do] < parm1 parm2 ... >
+  Dim i As String          Dim i As String 'as a use one time function
+  i = "this\nthat"         i = param[0]
+  dim j as string[]        dim j as string[]
+  j = split(j,"\n")        j = split(j,"\n")
+  $e = j                   $e = j
+} \<&\>                  [[end] or Done] \<&\>
 
-{ \< parm1 parm2 ... \> \[Lambda \| Begin\] \< parm1 parm2 ... \>
+Preferred format is
 
-Dim i As String Dim i As String 'as a use one time function
+Do
+  print "this"
+  ...
+Done
 
-i = \"this\\nthat\" i = param\[0\]
-
-dim j as string\[\] dim j as string\[\]
-
-j = split(j,\"\\n\") j = split(j,\"\\n\")
-
-\$e = j \$e = j
-
-} \<&\> end \<&\>
+```
 
 You may edit and execute the last lambda expression by using \<edit \|
 edit lambda \>
@@ -1916,34 +1919,25 @@ independent task with no wait.
 
 ##### cd directorypath - Change the current working directory
 
-Uses the global \$pwd variable.
-
-Updates the global \$env variable PWD entry.
-
-Function cd(\"directory\").
-
+Uses the global \$pwd variable.\
+Updates the global \$env variable PWD entry.\
+Function cd(\"directory\").\
 Command cd \"directory.\"
-
-Returns 'true' if found, 'false,' otherwise.
-
+Returns 'true' if found, 'false,' otherwise.\
 \$result contains the error text or \"OK\"
 
 ##### clear Clears the screen
 
-Returns 'true' if cleared, 'false,' otherwise.
-
+Returns 'true' if cleared, 'false,' otherwise.\
 \$result contains the error text or \"OK.\"
 
 ##### clearclass Clears all classes and structures from the image
 
 ##### clearhist Clears the history of entered commands
 
-Function clearhist()
-
-Command clearhist()
-
-Returns 'true' if found, 'false' otherwise.
-
+Function clearhist()\
+Command clearhist()\
+Returns 'true' if found, 'false' otherwise.\
 \$result contains the error text or \"OK.\"
 
 ##### clearsubs Clears all subs/functions/procedures from the image
@@ -1952,95 +1946,66 @@ Returns 'true' if found, 'false' otherwise.
 
 ##### compload Loads a gambas3 component into the image
 
-Compload \"componentname\" ...
-
+Compload \"componentname\" ...\
 Loads the list of components into the shell.
 
-##### fprint Prints to a file the content of arrays or collections
-
-&&or objects/classes with the special \_print function
-
-Function fprint(filename,\...) print the variables.
-
-Command lprint filename \..... prints the variables.
-
-Returns 'true' if found, 'false' otherwise.
-
+##### fprint Prints to a file
+The content of arrays and collections or objects/classes with the special
+\_print function.\
+Function fprint(filename,\...) print the variables.\
+Command lprint filename \..... prints the variables.\
+Returns 'true' if found, 'false' otherwise.\
 \$result contains the error text or \"OK.\"
 
 ##### getfile "FileName" Loads a binary copy of the file into a global variable
 
-Defaults to \~/vars/filename.
-
-Loaded file may be dumped using fprint.
-
+Defaults to \~/vars/filename.\
+Loaded file may be dumped using fprint.\
 Used a byte\[\] as the medium edit will hex edit this type.
 
 ##### hist \<start at\>\<number of entries\> Prints a list input lines to the stdout
 
-As function hist(optional StartAt, NumberOfEntriesToDisplay).
-
-As command hist startAt NumberOfEntriesToDisplay.
-
-Uses the global collection \$history.
-
-You can use a negative start up number to go back that number from the
+As function hist(optional StartAt, NumberOfEntriesToDisplay).\
+As command hist startAt NumberOfEntriesToDisplay.\
+Uses the global collection \$history.\
+You can use a negative start up number to go back that number from the\
 current line.
-
-Returns 'true' if read, 'false' otherwise.
-
+Returns 'true' if read, 'false' otherwise.\
 \$result contains the error text or \"OK.\"
 
 ##### hh Lists the last 10 history entries only
 
 ##### jobs \< pid \| ON \|OFF \> Prints a list of current background jobs
 
-Turns Job Control ON or OFF Default is OFF.
-
-This lists all the jobs currently running for a user or requested PID.
-
+Turns Job Control ON or OFF Default is OFF.\
+This lists all the jobs currently running for a user or requested PID.\
 That is every instance of a task started by all gsh sessions for a user.
 
 ##### lclass \<GlobalClassname\> - Prints a list of global classes.
 
-Prints the content of specific class if name is provided.
-
-Function lsub(\<subname\>).
-
-Command lsub \<subname\>
-
-Returns 'true' if found, 'false' otherwise.
-
+Prints the content of specific class if name is provided.\
+Function lsub(\<subname\>).\
+Command lsub \<subname\>\
+Returns 'true' if found, 'false' otherwise.\
 \$result contains the error text or \"OK.\"
 
 ##### lenv Prints the current environment for exec.
 
-As function env().
-
-As command env.
-
-Uses the global \$env string\[\] variable.
-
-Returns \'true\' if found, false otherwise.
-
+As function lenv().\
+As command lenv.\
+Uses the global \$env string\[\] variable.\
+Returns \'true\' if found, false otherwise.\
 \$result contains the error text or \"OK.\"
 
 ##### dbload \<\"ImageFileName\"\> Loads and uses a memory image from a file .
 
 Images may be saved to a file and loaded as needed.
-
-Images may contain any application environment.
-
-Function load(\<\"filename\"\>).
-
-Command load \<\"filename\"\>.
-
-The default path is \~/vars/filename.
-
-The default filename is gsh.image.
-
-Returns 'true' if found, 'false' otherwise.
-
+Images may contain any application environment.\
+Function load(\<\"filename\"\>).\
+Command load \<\"filename\"\>.\
+The default path is \~/vars/filename.\
+The default filename is gsh.image.\
+Returns 'true' if found, 'false' otherwise.\
 \$result contains the error text or \"OK.\"
 
 ##### dbsave \<\"ImageFileName\"\> - Saves the current image to a file.
@@ -2079,12 +2044,9 @@ This is the Gambas classes collection for the current application
 
 ##### lsubs \<GlobalSubName\> - Prints a list of global functions, subs, procs
 
-Prints the content of function if name is provided.
-
-Function lsub(\<subname\>)
-
-Command lsub \<subname\>
-
+Prints the content of function if name is provided.\
+Function lsub(\<subname\>)\
+Command lsub \<subname\>\
 Returns \'true\' if found, false otherwise.\
 \$result contains the error text or \"OK\"
 
@@ -2156,8 +2118,7 @@ Returns \'true\' if found, 'false' otherwise.\
 Default File name = \~/var/varname\
 As function - varread(\"varname \<, \"filename\"\>).\
 As command - varread \"varname\" \<\"filename"\>.\
-
-Returns 'true' if read, 'false' otherwise ,\$result contains the error
+Returns 'true' if read, 'false' otherwise ,\$result contains the error\
 text or \"OK.\"
 
 ##### varrd Reads a list of global variables from their default filenames.
