@@ -903,13 +903,25 @@ And of course we can use:
 
 There are several forms of output redirection.
 
+There are the standard Linux shell redirection constructors:
+```
+   cat < myfilename                   ' input from a file
+   cat << EOF                         ' Read input from default input until text 
+                                      ' matches the provided text 'eof' in this case. 
+                                      ' The case of the text is ignored.
+   cat <<< "This is the text string"  ' Input the text string to command stdin
+   echo "this" > myfile               ' Output to a file, Enclose name in quotes of contains special caracters
+   echo "this" >> myfile              ' Append the output to the file
+
+```
+
 This is how you direct the output of a linux cli command to a global
 variable.(stdout)
 
 Enter at the > prompt:
 ```
   ls > $a            ' save the listing to a Shell variable
-  ? \$a              ' Displays the listing.
+  ? $a              ' Displays the listing.
 ```
 This is how you add the output from a cli command to the end of a global
 variable
