@@ -1783,21 +1783,21 @@ gbs type.
 
 This will execute the content of the variable as a program and place the
 text output into the current program line. Sort of self modifying code.
-It must return a string.
-
-eg. \$j = \"Print quote(\\\"hello\\\")\" 'this stores program\"
-
-? \@j 'this prints hello
-
+It must write text to the std out
+```
+Example:
+ $j = "Print quote(\"hello\")\"  'this stores program"
+ ? @j                            'this prints hello
+```
 ##### Parameters \$0-\$n and \$\# 
 
 This will contain all the parameters passed to the \@variable(parm0\...)
 call
-
-eg \$j = \"Print quote(\$0)\" ' this sets the code
-
-? \@j(\"hello\") ' prints hello that was passed as a parameter
-
+```
+example:
+  $j = "Print quote($0)"  ' this sets the code
+  ? @j("hello")           ' prints hello that was passed as a parameter
+```
 ***Except when used on a CLI command line it\'s content will be used as
 a file name for redirection.***
 
@@ -1816,12 +1816,12 @@ If function is used as a command then they are executed in the context
 of the current shell.
 
 Example:
-
-cd / ' changes the current working directory to the root directory
-
-cd(\"/\") ' this will cause the function cd to be linked to whatever
-script its called from.
-
+```
+cd /      ' changes the current working directory to 
+          ' the root directory
+cd("/")   ' this will cause the function cd to be 
+          ' linked to whatever script its called from.
+```
 When compiled without error the function, class etc will be loaded as a
 memory resident plugin and executed withing context of the shell. It
 will also be linked to any function or class that calls it.
@@ -1835,43 +1835,37 @@ command.
 ##### Code Blocks Defined/Described 
 
 Will execute independently in the order they appear in the script.
-
-eg if -- endif, while - wend , lambda- end
-
+```
+Examples: if ... endif, while ... wend, for ... next , do ... loop until
+```
 In this document a code block is a single logically related section of
 code that is encased by any valid Gambas language construct.
 
 A single line such as:
-
-**a = 24**
-
+```
+   a = 24
+```
 Would be considered a singular block of code. And is executed as soon as
-it's read by gsh.
-
-The value of a is lost immediately after it executes.
-
-**For I as integer = 0 to 100**
-
-**dim j as integer = i+1**
-
-**print I,j,i\*j**
-
-**next**
-
+it's read by gsh. The value of **a** is lost immediately after it executes.
+See: Global variables for persistence.
+```
+For I as integer = 0 to 100
+  dim j as integer = i+1
+  print I,j,I*j
+next
+```
 This is an example of a multi line block of code. And would execute
 after the next keyword is read.
 
 And again all variables defined within this block disappear after the
 block executes.
 
-#####   {#section-13 .list-paragraph}
-
 ##### { \... } or Lambda ... end or Begin ... End or Do ... Done
 
-Are used to create a block of executable code. Gsh will normally execute
+Are Psudo instructions used create a block of executable code. Gsh will normally execute
 code immediately as it is read. So using one of these shell notations
 allows the creation of a complete block before the shell begins
-execution. In this case execution begins as soon as the last [end, }, Done] 
+execution of the block. In this case execution begins as soon as the last [end, }, Done] 
 statement is entered.
 
 Also any other block type gambas instruction will start a block eg for \.... next,
