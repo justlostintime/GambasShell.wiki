@@ -73,18 +73,18 @@ with good old Basic syntax then the usage should not be too difficult.
 
 Gsh has a few important requirements.
 
-Gambas3 version 3.16.3 or greater
+Gambas3 version 3.17.0 or greater
 
 Gambas3 Modules used:
 
-\- gambas3-dev-tools \>= 3.16.3\
-\- gambas3-runtime \>= 3.16.3\
-\- gambas3-scripter \>= 3.16.3\
-\- gambas3-dev \>= 3.16.3\
-\- gambas3-gb-signal \>= 3.16.3\
-\- gambas3-gb-pcre \>= 3.16.3\
-\- gambas3-gb-eval-highlight \>= 3.16.3\
-\- gambas3-gb-args \>= 3.16.3\
+\- gambas3-dev-tools \>= 3.17.0\
+\- gambas3-runtime \>= 3.17.0\
+\- gambas3-scripter \>= 3.17.0\
+\- gambas3-dev \>= 3.17.0\
+\- gambas3-gb-signal \>= 3.17.0\
+\- gambas3-gb-pcre \>= 3.1.0\
+\- gambas3-gb-eval-highlight \>= 3.17.0\
+\- gambas3-gb-args \>= 3.17.0\
 \- sharedmem
 
 C Libs used:
@@ -107,6 +107,27 @@ sudo apt install fortune
 sudo apt install gcc
 ```
 # **Installation**
+Gambas 3.17 is now available as a backport for debian and ubuntu, even available for Raspberry OS!
+Here is how to do this:
+```
+for Raspberry Pi OS 64Bit Add this line to the beginning of /etc/apt/sources.list
+
+deb http://deb.debian.org/debian/ bullseye-backports main contrib non-free
+
+Then for all versions of deb/pi/ubuntu
+    sudo apt update
+    apt -t bullseye-backports install gambas3
+```
+
+## Update - Ubuntu/Debian/RaspberryPi OS binary installation packages available to add to apt source list
+In the future this will be the preferred way of installing binary images. The gshInstall App will be depreciated.
+
+```
+curl -s --compressed "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/KEY.gpg" | sudo apt-key add -
+sudo curl -s --compressed -o /etc/apt/sources.list.d/gsh.list "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/gsh.list"
+sudo apt update
+```
+
 
 Add Repositories for ubuntu/debian based distros to install Gambas3 repository.
 ```
