@@ -14,7 +14,7 @@
 One of it's extended features is the ability to share data between running processes and to store the state and environment between invocations.
 Interactively functions can be created and tested individually. And later compiled into a single Gambas script.
 
-Gsh required Gambas version >= 3.16.3 or the daily  build be installed as it’s base Gambas release.
+Gsh required Gambas version >= 3.17.0 or the Stable  build be installed as it’s base Gambas release.
 
 Some of the differences are that redirection is to and from Global variable or functions as well as files. These variable work through an in memory database. Global variables  may be loaded and saved to from files. The functions may open and feed data from a file for example.
 
@@ -30,8 +30,19 @@ The development of this shell started as an interactive test program. It has now
 Enjoy! 
 # **UPDATE 06/29/2022**
 Gambas 3.17 is now available as a backport for debian and ubuntu, even available for Raspberry OS!
+Here is how to do this
+```
+for Raspberry Pi OS 64Bit Add this line to the beginning of /etc/apt/sources.list
+
+deb http://deb.debian.org/debian/ bullseye-backports main contrib non-free
+
+Then for all versions of deb/pi/ubuntu
+    sudo apt update
+    apt -t bullseye-backports install gambas3
+```
 
 ## Update - Ubuntu/Debian/RaspberryPi OS binary installation packages available to add to apt source list
+In the future this will be the preferred way of installing binary images. The gshInstall App will be depreciated.
 
 ```
 curl -s --compressed "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/KEY.gpg" | sudo apt-key add -
@@ -43,20 +54,20 @@ sudo apt update
 
 Gsh has the a few important requirements.
 
-Gambas3 version 3.16.3 or greater.
+Gambas3 version 3.17.0 or greater.
 
 Gambas3  and C libraries
 
 Gambas3 libs:
 	
-- gambas3-runtime			>= 3.16.3 
-- gambas3-dev-tools                     >= 3.16.3
-- gambas3-scripter			>= 3.16.3
-- gambas3-dev				>= 3.16.3
-- gambas3-gb-signal			>= 3.16.3
-- gambas3-gb-pcre			>= 3.16.3
-- gambas3-gb-eval-highlight	        >= 3.16.3
-- gambas3-gb-args			>= 3.16.3
+- gambas3-runtime			>= 3.17.0
+- gambas3-dev-tools                     >= 3.17.0
+- gambas3-scripter			>= 3.17.0
+- gambas3-dev				>= 3.17.0
+- gambas3-gb-signal			>= 3.17.0
+- gambas3-gb-pcre			>= 3.17.0
+- gambas3-gb-eval-highlight	        >= 3.17.0
+- gambas3-gb-args			>= 3.17.0
 
 C Libs:
 
@@ -74,8 +85,8 @@ Optionally the  fortune app.  The onstart() default startup will try to run it�
 
 Add Repositories for ubuntu/debian based distros to install Gambas3 repository.
 ```
-       sudo add-apt-repository ppa:gambas-team/gambas-daily && apt-get update
-       sudo apt-get upgrade
+       sudo add-apt-repository ppa:gambas-team/gambas3 && apt-get update
+       sudo apt upgrade
 ```
 Updated for version >= 1.3.50 new install procedure\
     from [Gambas Shell Repository](https://github.com/justlostintime/GambasShell)\
