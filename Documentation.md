@@ -2208,14 +2208,10 @@ Displays the var type, class etc.
 
 ##### varwrite \$GlobalVarName \<\"filename\"\> - Writes a global variable value to a file.
 
-Default file name = \~/var/varname
-
-As function - varwrite(\"varname \<, \"filename\"\>)
-
-As command - varwrite \"varname\" \<\"filename\>
-
-Returns 'true' if write, 'false' otherwise.
-
+Default file name = \~/var/varname\
+As function - varwrite(\"varname \<, \"filename\"\>)\
+As command - varwrite \"varname\" \<\"filename\>\
+Returns 'true' if write, 'false' otherwise.\
 \$result contains the error text or \"OK.\"
 
 ##### varwr Writes a list of global variables to their default files names.
@@ -2238,17 +2234,17 @@ background and collect statistics about the jobs execution time.
 ######### jobs By its self lists all terminated, running, suspended background jobs.
 
 Output looks like this after a job completes in foreground
+```
+  Complete pid=10382 State=0 Value=0
 
-Complete pid=10382 State=0 Value=0
-
-Start=06/18/2020 22:08:52.509 End=06/18/2020 22:08:52.545
-Duration=0.041630119085312
+  Start=06/18/2020 22:08:52.509 End=06/18/2020 22:08:52.545
+  Duration=0.041630119085312
+```
 
 When background jobs complete an entry is made into list by entering the
 jobs command it returns a list of and status of all jobs. For example:
-
-jobs
-
+```
+>> jobs
 18591 06/18/2020 19:20:03.468 06/18/2020 19:20:03.476 \[Complete\]
 result=0 Duration=0.009266659617424 \"time\" , \"-v\" , \"ls\"
 
@@ -2266,6 +2262,7 @@ result=0 Duration=0.005774199962616 \"ls\" , \"\--color=auto\" , \"-l\"
 
 10672 06/18/2020 22:11:12.697 06/18/2020 22:11:12.703 \[Complete\]
 result=0 Duration=0.006938353180885 \"ls\" , \"\--color=auto\" , \"-l\"
+```
 
 After the jobs are listed any completed ones are removed from the list
 
@@ -2276,11 +2273,10 @@ These are simple templates for using Gambas functions as pipe elements.
 They can open network connections or a file, anything you want to
 manipulate data.
 
-An example might be
-
-DataAnalizer \|\< ExternThermometer1 \|\< ExternThermometer2 \|\<
-WindSpeedMonitor \| \> DataReporter \| DataRecorder
-
+An example might be:
+```
+  DataAnalizer |< ExternThermometer1 |< ExternThermometer2 |< WindSpeedMonitor |> DataReporter | DataRecorder
+```
 This will feed ExternThermometer1, ExternThermometer2 and
 WindSpeedMonitor to DataAnalizer
 
@@ -2291,66 +2287,44 @@ Each function is run as an independent process. When used with the
 Compile command a stand-alone Gambas scripts can be created.
 
 ###### Sub filter() \' this is a simple filter to do upper to lower case
-
-\'\' these functions just have to read from std input and write to
-
-\'\' standard output until the std input is closed
-
-dim buffer as string
-
-while not eof()
-
-try line input buffer
-
-if error then break
-
-print upper(buffer)
-
-wend
-
-print \"done\"
-
+```
+Sub filter()
+'' these functions just have to read from std input and write to
+'' standard output until the std input is closed
+  dim buffer as string
+  while not eof()
+    try line input buffer
+    if error then break
+    print upper(buffer)
+  wend
+  print \"done\"
 End
+```
 
 ###### Sub injector(num as integer) Simple Example of a Data Injector
 
 Functions like this can be to inject data into a process stream. You
 just have to write to standard output.
-
-for i as integer = 0 to num
-
-print \"Sub here\";;i
-
-next
-
-quit 0
-
+```
+Sub injector(num as integer)
+   for i as integer = 0 to num
+     print \"Sub here\";;i
+   next
+   quit 0
 End
-
-######   {#section-15 .list-paragraph}
+```
 
 ###### Sub Sink() \' simple example of a data sink receiver
-
-\'\' Functions like this can be to sink/receive data from a process
-stream
-
-\'\' Just have to read from stdin
-
-dim buffer as string
-
-while not eof()
-
-line input a
-
-\' do something with data
-
-wend
-
-quit 0
-
+```
+Sub Sink()
+'' Functions like this can be to sink/receive data from a process stream
+'' Just have to read from stdin
+  dim buffer as string
+  while not eof()
+    line input a        ' do something with data
+  wend
+  quit 0
 End
-
-##   {#section-16 .list-paragraph}
 
 ## Sample Functions for Stream Redirection
 
@@ -2358,32 +2332,25 @@ Filter or Data Sink functions both use the same interface. The filename
 is passed as a global variable.
 
 ###### Sub DataSink(Data as string) ' example output data redirection sink
-
-extern mopen(FileName as string, mode as integer) as integer in "libc:6"
-exec "open"
-
-extern mwrite(filenum as integer,value as pointer, length as integer) as
-integer in "libc:6" exec "write"
-
-If \$OpenFileNum = -1 then
-
-\$OpenFileNum = mopen(\$filename,&x400 or 1 or &x0100)
-
-endif
-
-write(\$OpenFileNum,data,data.len)
-
+```
+Sub DataSink(Data as string)
+  extern mopen(FileName as string, mode as integer) as integer in "libc:6" exec "open"
+  extern mwrite(filenum as integer,value as pointer, length as integer) as integer in "libc:6" exec "write"
+  If $OpenFileNum = -1 then
+     $OpenFileNum = mopen($filename,&x400 or 1 or &x0100)
+  endif
+  write(\$OpenFileNum,data,data.len)
 end
+```
 
 The function parameter is not required. The function must return a
 string as the data to be written to the process.
 
 ###### Sub DataSource(filename as string) as string ' example input redirection source 
-
-dim a as string
-
-a = file.load(filename)
-
-return a
-
+```
+Sub DataSource(filename as string) as string
+  dim a as string
+  a = file.load(filename)
+  return a
 end
+```
