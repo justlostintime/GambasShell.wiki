@@ -1,8 +1,8 @@
 # Gambas Shell gsh
 
-Version 1.3.111
+Version 1.4.2
 
-**Jun 30 2022**
+**March 30, 2023**
 
 # Introduction
 
@@ -58,7 +58,7 @@ The development of this shell started as a test program and a fun
 project for the in-memory database development and sort of just grew. I
 enjoy using it now in day-to-day operations at work and home. Enjoy!
 
-Gambas shell (gsh) 1.3.111 now supports and extended set of Gambas3 syntax
+Gambas shell (gsh) 1.4.2 now supports and extended set of Gambas3 syntax and byte code
 integrating the Linux CLI into the Scripting syntax.
 
 You can find Gambas syntax at:
@@ -73,19 +73,19 @@ with good old Basic syntax then the usage should not be too difficult.
 
 Gsh has a few important requirements.
 
-Gambas3 version 3.17.0 or greater
+Gambas3 version 3.18.0 or greater
 
 Gambas3 Modules used:
 
-\- gambas3-dev-tools \>= 3.17.0\
-\- gambas3-runtime \>= 3.17.0\
-\- gambas3-scripter \>= 3.17.0\
-\- gambas3-dev \>= 3.17.0\
-\- gambas3-gb-signal \>= 3.17.0\
-\- gambas3-gb-pcre \>= 3.1.0\
-\- gambas3-gb-eval-highlight \>= 3.17.0\
-\- gambas3-gb-args \>= 3.17.0\
-\- sharedmem
+\- gambas3-dev-tools \>= 3.18.0\
+\- gambas3-runtime \>= 3.18.0\
+\- gambas3-dev \>= 3.18.0\
+\- gambas3-gb-signal \>= 3.18.0\
+\- gambas3-gb-pcre \>= 3.18.0\
+\- gambas3-gb-eval-highlight \>= 3.18.0\
+\- gambas3-gb-args \>= 3.18.0\
+\- gambas3-westwood-sharedmem \>= 3.18.0\
+\- gambas3-westwood-scripter \>= 3.18.0
 
 C Libs used:
 
@@ -107,7 +107,7 @@ sudo apt install fortune
 sudo apt install gcc
 ```
 # **Installation**
-Gambas 3.17 is now available as a backport for debian and ubuntu, even available for Raspberry OS!
+Gambas 3.18 is now available as a backport for debian and ubuntu, even available for Raspberry OS!
 Here is how to do this:
 ```
 for Raspberry Pi OS 64Bit Add this line to the beginning of /etc/apt/sources.list
@@ -134,6 +134,18 @@ Add Repositories for ubuntu/debian based distros to install Gambas3 repository.
        sudo add-apt-repository ppa:gambas-team/gambas-daily && apt-get update
        sudo apt-get upgrade
 ```
+Updated Procedure for version 1.4.2 and bellow\
+     There is a ppa now available for components and gsh from westwood
+```
+curl -s --compressed "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/KEY.gpg" | sudo apt-key add -
+sudo curl -s --compressed -o /etc/apt/sources.list.d/gsh.list "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/gsh.list"
+sudo apt update
+sudo apt install gambas3-westwood-sharedmem
+sudo apt install gambas3-westwood-scripter
+sudo apt install gsh
+```
+But of course you can always download and build your own packages to install from
+
 Updated for version >= 1.3.50 new install procedure\
     from [Gambas Shell Repository](https://github.com/justlostintime/GambasShell)\
     download the installer for your distribution\
