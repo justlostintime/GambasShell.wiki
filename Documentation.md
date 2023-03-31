@@ -143,14 +143,17 @@ sudo apt install gsh
 ```
 But of course you can always download and build your own packages to install from
 
-Other linux version release at
+Gambas3 install packages are available at the following locations:
+
 Debian the package can be installed from repository: deb http://http.us.debian.org/debian/ bookworm main
 
-opensuse 15.4 at : https://download.opensuse.org/repositories/home:/munix9/15.4/x86_64/gambas3-3.18.0-lp154.11.1.x86_64.rpm Opensuse tumbleweed at: https://download.opensuse.org/repositories/home:/munix9/openSUSE_Tumbleweed/x86_64/gambas3-3.18.0-11.1.x86_64.rpm
+opensuse 15.4 at : https://download.opensuse.org/repositories/home:/munix9/15.4/x86_64/gambas3-3.18.0-lp154.11.1.x86_64.rpm
 
+Opensuse tumbleweed at: https://download.opensuse.org/repositories/home:/munix9/openSUSE_Tumbleweed/x86_64/gambas3-3.18.0-11.1.x86_64.rpm\
 or : https://download.opensuse.org/repositories/home:/munix9/openSUSE_Tumbleweed/aarch64/gambas3-3.18.0-11.2.aarch64.rpm
 
-Arch/Manjaro at and built from git clone https://gitlab.com/gambas/gambas.git or https://gitlab.com/gambas/gambas/-/archive/3.18.0/gambas-3.18.0.tar.bz2
+Arch/Manjaro at and built from git clone https://gitlab.com/gambas/gambas.git\ 
+or https://gitlab.com/gambas/gambas/-/archive/3.18.0/gambas-3.18.0.tar.bz2
 
 Depreciated .......  Updated for version >= 1.3.50 new install procedure\
     from [Gambas Shell Repository](https://github.com/justlostintime/GambasShell)\
