@@ -131,6 +131,7 @@ Add Repositories for ubuntu/debian based distros to install Gambas3 repository.
 ```
        sudo add-apt-repository ppa:gambas-team/gambas-daily && apt-get update
        sudo apt-get upgrade
+       sudo apt-get install gambas3
 ```
 Updated Procedure for version 1.4.2 and bellow\
      There is a ppa now available for components and gsh from westwood
