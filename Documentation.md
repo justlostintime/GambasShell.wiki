@@ -21,10 +21,10 @@ by the Gambas3 language.
 Posix compliant scripts through the command line. But natively gsh uses
 Gambas3 syntax and constructs.
 
-For Gambas users - **gsh** required Gambas 3.17.0 or greater be
+For Gambas users - **gsh** required Gambas 3.18.0 or greater be
 installed as its base Gambas3 . **gsh** requires a few Gambas3 modules
-**gambas3-runtime**, **gambas3-scripter**, **gambas3-eval-highlight.**,
-**gambas3-dev-tools**
+**gambas3-runtime**, **gambas3-eval-highlight.**,
+**gambas3-dev-tools**,**gambas3-westwood-sharedmem**,**gambas3-westwood-gb-scripter**
 
 Some of the notable extensions to Gambas3 syntax is the linux cli app
 interface which, on top of the expected forms of redirection, allows
@@ -85,7 +85,7 @@ Gambas3 Modules used:
 \- gambas3-gb-eval-highlight \>= 3.18.0\
 \- gambas3-gb-args \>= 3.18.0\
 \- gambas3-westwood-sharedmem \>= 3.18.0\
-\- gambas3-westwood-scripter \>= 3.18.0
+\- gambas3-westwood-gb-scripter \>= 3.18.0
 
 C Libs used:
 
@@ -127,8 +127,6 @@ curl -s --compressed "https://raw.githubusercontent.com/justlostintime/ppa/main/
 sudo curl -s --compressed -o /etc/apt/sources.list.d/gsh.list "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/gsh.list"
 sudo apt update
 ```
-
-
 Add Repositories for ubuntu/debian based distros to install Gambas3 repository.
 ```
        sudo add-apt-repository ppa:gambas-team/gambas-daily && apt-get update
@@ -137,16 +135,14 @@ Add Repositories for ubuntu/debian based distros to install Gambas3 repository.
 Updated Procedure for version 1.4.2 and bellow\
      There is a ppa now available for components and gsh from westwood
 ```
-curl -s --compressed "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/KEY.gpg" | sudo apt-key add -
-sudo curl -s --compressed -o /etc/apt/sources.list.d/gsh.list "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/gsh.list"
 sudo apt update
 sudo apt install gambas3-westwood-sharedmem
-sudo apt install gambas3-westwood-scripter
+sudo apt install gambas3-westwood-gb-scripter
 sudo apt install gsh
 ```
 But of course you can always download and build your own packages to install from
 
-Updated for version >= 1.3.50 new install procedure\
+Depreciated .......  Updated for version >= 1.3.50 new install procedure\
     from [Gambas Shell Repository](https://github.com/justlostintime/GambasShell)\
     download the installer for your distribution\
     install the installer for example:
