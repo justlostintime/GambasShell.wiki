@@ -28,6 +28,10 @@ The remainder of this document attempts to describe the Gambas shell interface a
 The development of this shell started as an interactive test program. It has now developed enough that I use it as my daily driver.
 
 Enjoy! 
+# **UPDATE 07/23/2023**
+Gambas 3.18 is here and better than ever the latest version 1.4.3 it tailor made for the latest
+version of Gambas 3
+
 # **UPDATE 06/29/2022**
 Gambas 3.17 is now available as a backport for debian and ubuntu, even available for Raspberry OS!
 Here is how to do this
