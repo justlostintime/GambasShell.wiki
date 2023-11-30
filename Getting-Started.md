@@ -5,38 +5,39 @@ You can copy and paste any part of this directly into the gsh interactive shell
 ' But is also very useful as a learning environment for programming.
 ' Both exploring programming and the Gambas language programming concept. 
  
-' A few points to understand about gsh before we begin programming
+' A few points to understand about gsh before we begin programming/Scripting
 ' gsh saves and loads it's context at the beginning and end of each shell session
 ' so defined variables and subroutines persist form invocation to invocation
 ' and the context is shared by default by all instances of a running gsh shell.
-' these a similar to bash or csh environment variables.
+' These a similar to persistant bash or csh environment variables.
 
 ' The gsh Shell is not POSIX compliant, but in most cases single cli command lines are.
 
 ' At Startup gsh will check if the system .profile.gsh has changed and ask you to run the
-' update command if you want the latest changes.
+' **update** command if you want the latest changes. This will cleanup the image file and remove
+' any unused variables. You will be prompted to save any unsaved functions/procedures.
 
 ' Then the local .gshrc file is executed if it has changed.. remember gsh, loads a context 
-' with the last state
+' with the last state. The environment is persistent across instantiations.
 
 ' After this if this is a terminal process then the onstart function is executed
-' End the end of a shell session the onexit function is executed.
+' End the end of a shell session the onexit function is executed. These functions
+' are only executed for interactive sessions.
 
 ' All variables/functions may be edited using the edit command
 ' Your default editor is set with the following lines
-' $$editor = "/usr/bin/nano"      ' nano is the default gsh editor
+' $editor = "/bin/nano"      ' nano is the default gsh editor
 
 
 ' important note if you want to keep and created variables or subs, classes or struct
 ' you must explicitly save then to disk. savevars, savesubs, saveclass, savestruct commands
-' These will be reloaded upon first reference to them in any context
+' These will be reloaded upon first reference to them in any context.
 '
 ' All gsh variables must start with a $, all linux environment variables are referenced 
-' with a env!PWD
+' with a refrence to the env[] array. Example env!PWD to see the current directory.
 '
-' 
-' We will assume the user is familiar with other linux shell environments
-' Lets get started with the most basic 
+' We will assume the user is familiar with other linux shell environments.
+' Lets get started with the most basic functions and configuration settings.
 ```
 ## ' Creating Variables
 ```
