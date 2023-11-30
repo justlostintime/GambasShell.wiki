@@ -3,13 +3,13 @@ You can copy and paste any part of this directly into the gsh interactive shell
 ```
 ' gsh shell is useful as a shell for programming system management functions.
 ' But is also very useful as a learning environment for programming.
-' Both exploring programming and the Gambas language programming concept. 
+' Both exploring programming and the Gambas language programming concepts. 
  
 ' A few points to understand about gsh before we begin programming/Scripting
 ' gsh saves and loads it's context at the beginning and end of each shell session
-' so defined variables and subroutines persist form invocation to invocation
+' so defined variables and subroutines persist from invocation to invocation
 ' and the context is shared by default by all instances of a running gsh shell.
-' These a similar to persistant bash or csh environment variables.
+' These a similar to persistent bash or csh environment variables.
 
 ' The gsh Shell is not POSIX compliant, but in most cases single cli command lines are.
 
