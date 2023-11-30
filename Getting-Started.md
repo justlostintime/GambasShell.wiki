@@ -14,7 +14,7 @@ You can copy and paste any part of this directly into the gsh interactive shell
 
 ' The gsh Shell is not POSIX compliant, but in most cases single cli command lines are.
 
-' At Startup gsh will check if the system .profile.gsh has changed and ask you to run the
+' At Startup gsh will check if the system vars/profile.gsh has changed and ask you to run the
 ' **update** command if you want the latest changes. This will cleanup the image file and remove
 ' any unused variables. You will be prompted to save any unsaved functions/procedures.
 
@@ -28,19 +28,27 @@ You can copy and paste any part of this directly into the gsh interactive shell
 ' All variables/functions may be edited using the edit command
 ' Your default editor is set with the following lines
 ' $editor = "/bin/nano"      ' nano is the default gsh editor
-
+' $prompt="\x01\x1b[31m\x02" & application.id & "." & user.name & "@" & system.host & ":\x01\x1b[32m\x02" & env["PWD"] & "\x01\x1b[0m\x1b[0K\x02 > "
 
 ' important note if you want to keep and created variables or subs, classes or struct
 ' you must explicitly save then to disk. savevars, savesubs, saveclass, savestruct commands
 ' These will be reloaded upon first reference to them in any context.
 '
 ' All gsh variables must start with a $, all linux environment variables are referenced 
-' with a refrence to the env[] array. Example env!PWD to see the current directory.
+' with a reference to the env[] array. Example env!PWD to see the current directory.
+'
+' The default system prompt is broken down into three parts
+' 1 the current linux process id
+' 2 the current user name,  this is also reflected in the terminal window title
+' 3 the current computer name,  this is also reflected in the terminal window title
+' 4 the current directory, this is also reflected in the terminal window title
+'
+' The terminal window title bar reflects the previous fields plus the GSH version number
 '
 ' We will assume the user is familiar with other linux shell environments.
 ' Lets get started with the most basic functions and configuration settings.
 ```
-## ' Creating Variables
+## ' Creating Variables and editing variables
 ```
 $a = 100               ' create a gsh Shell variable. Can Be accessed from all open gsh shells 
                        ' by default
@@ -49,7 +57,7 @@ $a = 100               ' create a gsh Shell variable. Can Be accessed from all o
 ' and its child tasks.
 ' gsh shell Variables are stored in the gsh shell context, and saved and loaded by default at each 
 ' shell exit and start
-' gsh shell variables are dynamically types at runtime, and may contain most Gambas data types.
+' gsh shell variables are dynamically typed at runtime, and may contain most Gambas data types.
 ' arrays and object data type are immutable, that is they may not be updated after being saved.
 ' so the following method of updating these must be used
 $a = ["this", "and", "that"]    ' create an arrays
