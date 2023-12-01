@@ -29,7 +29,8 @@ You can copy and paste any part of this directly into the gsh interactive shell
 ' All variables/functions may be edited using the edit command
 ' Your default editor is set with the following lines
 ' $editor = "/bin/nano"      ' nano is the default gsh editor
-' $prompt="\x01\x1b[31m\x02" & application.id & "." & user.name & "@" & system.host & ":\x01\x1b[32m\x02" & env["PWD"] & "\x01\x1b[0m\x1b[0K\x02 > "
+' $prompt="\x01\x1b[31m\x02" & application.id & "." & user.name & "@" & system.host & \
+'         ":\x01\x1b[32m\x02" & env["PWD"] & "\x01\x1b[0m\x1b[0K\x02 > "
 
 ' important note if you want to keep and created variables or subs, classes or struct
 ' you must explicitly save then to disk. savevars, savesubs, saveclass, savestruct commands
