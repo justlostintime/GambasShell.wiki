@@ -22,8 +22,9 @@ You can copy and paste any part of this directly into the gsh interactive shell
 ' with the last state. The environment is persistent across instantiations.
 
 ' After this if this is a terminal process then the onstart function is executed
-' End the end of a shell session the onexit function is executed. These functions
-' are only executed for interactive sessions.
+' before the input prompt is displayed.
+' At end of a shell session the onexit function is executed. 
+' These functions are only executed for interactive sessions.
 
 ' All variables/functions may be edited using the edit command
 ' Your default editor is set with the following lines
