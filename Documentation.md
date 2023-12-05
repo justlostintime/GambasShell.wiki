@@ -1,8 +1,8 @@
 # Gambas Shell gsh
 
-Version 1.4.2
+Version 1.5.3
 
-**March 30, 2023**
+**December 4, 2023**
 
 # Introduction
 
