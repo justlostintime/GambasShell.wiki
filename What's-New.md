@@ -3,7 +3,7 @@ Fixed support for pipelines and tee fitting\
 Fixed Support for alias replacement, mult-statement lines\
 Added paths for, sub/class/struct search locations\
 Cleaned up a documented many functions\
-Improved stability, in daily use now for 2 years\
+Improved stability, in daily use now for 2 years
 
 ## Many updates 1.3.111
 add Support << for inline input\
