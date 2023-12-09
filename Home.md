@@ -97,7 +97,18 @@ Add Repositories for ubuntu/debian based distros to install Gambas3 repository.
        sudo add-apt-repository ppa:gambas-team/gambas3 && apt-get update
        sudo apt upgrade
 ```
-Updated for version >= 1.3.50 new install procedure\
+Add the GSH ppa/package repository
+```
+sudo -i
+curl -s --compressed "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/KEY.gpg" | gpg --dearmor > /etc/apt/trusted.gpg.d/westwood-archive-key.gpg
+sudo curl -s --compressed -o /etc/apt/sources.list.d/gsh.list "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/gsh.list"
+sudo apt update
+
+sudo apt install gsh
+```
+
+# NOTE: the following gshinstall method has been depreciated see the gsh ppa install
+Updated for gsh versions >= 1.3.50 new install procedure\
     from [Gambas Shell Repository](https://github.com/justlostintime/GambasShell)\
     download the installer for your distribution\
     install the installer for example:
@@ -113,11 +124,12 @@ Updated for version >= 1.3.50 new install procedure\
 
 Video installing onto Kubunto 20.04 [Youtube video Install](https://youtu.be/2c3U2Bbxjnk)
 
-# Manual Install method
+# Note : Manual Install method depreciated
 
 Add Repositories for ubuntu/debian  based distros to install Gambas3 repository.
 ```
 	sudo add-apt-repository ppa:gambas-team/gambas-daily && apt-get update
+        sudo apt update
 ```
 Install shared memory library. These are available from this git repository. download and change to the directory containing the installation packages.
 From Here Download [SharedMem](https://github.com/justlostintime/GambasShell/tree/master/components/SharedMem)
@@ -135,6 +147,7 @@ Install Gambas shell gsh. From Here Download [gsh](https://github.com/justlostin
       or
         dpkg -- force-all -i gsh_1.1-0ubuntu18_all.deb : if you need to force the install
 ```
+
 Making gsh your default shell:
 ```
         sudo vi /etc/shells
