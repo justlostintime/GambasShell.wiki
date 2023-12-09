@@ -14,7 +14,7 @@
 One of it's extended features is the ability to share data between running processes and to store the state and environment between invocations.
 Interactively functions can be created and tested individually. And later compiled into a single Gambas script.
 
-Gsh required Gambas version >= 3.17.0 or the Stable  build be installed as it’s base Gambas release.
+Gsh required Gambas version >= 3.18.0 or the Stable  build be installed as it’s base Gambas release.
 
 Some of the differences are that redirection is to and from Global variable or functions as well as files. These variable work through an in memory database. Global variables  may be loaded and saved to from files. The functions may open and feed data from a file for example.
 
@@ -28,6 +28,9 @@ The remainder of this document attempts to describe the Gambas shell interface a
 The development of this shell started as an interactive test program. It has now developed enough that I use it as my daily driver.
 
 Enjoy! 
+# **UPDATE 12/9/2023**
+Release 1.5.3 is here and now requires at least 3.18 version of gambas runtime
+
 # **UPDATE 07/23/2023**
 Gambas 3.18 is here and better than ever the latest version 1.4.3 it tailor made for the latest
 version of Gambas 3
