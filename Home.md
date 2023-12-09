@@ -61,28 +61,30 @@ sudo apt update
 
 Gsh has the a few important requirements.
 
-Gambas3 version 3.17.0 or greater.
+Gambas3 version 3.18.4 or greater.
 
 Gambas3  and C libraries
 
 Gambas3 libs:
 	
-- gambas3-runtime			>= 3.17.0
-- gambas3-dev-tools                     >= 3.17.0
-- gambas3-scripter			>= 3.17.0
-- gambas3-dev				>= 3.17.0
-- gambas3-gb-signal			>= 3.17.0
-- gambas3-gb-pcre			>= 3.17.0
-- gambas3-gb-eval-highlight	        >= 3.17.0
-- gambas3-gb-args			>= 3.17.0
+- gambas3-runtime			>= 3.18.4
+- gambas3-dev-tools                     >= 3.18.4
+- gambas3-scripter			>= 3.18.4
+- gambas3-dev				>= 3.18.4
+- gambas3-gb-signal			>= 3.18.4
+- gambas3-gb-pcre			>= 3.18.4
+- gambas3-gb-eval   	                >= 3.18.4
+- gambas3-gb.highlight                  >= 3.18.4
+- gambas3-gb-args			>= 3.18.4
 
 C Libs:
 
-libreadline7       or greater version depending on your OS. Version 5 will work but does not pass signals to the shell.  
+libreadline6       or greater version depending on your OS. Version 5 will work but does not pass signals to the shell.  
 GNU readline       and history libraries
 Libc6              or greater
 Libpthread-2.27    or greater
-sharedmem gambas   component, included in the data section of gsh project files 
+gambas3-westwood-sharedmem           gambas component, see ppa 
+gambas3-westwood-gb.scripter         gambas component, see ppa  
 
 An installable version of gsh and sharedmem are included the data section of project file
 
