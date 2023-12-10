@@ -184,11 +184,11 @@ It is possible to use both expansion and enumeration in a gambas program line in
 The following section detail the syntax of a enumeration or expansion. Here we outline how to
 use it in gambas script.
 ```
-for each i as integer in $"0..10"                ' this is an enumeration
-for each s as string in $"Dname{1..3}ext{a..c}"  ' this is a textual enumeration
-For each s as string in $"*.*"                   ' this is a file name expansion
-For each s as string in $"**/*.*"                ' This is a recursive file expansion if globstar is true
-for each s as string in $"dir{a..c}/*.*"         ' this is an enumerated file expansion
+for each i as integer in $"0..10":;? i:;next                ' this is an enumeration
+for each s as string in $"Dname{1..3}ext{a..c}":;? s:;next  ' this is a textual enumeration
+For each s as string in $"*.*":;? s:;next                   ' this is a file name expansion
+For each s as string in $"**/*.*":;? s:;next                ' This is a recursive file expansion if globstar is true
+for each s as string in $"dir{a..c}/*.*":;? s:;next         ' this is an enumerated file expansion
 ```
 ## Examples of expansion in scripts
 ```
@@ -279,9 +279,9 @@ if you want to keep an alias it should be added to your
 ```
 #### Parameterized alias
 ```
-aliases may have up to 20 parameters, they work just like a gambas subst() function
-alias jfor()='for j as integer = &1 to &2:&3:next'
-notice that you can use : to separate statements.
+aliases may have any number of parameters, they work just like a gambas subst() function
+alias jfor()='for j as integer = &1 to &2 :; &3 :; next'
+notice that you can use :; combination to separate statements.
 you would use this alias like
 jfor(0,20,print j;;)
 output:
