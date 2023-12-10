@@ -67,17 +67,21 @@ cat < ThisFunc parm1              ' notice that you don't use () to enclose the 
 ' Shell variable
 ls -l > $a
 print $a
+
 'Gambas variable
-begin
- dim a as string
+do
+ Public a as string ' must be public as the write happens outside of the script
  ls -l  > a
- print a
-end
+ print "a=";quote(a)
+done
 
 ' To a file , the name must start with a ./ ~/ or /  or be enclosed in ".."
 ls -l > ./thisfile
+cat ./thisfile
 ls -l > ~/thisfile
+cat ~/thisfile
 ls -l > "bin/thisfile"
+cat "bin/thisfile"
 
 ' to a gsh function
 ls -l > myfunc            ' this function will be call repeatedly
