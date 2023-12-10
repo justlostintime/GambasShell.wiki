@@ -46,13 +46,21 @@ this is the message : This Message
 ## Stdout StdIn StdErr redirection in Gambas Shell
 ```
 ' Method for inputing data into a cli command
-' gsh shell variable
+' gsh shell variable, note the new <<< operator is required 
+' < is now only for filename, or variable with a file name
 $a = "this is an input string"
-cat < $a
+cat <<< $a           ' print the content of $a
+$a = ".profile"
+cat < $a             ' print the .profile
+
 ' Gambas Variable
+do
 for i as integer = 0 to 2
-cat < i
+cat <<< {i}              ' inputs the value of the variable
 next
+dim a as string = ".profile"
+cat < {a}                ' inputs the file name to redirect to cli
+done
 
 ' a file as input, it must begin with a ./,  ~/ or / or be enclosed in quotes or it is assumed to be a Gambas variable
 cat < ./thisfile
@@ -61,7 +69,12 @@ cat < ../ThisFile
 cat < "thisfile"
 
 ' From a gsh function
-cat < ThisFunc parm1              ' notice that you don't use () to enclose the parameters
+Sub thisfunc(toprint As String) as string
+  return  toprint
+end
+
+cat < ThisFunc ".profile"              ' outputs the content of the .profile
+cat < { ThisFunc("this message") }     ' output the actual text 
 
 ' Redirected output and error output in gsh
 ' Shell variable
@@ -83,15 +96,24 @@ cat ~/thisfile
 ls -l > "bin/thisfile"
 cat "bin/thisfile"
 
-' to a gsh function
-ls -l > myfunc            ' this function will be call repeatedly
-                          ' for each write from the cli
+' Output to a file, notice we need to use a quotes string as the file name
+ls -l > "myfile1"
+cat myfile1
 
-' In all cases it is possible to use {} on the command line to cause the 
+' to a gsh function
+Sub myfunc(indata As Variant) As String
+    print "indata : +++++++++++++++++++++++++++++++"
+    print  upper(indata)
+    print "end of data: +++++++++++++++++++++++++++"
+end
+ls -l > myfunc            ' this function will be called repeatedly
+                          ' for each write from the cli. Mostly will store data
+
+' In all cases it is possible to use {(expression)} on the command line to cause the 
 ' runtime evaluation of some value
-As of 1.3.98 no longer supported
-ls - l > { $a & "this"}
-cat < { $a & "this"}
+$a = "saved"
+ls -l > { ($a&"stuff")}      ' dynamic file name
+cat < { ($a&"stuff")}         ' dynamic file name
 
 ```
 ## Pipe fitting in the Gambas Shell
@@ -109,10 +131,6 @@ ls -l | tr [a-z] [A-Z] > $a
 ' feel free to 'edit filter' to make it do what ever you want
 ' or copy it as a template. It is just a gsh script.
 ls -l | filter | less
-
-' Output to a file, notice we need to use a quotes string as the file name
-ls -l > "myfile1"
-cat myfile1
 
 ' now how to capture the result code of a cli command
 ' It is not possible to put a cli inline with gambas code yet so
