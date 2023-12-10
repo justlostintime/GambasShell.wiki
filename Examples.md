@@ -12,7 +12,7 @@ Parameters inside the variable function are referenced as $0...$n
 ```
 Defined as: 
    $a = "For i as integer = 0 to 2\nprint i, $0, $1\nnext"
-   ?? @a("This message",34)
+   ?? @a("This message",34)    ' not the use of ?? which is able to print the content of most data types
 output:
    0 This Message 34
    1 This Message 34
@@ -112,8 +112,8 @@ ls -l > myfunc            ' this function will be called repeatedly
 ' In all cases it is possible to use {(expression)} on the command line to cause the 
 ' runtime evaluation of some value
 $a = "saved"
-ls -l > { ($a&"stuff")}      ' dynamic file name
-cat < { ($a&"stuff")}         ' dynamic file name
+ls -l > {($a&"stuff")}      ' dynamic file name
+cat < {($a&"stuff")}        ' dynamic file name
 
 ```
 ## Pipe fitting in the Gambas Shell
