@@ -2279,7 +2279,6 @@ Sub DataSink(Data as string)
   write(\$OpenFileNum,data,data.len)
 end
 ```
-
 The function parameter is not required. The function must return a
 string as the data to be written to the process.
 
