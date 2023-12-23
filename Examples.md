@@ -12,7 +12,7 @@ Parameters inside the variable function are referenced as $0...$n
 ```
 Defined as: 
    $a = "For i as integer = 0 to 2\nprint i, $0, $1\nnext"
-   ?? @a("This message",34)    ' not the use of ?? which is able to print the content of most data types
+   ?? @a("This message",34)    ' note the use of ?? which is able to print the content of most data types
 output:
    0 This Message 34
    1 This Message 34
