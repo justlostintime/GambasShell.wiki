@@ -1,3 +1,9 @@
+## Update 1.6.2    Remove requirement for gb.scripter and sharedmem components
+No longer required SharedMem or gb.scripter be installed
+Many Bug fixes and updated
+Updated to support 3.19 release of gambas, Used older release if before this date
+or install gamabas from  the gambas daily PPA
+
 ## Update 1.5.3.26 Bug fixes and enhancement
 Fixed support for pipelines and tee fitting\
 Fixed Support for alias replacement, mult-statement lines\
