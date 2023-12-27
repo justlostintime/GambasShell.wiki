@@ -28,6 +28,7 @@ The remainder of this document attempts to describe the Gambas shell interface a
 The development of this shell started as an interactive test program. It has now developed enough that I use it as my daily driver.
 
 Enjoy! 
+
 # **UPDATE 12/26/2023**
 Release 1.6.2 uses gb.highlight and no longer requires sharedmem and gb.scripter components to be install
 separately.  They are now integrated into the gsh app. The gsh app now required 3.19 or higher or the gambas
