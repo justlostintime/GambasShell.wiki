@@ -28,6 +28,23 @@ The remainder of this document attempts to describe the Gambas shell interface a
 The development of this shell started as an interactive test program. It has now developed enough that I use it as my daily driver.
 
 Enjoy! 
+# **UPDATE 12/26/2023**
+Release 1.6.2 uses gb.highlight and no longer requires sharedmem and gb.scripter components to be install
+separately.  They are now integrated into the gsh app. The gsh app now required 3.19 or higher or the gambas
+daily build 3.18.90 for development until 3.19 is released.
+
+Gambas3 libs:
+	
+- gambas3-runtime			>= 3.19 or 3.18.90 dev version from gambas daily ppa
+- gambas3-dev-tools                     >= 3.19
+- gambas3-scripter			>= 3.19
+- gambas3-dev				>= 3.19
+- gambas3-gb-signal			>= 3.19
+- gambas3-gb-pcre			>= 3.19
+- gambas3-gb-eval   	                >= 3.19
+- gambas3-gb.highlight                  >= 3.19
+- gambas3-gb-args			>= 3.19
+
 # **UPDATE 12/9/2023**
 Release 1.5.3 is here and now requires at least 3.18 version of gambas runtime
 
