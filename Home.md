@@ -28,6 +28,10 @@ The remainder of this document attempts to describe the Gambas shell interface a
 The development of this shell started as an interactive test program. It has now developed enough that I use it as my daily driver.
 
 Enjoy! 
+# **UPDATE 06/23/2024
+Release 1.6.2.13 is now available to try as an appimage, you can download it with the following command.
+
+curl -o gsh.appimage https://raw.githubusercontent.com/justlostintime/ppa/main/appimage/gsh-1.6.2-x86_64.AppImage
 
 # **UPDATE 12/26/2023**
 Release 1.6.2 uses gb.highlight and no longer requires sharedmem and gb.scripter components to be install
