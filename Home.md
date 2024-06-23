@@ -8,6 +8,7 @@
 [See Gambas Shell Examples Click here](https://github.com/justlostintime/GambasShell/wiki/examples).<br>
 [See Shell Source Code Here](https://github.com/justlostintime/gsh).<br>
 [See SharedMem Source Code Here](https://github.com/justlostintime/sharedmem).<br>
+[See PPA - Installation Packages](https://github.com/justlostintime/ppa).<br>
 
 **Gsh** is a general purpose shell much like bash or sh which may be used for interactive terminal sessions or job control. The major difference being the use of complete Gambas3 Basic syntax with language extension to allow cli pipes and redirection when required. 
 
