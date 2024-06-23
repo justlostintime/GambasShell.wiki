@@ -3,7 +3,8 @@ With appimage version of the gsh it is not possible to make it your default shel
 
   curl -o gsh.appimage https://raw.githubusercontent.com/justlostintime/ppa/main/appimage/gsh-1.6.2-x86_64.AppImage
 
-To make gsh you default shell you still need to install one of the native packages from 
+To make gsh you default shell you still need to install one of the native packages from
+ 
   curl -O  https://raw.githubusercontent.com/justlostintime/ppa/main/{Your distro}/gsh[-_]1.6.2{distro naming}
 
 See the root document for information on adding the PPA to you package source list.
