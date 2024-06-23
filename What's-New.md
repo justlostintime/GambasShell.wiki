@@ -1,9 +1,11 @@
 ## Update 1.6.2.13 Provides an appimage to allow a testdrive of the app
-With appimage version of the gsh it is not possible to make it you default shell.
+With appimage version of the gsh it is not possible to make it your default shell.
 
   curl -o gsh.appimage https://raw.githubusercontent.com/justlostintime/ppa/main/appimage/gsh-1.6.2-x86_64.AppImage
 
-You still need to install one of the native packages from the justlostintime/PPA(package repository..not ubuntu)
+To make gsh you default shell you still need to install one of the native packages from 
+  curl -O  https://raw.githubusercontent.com/justlostintime/ppa/main/{Your distro}/gsh[-_]1.6.2{distro naming}
+
 See the root document for information on adding the PPA to you package source list.
 
 ## Update 1.6.2    Remove requirement for gb.scripter and sharedmem components
