@@ -9,7 +9,7 @@ To make gsh you default shell you still need to install one of the native packag
 ``` 
   curl -O  https://raw.githubusercontent.com/justlostintime/ppa/main/{Your distro}/gsh[-_]1.6.2{distro naming}
 ```
-See the root document for information on adding the PPA to you package source list.
+See the root document for information on adding the PPA to your package source list.
 
 ## Update 1.6.2    Remove requirement for gb.scripter and sharedmem components
 No longer required SharedMem or gb.scripter be installed
