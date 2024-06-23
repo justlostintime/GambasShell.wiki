@@ -1,10 +1,10 @@
 ## Update 1.6.2.13 Provides an appimage to allow a testdrive of the app
 With appimage version of the gsh it is not possible to make it your default shell.
-
+```
    curl -o gsh.appimage https://raw.githubusercontent.com/justlostintime/ppa/main/appimage/gsh-1.6.2-x86_64.AppImage
    chmod 777 gsh.appimage
    ./gsh.appimage
-
+```
 To make gsh you default shell you still need to install one of the native packages from
  
   curl -O  https://raw.githubusercontent.com/justlostintime/ppa/main/{Your distro}/gsh[-_]1.6.2{distro naming}
