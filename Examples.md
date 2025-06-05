@@ -61,7 +61,7 @@ next
 dim a as string = ".profile"
 cat < {a}                ' inputs the file name to redirect to cli
 done
-
+' If you make a mistake while typing the above then just type edit at the prompt to fix the error
 ' a file as input, it must begin with a ./,  ~/ or / or be enclosed in quotes or it is assumed to be a Gambas variable
 cat < ./thisfile
 cat < ~/thisfile
