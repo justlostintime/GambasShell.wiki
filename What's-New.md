@@ -10,8 +10,8 @@ To make gsh you default shell you still need to install one of the native packag
 ```
 ### Images examples
 ```
-curl -O  https://raw.githubusercontent.com/justlostintime/ppa/main//debian/gsh_1.6.3-8_all.deb
-curl -O  https://raw.githubusercontent.com/justlostintime/ppa/main//ubuntu/gsh_1.6.3-0ubuntu8_all.deb
+curl -O  https://raw.githubusercontent.com/justlostintime/ppa/main/debian/gsh_1.6.3-8_all.deb
+curl -O  https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/gsh_1.6.3-0ubuntu8_all.deb
 ```
 
 ## Update 1.6.2.13 Provides an appimage to allow a testdrive of the app
