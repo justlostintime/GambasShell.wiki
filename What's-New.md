@@ -1,3 +1,19 @@
+## Update 1.6.3.7 Provides numerous fixes and updates to work well with gambas 3.20.x and above
+```
+   curl -o gsh.appimage https://raw.githubusercontent.com/justlostintime/ppa/main/appimage/gsh-1.6.3-x86_64.AppImage
+   chmod 777 gsh.appimage
+   ./gsh.appimage
+```
+To make gsh you default shell you still need to install one of the native packages from
+``` 
+  curl -O  https://raw.githubusercontent.com/justlostintime/ppa/main/{Your distro}/gsh[-_]1.6.3{distro naming}
+```
+### Images examples
+```
+curl -O  https://raw.githubusercontent.com/justlostintime/ppa/main//debian/gsh_1.6.3-8_all.deb
+curl -O  https://raw.githubusercontent.com/justlostintime/ppa/main//ubuntu/gsh_1.6.3-0ubuntu8_all.deb
+```
+
 ## Update 1.6.2.13 Provides an appimage to allow a testdrive of the app
 With appimage version of the gsh it is not possible to make it your default shell.
 ```
@@ -5,6 +21,7 @@ With appimage version of the gsh it is not possible to make it your default shel
    chmod 777 gsh.appimage
    ./gsh.appimage
 ```
+
 To make gsh you default shell you still need to install one of the native packages from
 ``` 
   curl -O  https://raw.githubusercontent.com/justlostintime/ppa/main/{Your distro}/gsh[-_]1.6.2{distro naming}
