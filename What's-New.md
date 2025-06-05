@@ -1,4 +1,7 @@
 ## Update 1.6.3.7 Provides numerous fixes and updates to work well with gambas 3.20.x and above
+Updated to use nerd font for better prompts
+Using NotoSansM Nerd Font Mono Regular to get the fancy prompts;
+![Fancy Screen](https://github.com/justlostintime/GambasShell/blob/master/Screenshot%20at%202025-06-05%2015-45-13.png)
 ```
    curl -o gsh.appimage https://raw.githubusercontent.com/justlostintime/ppa/main/appimage/gsh-1.6.3-x86_64.AppImage
    chmod 777 gsh.appimage
