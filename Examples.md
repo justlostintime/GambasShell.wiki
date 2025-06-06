@@ -3,7 +3,7 @@
 ## Videos
 
 [Simple introduction](https://youtu.be/RBBnSzquVu8)
-### In order to copy paste the examples below into gsh please add the following line to your ~/.inputrc. If it is not there then create it and add : set enable-bracketed-paste off
+### In order to copy paste the examples below into gsh please add the following line to your ~/.inputrc or if the file is not found then create it and add : set enable-bracketed-paste off
 
 ## Calling a shell variable as if it were a function
 Shell variables can be called as if they were functions with the use of the @ operator\
