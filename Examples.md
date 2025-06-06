@@ -65,11 +65,6 @@ dim a as string = ".profile"
 cat < {a}                ' inputs the file name to redirect to cli
 done
 ' If you make a mistake while typing the above then just type edit at the prompt to fix the error
-' a file as input, it must begin with a ./,  ~/ or / or be enclosed in quotes or it is assumed to be a Gambas variable
-cat < ./thisfile
-cat < ~/thisfile
-cat < ../ThisFile
-cat < "thisfile"
 
 ' From a gsh function
 Sub thisfunc(toprint As String) as string
@@ -98,6 +93,12 @@ ls -l > ~/thisfile
 cat ~/thisfile
 ls -l > "bin/thisfile"
 cat "bin/thisfile"
+
+' a file as input, it must begin with a ./,  ~/ or / or be enclosed in quotes or it is assumed to be a Gambas variable
+cat < ./thisfile
+cat < ~/thisfile
+cat < ../ThisFile
+cat < "thisfile"
 
 ' Output to a file, notice we need to use a quotes string as the file name
 ls -l > "myfile1"
