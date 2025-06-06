@@ -76,16 +76,25 @@ Gsh has a few important requirements.
 Gambas3 version 3.18.0 or greater
 
 Gambas3 Modules used:
-
-\- gambas3-dev-tools \>= 3.18.0\
-\- gambas3-runtime \>= 3.18.0\
-\- gambas3-dev \>= 3.18.0\
-\- gambas3-gb-signal \>= 3.18.0\
-\- gambas3-gb-pcre \>= 3.18.0\
-\- gambas3-gb-eval-highlight \>= 3.18.0\
-\- gambas3-gb-args \>= 3.18.0\
-\- gambas3-westwood-sharedmem \>= 3.18.0\
-\- gambas3-westwood-gb-scripter \>= 3.18.0
+\- gambas3-runtime \>= 3.18\
+\- gambas3-dev \>= 3.18
+\- gambas3-gb-signal \>= 3.18\
+\- gambas3-gb-pcre \>= 3.18\
+\- gambas3-gb-highlight \>= 3.19\
+\- gambas3-gb-eval \>= 3.19\
+\- gambas3-gb-args \>= 3.18\
+\- gambas3-westwood-sharedmem \>= 3.19 included in project\
+\- gambas3-westwood-gb-scripter \>= 3.18 included in project\
+\- gambas3-gb.compress \>= 3.18\
+\- gambas3-gb.debug \>= 3.18\
+\- gambas3-gb-image \>= 3.18\
+\- gambas3-gb.net \>=3.18\
+\- gambas3-gb.net.curl \>=3.18\
+\- gambas3-gb.net.smtp \>=3.18\
+\- gambas3-gb.term \>=3.18\
+\- gambas3-gb.util \>=3.18\
+\- gambas3-gb.util.web \>=3.18\
+\- gambas3-gb.xml \>=3.18\
 
 C Libs used:
 
