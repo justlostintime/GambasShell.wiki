@@ -500,6 +500,11 @@ see:
 
 The readline7 or greater package must be installed for gsh to work
 correctly.
+To copy and paste examples from this document add the following lines to your .inputrc
+```
+set horizontal-scroll-mode on
+set enable-bracketed-paste off
+```
 
 The shell will run with readline 5 or 6 library but it does not pass the
 signals to the shell program. This causes the about ctrl-c to fail and
