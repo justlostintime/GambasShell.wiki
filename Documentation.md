@@ -500,7 +500,7 @@ see:
 
 The readline7 or greater package must be installed for gsh to work
 correctly.
-To copy and paste examples from this document add the following lines to your .inputrc
+To copy and paste examples from this document add the following lines to your .inputrc . then restart gsh
 ```
 set horizontal-scroll-mode on
 set enable-bracketed-paste off
