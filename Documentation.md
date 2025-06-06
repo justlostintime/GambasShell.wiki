@@ -75,7 +75,7 @@ Gsh has a few important requirements.
 
 Gambas3 version 3.18.0 or greater
 
-Gambas3 Modules used:
+### Gambas3 Modules used:
 \- gambas3-runtime \>= 3.18\
 \- gambas3-dev \>= 3.18
 \- gambas3-gb-signal \>= 3.18\
@@ -96,16 +96,17 @@ Gambas3 Modules used:
 \- gambas3-gb.util.web \>=3.18\
 \- gambas3-gb.xml \>=3.18\
 
-C Libs used:
+### C and Gambas3 Libs used:
 
 **libreadline7** or greater version depending on your OS GNU readline and history libraries\
 **Libc6** or greater\
 **Libpthread-2.27** or greater\
-**westwood-sharedmem** Component\
-**gb.scripter** Component
+**gb.westwood-sharedmem** Component now included as par of GSH its self\
+**gb.scripter** Component now included as part of gsh it's self
 
 Optionally the fortune app can be installed as the onstart() default
 startup will try to run it....
+Optionally the Nerd fonts to enable cool shell prompt.
 
 If you want to improve the speed of your scripts then gcc should also be installed to enable
 the gambas3 jit to be used at runtime with caching of scripts.
@@ -116,6 +117,14 @@ sudo apt install fortune
 sudo apt install gcc
 ```
 # **Installation**
+## update 06/04/2025
+Gambas has now moved all installation media to the opensuse build service. Please refer to the Gambas3 wiki for details. click link below for details:
+[Installing Gamabs3 binary from opensuse build service](https://gambaswiki.org/wiki/doc/packages?nh)
+
+### Update 
+The SharedMem and Scripter libraries are now included in the Distribution package and do not need to be installed separately.
+
+##Raspberry Pi Gambas3 versions
 Gambas 3.18 is now available as a backport for debian and ubuntu, even available for Raspberry OS!
 Here is how to do this:
 ```
@@ -128,77 +137,18 @@ Then for all versions of deb/pi/ubuntu
     apt -t bullseye-backports install gambas3
 ```
 
-## Update - Ubuntu/Debian/RaspberryPi OS binary installation packages available to add to apt source list
-In the future this will be the preferred way of installing binary images. The gshInstall App will be depreciated.
+## Update - Ubuntu/Debian/RaspberryPi OS binary installation packages for GSH are available to add to apt source list
+In the future this will be the preferred way of installing binary images. The gshInstall App is depreciated.
 
+## Installing the GSH gambas shell from binary is available as follows
 ```
 curl -s --compressed "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/KEY.gpg" | sudo apt-key add -
 sudo curl -s --compressed -o /etc/apt/sources.list.d/gsh.list "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/gsh.list"
 sudo apt update
-```
-Add Repositories for ubuntu/debian based distros to install Gambas3 repository.
-```
-       sudo add-apt-repository ppa:gambas-team/gambas-daily && apt-get update
-       sudo apt-get upgrade
-       sudo apt-get install gambas3
-```
-Updated Procedure for version 1.4.2 and bellow\
-     There is a ppa now available for components and gsh from westwood
-```
-sudo apt update
-sudo apt install gambas3-westwood-sharedmem
-sudo apt install gambas3-westwood-gb-scripter
 sudo apt install gsh
 ```
-But of course you can always download and build your own packages to install from
+But of course you can always download and build your own packages.
 
-Gambas3 install packages are available at the following locations:
-
-Debian the package can be installed from repository: deb http://http.us.debian.org/debian/ bookworm main
-
-opensuse 15.4 at : https://download.opensuse.org/repositories/home:/munix9/15.4/x86_64/gambas3-3.18.0-lp154.11.1.x86_64.rpm
-
-Opensuse tumbleweed at: https://download.opensuse.org/repositories/home:/munix9/openSUSE_Tumbleweed/x86_64/gambas3-3.18.0-11.1.x86_64.rpm\
-or : https://download.opensuse.org/repositories/home:/munix9/openSUSE_Tumbleweed/aarch64/gambas3-3.18.0-11.2.aarch64.rpm
-
-Arch/Manjaro at and built from git clone https://gitlab.com/gambas/gambas.git\ 
-or https://gitlab.com/gambas/gambas/-/archive/3.18.0/gambas-3.18.0.tar.bz2
-
-Depreciated .......  Updated for version >= 1.3.50 new install procedure\
-    from [Gambas Shell Repository](https://github.com/justlostintime/GambasShell)\
-    download the installer for your distribution\
-    install the installer for example:
-```
-       sudo apt install ./gshinstall_1.0.47-1_all.deb
-```
-    then once that is installed:
-```
-       sudo gshinstall
-```
-    and follow directions.
-
-## Manual Install method
-
-Add Repositories for ubuntu/debian  based distros to install Gambas3 repository.
-```
-	sudo add-apt-repository ppa:gambas-team/gambas-daily && apt-get update
-```
-From Here Download [SharedMem](https://github.com/justlostintime/GambasShell/tree/master/components/SharedMem)
-```
-        sudo apt install ./gambas3-westwood-sharedmem_3.15.2-0ubuntu30_all.deb
-      or: if you need to force the install
-        dpkg --force-all -i gambas3-westwood-sharedmem_3.15.2-0ubuntu30_all.deb 
-```
-From Here Download [gb.scripter](https://github.com/justlostintime/GambasShell/tree/master/components/gb.scripter)
-```
-       sudo apt install ./gambas3-gb.scripter-3.16.90.tar.gz
-```
-Install Gambas shell gsh. From Here Download [gsh](https://github.com/justlostintime/GambasShell/tree/master/gsh)
-```
-        sudo apt install ./gsh_1.3.105-0ubuntu18_all.deb(or what ever latest version is)
-      or
-        dpkg -- force-all -i gsh_1.105-0ubuntu18_all.deb : if you need to force the install
-```
 ## Making gsh your default shell:
 ```
         sudo vi /etc/shells
