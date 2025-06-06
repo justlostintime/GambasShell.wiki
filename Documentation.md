@@ -568,7 +568,7 @@ scripts and implementation.
 
 ### Let's Print \"hello world\"
 ```
-  > ? "hello world"  '  Gambas3 supports the use of ? to print a value.
+  ? "hello world"  '  Gambas3 supports the use of ? to print a value.
 Outputs:
   Hello world
   > _
@@ -577,17 +577,17 @@ We may also do the same thing using the Linux **echo** command.
 
 Try the following as well.
 ```
-  > echo hello world
+  echo hello world
 ```
 Furthermore, gsh allows the embedding of Linux commands into your
 script. Here is an example of that.
 
 ### Let's Print \"hello world\" Five Time in Basics and Five Times with CLI Command
 ```
- > for I as integer = 0 to 5
- >   ? "hello world";;i         ' internal Gambas print
- >   echo  Hello World  {i}     ' print with shell command notice how gambas variables are passed in {}
- >   next                       ' notice the auto indent when typing this
+ for I as integer = 0 to 5
+    ? "hello world";;i         ' internal Gambas print
+    echo  Hello World  {i}     ' print with shell command notice how gambas variables are passed in {}
+    next                       ' notice the auto indent when typing this
 ```
 This will display "hello world" ten times, 5 times from each command. If
 you made a mistake just type edit on the command line by it's self and
@@ -612,20 +612,20 @@ first thing on the line.
 
 You may recall lines and execute them from history by using the
 ```
-  > 20!              ' <HistoryLinenumber!>  expression.
+  20!              ' <HistoryLinenumber!>  expression.
 ```
 Enter:
 ```
-  > hist             ' which displays the entire history
+  hist             ' which displays the entire history
 or
-  > hh               ' an alias which displays the last 10 entries
+  hh               ' an alias which displays the last 10 entries
 ```
 This will display a list of everything we have entered so far
 
 Look at the listing and find the line containing the start of the
 **for** loop. The output should look something like this:
 ```
-  > hh
+  hh
    [ 2]for I as integer = 0 to 10 
    [ 3]  ? "hello world";;i
    [ 4]  echo echoing hello world {i}
@@ -634,7 +634,7 @@ Look at the listing and find the line containing the start of the
 Now enter the history number containing the **for** keyword followed by
 an !
 ```
-  > 2!
+  2!
 ```
 You should see "hello world" ten more times.
 
@@ -643,14 +643,14 @@ expression to change and rerun it.
 
 Let's change \"hello world\" to \"goodbye world.\"
 ```
-  > [3]hello/goodbye/            'This will change the "hello" to "goodbye"
+  [3]hello/goodbye/            'This will change the "hello" to "goodbye"
                                   using regular expressions and syntax
 ```
 **hh** 'We can see the change.
 
 Let's run it again.
 ```
-  > 2!
+  2!
 ```
 It prints \"goodbye world\" 5 times and \"hello world\" 5 times.
 
@@ -660,9 +660,9 @@ All functions/sub/procedures are public so don't use public keyword.
 
 Type the following:
 ```
-  > Sub mytest(msg as string) as string
-  >   return upper(msg) & "one more"
-  >   end
+  Sub mytest(msg as string) as string
+    return upper(msg) & "one more"
+   end
 ```
 Again you will notice that the shell auto indents as you're typing the
 function.
