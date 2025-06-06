@@ -117,7 +117,7 @@ ls -l > myfunc            ' this function will be called repeatedly
 ' runtime evaluation of some value
 $a = "saved"
 ls -l > {($a&"stuff")}      ' dynamic file name
-cat < {($a&"stuff")}        ' dynamic file name
+cat < {$a&"stuff"}        ' dynamic file name
 
 ```
 ## Pipe fitting in the Gambas Shell
