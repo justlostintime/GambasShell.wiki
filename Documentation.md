@@ -989,8 +989,9 @@ Let\'s save the output to multiple variables.
 ```
 Let\'s send multiple data sources to the command.
 ```
-  cat < $a <$b < $c < datasource    ' Again it should display the
-                                    ' data three times, and our source
+  cat <<< $a <<< $b <<< $c <<< datasource    ' NOTE: Updated as <<< is now used to pass variable contant as string
+                                             ' Again it should display the
+                                             ' data three times, and our source
 ```
 Let\'s define a fileread function to source filedata.
 ```
@@ -1035,7 +1036,7 @@ same time for processing.
 
 Let\'s do a simple multi input stream
 ```
-  cat |< ls |< ls -l | sort  > $a  'This should put out a sorted list of both **ls** commands.
+  cat |< ls |< ls -l | sort  > $a  'This should put out a sorted list of both 'ls' commands.
   edit $a
 ```
 We have seen how we can do pipe fitting with \|\> and \|\< to pipe
@@ -1050,7 +1051,7 @@ Let\'s try something more complex.
   edit $c                           ' we can see everything 
 ```
 
-Let\'s define a gambas function as a filter, we will call it dog and
+Let\'s define a Gambas function as a filter, we will call it dog and
 make it bark!
 ```
   Sub dog()
