@@ -27,9 +27,9 @@ just change the name during the save phase.
 When you installed gsh, both a nanorc and vim/vi rc where installed
 so the code should be highlighted.
 to choose your editor set the $editor global variable
-$$editor="/usr/bin/vi" 
+$editor="/usr/bin/vi" 
 or
-$$editor="/bin/nano"
+$editor="/bin/nano"
 The default editor is nano, to make your choice permanent you need to add it to the
 ~/.gshrc file
 By the way you can edit any, sub/class/struct/variable in gsh
@@ -41,8 +41,9 @@ Without any parameters
 
 ### Inserting Gambas variable values into a Linux CLI command
 ```
-$[gambasVariablename]  Inserts a Gambas variable into the cli command line
+{gambasVariablename}   Inserts a Gambas variable into the cli command line
 $ShellGlobalVariable   Inserts a Gsh global variable into the cli command line
+{(expression)}         Inserts a gambas expression into a cli command line
 
 Example:
 for i as integer = 0 to 10
