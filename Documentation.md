@@ -876,11 +876,10 @@ Enter at the  >  prompt:
   vardel  $a                 ' This will delete the variable.
   $a = 2                     ' This works.
   ? $a                       ' Prints 2.
-  vardel $a                  ' Removes it again.
   $a = "This string"         ' Defines it as a string.
   ? mytest($a)               ' Prints the string in upper case and 'one more.'
 ```
-And of course we can use:
+And of course we can use env[] to set linux env variables:
 ```
   env["myvalue"] = "this"   ' This stores Linux environment values.
 ```
@@ -920,7 +919,8 @@ value (concatenated from stdout)
 This is how to pass data from a global variable into a linux cli
 command(stdin from $a).
 ```
-   cat < $a               ' Displays the listing again.
+   cat < $a               ' update this now passes the contant as the name of a file to open
+   cat <<< $a             ' Displays the listing again, update now uses <<< to pass the actual content.
 ```
 This is how you capture the error output from a linux cli command into a
 global variable(stderr).
