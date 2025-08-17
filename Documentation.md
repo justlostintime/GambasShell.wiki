@@ -1283,6 +1283,46 @@ This will substitute the user id onto the command line
 
 This will substitute the Group id onto the command line
 
+##### \$scriptpath
+
+This is the path used when looking for executable gsh scripts
+Defaults to "~/vars/scripts;/usr/share/gsh/scripts"
+
+##### \$structpath
+
+This is the path searched when looking for structure definitions
+Defaults to "~/vars/struct;/usr/share/gsh/struct"
+
+##### \$subspath
+
+This provides the path to search when looking for plugin subroutine definitions
+Defaults to "~/vars/subs;~/vars/games;/usr/share/gsh/subs"
+
+##### \$classpath
+
+This is the path used when looking for class definitions
+Defaults to "~/vars/class;/usr/share/gsh/class"
+
+##### \$TraceLevel
+
+This is the depth of script trace performed 0-400
+Defaults to 400, controlled by traceon command.
+
+##### \$execprog
+
+Contains the last executed code block. see code block section
+
+##### \$TextFont
+
+Contains the font to be set when the gsh app is running in a terminal.
+This must be set by you to match the terminal font type.
+Defaults to mono, Must be set to nerd if they are installed.
+
+##### \$nerdfont true or false
+
+The nerdfonts have been installed, checked and set by default onstart
+
+
 ## Shell Operators
 
 #####  ! or \| Direct the stdout from one task/process/function to another
