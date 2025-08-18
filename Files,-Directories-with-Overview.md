@@ -171,3 +171,57 @@ Sub onexit()
 print "Exit"
 end
 ```
+## Sample Scripts
+```
+#!/usr/bin/env gsh
+Do
+ With sharedmem
+   Print "Test each of the methods for access/updating a gsh variable, this can take a while"
+   Print "The test for each type is execute 1,000,000 times\n"
+   Print "Test Speed to Access script Variables using $varname access method, locking"
+   Dim starttime As Float = Timer
+   Dim i As Integer = 0
+   Dim a As Pointer
+   Dim b As SharedMemSymbol
+
+   $i = 59
+   For i = 0 To 1000000
+     If i % 100000 = 0 Then Print $i
+     Inc $i
+   Next
+   Print "Total time "; Timer - starttime
+
+   Print "Test Speed to Access script Variables using Symbol object access method, locking"
+   starttime = Timer
+   $i = 89
+   b = .symboltable["i"]
+   For i = 0 To 1000000
+      If i % 100000 = 0 Then Print b.value
+      Inc b.value
+   Next
+   Print "Total time "; Timer - starttime
+
+   Print "Test Speed to Access script Variables using mem access interface, no locking"
+   starttime = Timer
+   $i = 98
+   a = ._varptr("i")
+   For i = 0 To 1000000
+      If i % 100000 = 0 Then Print .usermem[a]
+      Inc .usermem[a]
+   Next
+   Print "Total time "; Timer - starttime
+
+   Print "Test Speed to Access script Variables using integer@ptr access method, no locking"
+   starttime = Timer
+   $i = 99
+   b = .symboltable["i"]
+   a = b.Dataptr()
+   Print a, Integer@(a)
+   For i = 0 To 1000000
+      If i % 100000 = 0 Then Print Integer@(a)
+      Integer@(a) = Integer@(a) + 1
+   Next
+   Print "Total time "; Timer - starttime
+End With
+done
+```
