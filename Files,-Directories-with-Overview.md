@@ -226,3 +226,20 @@ Do
 End With
 done
 ```
+
+#### Simple test cli and functions inside a gsh script
+```
+#!/usr/bin/gsh -S
+'clearsubs
+lsubs
+sub mySillySub()
+    print "MySub prints stuff"
+    echo my sub echos stuff
+end
+do
+   print "begin a simple test of retained info"
+   mySillysub()
+   echo end of simple test
+done
+quit 1
+```
