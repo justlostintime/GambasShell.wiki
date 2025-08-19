@@ -1,6 +1,9 @@
 # **Gambas Shell(gsh)** 
 
 [Whats new in latest release](https://github.com/justlostintime/GambasShell/wiki/What's-New)<br>
+
+[New user overview](https://github.com/justlostintime/GambasShell/wiki/Gambas-Shell-(gsh)-%E2%80%94-New-User-Overview)<br>
+
 [Read Gambas Shell Documentation Click Here](https://github.com/justlostintime/GambasShell/wiki/Documentation).
 
 [Getting Started Guide - step by step to gsh shell](https://github.com/justlostintime/GambasShell/wiki/Getting-Started).
