@@ -28,12 +28,12 @@ Gambas Shell (aka *gsh*) is a versatile command-line shell that operates similar
 
 ### System Requirements & Installation
 
-* **Gambas version**
-  Requires **Gambas 3.18.4 or newer**, including components like `gambas3-runtime`, `gambas3-dev-tools`, `gambas3-scripter`, `gambas3-gb.highlight`, `gambas3-gb-args`, among others.
+* **Gambas version 1.7.2.07**
+  Requires **Gambas 3.21 or newer**, including components like `gambas3-runtime`, `gambas3-dev-tools`, `gambas3-scripter`, `gambas3-gb.highlight`, `gambas3-gb-args`, among others.
 
 * **Installation methods**
 
-  * **AppImage** (easiest): Download and run `gsh.appimage` (e.g. version 1.6.2.13 as of June 23, 2024).
+  * **AppImage** (easiest): Download and run `gsh.appimage` (e.g. version 1.7.2.07 as of September 20, 2026).
   * **Package installations**: For Debian/Ubuntu and derivatives, add the PPA via `curl … KEY.gpg` and `gsh.list`, then install with `apt install gsh`.
   * The older `gshinstall` approach is deprecated.
 
@@ -50,7 +50,7 @@ Gambas Shell (aka *gsh*) is a versatile command-line shell that operates similar
 
 * **Best practices**
 
-  * Use `clearsubs` when upgrading across major versions to avoid residual in-memory functions, and `savesubs` to back up your subs/scripts.
+  * Use `clearsubs` when upgrading across major versions to avoid residual in-memory functions, and `savesubs` to backup your subs/scripts.
   * For unexpected behavior, delete `~/vars/gsh.image` and `/dev/shm/gsh*` to reset the shell state.
 
 * **Explore examples**
