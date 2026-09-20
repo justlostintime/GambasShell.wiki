@@ -1,11 +1,14 @@
 ## Update 1.7.2.07 Provided optimizations, fixes and highlighting. 
-
-You can run a sample from the appimage:
+![example of text highlighting](https://github.com/justlostintime/GambasShell/blob/master/Screenshot%20at%202026-09-20%2015-28-04.png)
+<br>You can run a sample from the appimage:
 ```
-   curl -o gsh.appimage https://raw.githubusercontent.com/justlostintime/ppa/main/appimage/gsh-1.6.3-x86_64.AppImage
+   curl -o gsh.appimage https://raw.githubusercontent.com/justlostintime/ppa/main/appimage/gsh-1.7.2-x86_64.AppImage
    chmod 777 gsh.appimage
    ./gsh.appimage
 ```
+This release requires Gambas 3.21 or greater. Use older versions of gsh if required for older versions of Gambas3. You can get the latest Stable or Master version of Gambas3 for your distribution by following these direction from the gambas wiki: <br>
+[Mint LMDE/Debian from binary](https://gambaswiki.org/wiki/install/debian#t2) or [Mint/Ubuntu from binary](https://gambaswiki.org/wiki/install/ubuntu#t2)
+<br>Otherwise please see [All Binary Distributions](http://download.opensuse.org/repositories/home:/gambas:/master/) for your distribution binary package. both stable and Master versions are available for : Archlinux,Fedora,Opensuse,Debian, xubuntu.
 
 ## Update 1.6.3.7 Provides numerous fixes and updates to work well with gambas 3.20.x and above
 Updated to use nerd font for better prompts
