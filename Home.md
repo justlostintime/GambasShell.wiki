@@ -32,9 +32,22 @@ The remainder of this document attempts to describe the Gambas shell interface a
 The development of this shell started as an interactive test program. It has now developed enough that I use it as my daily driver.
 
 Enjoy! 
-# **UPDATE 06/23/2024
-Release 1.6.2.13 is now available to try as an appimage, you can download it with the following command.
 
+# **UPDATE 09/20/2026 
+
+Release 1.7.2.07 is now available, with many new and improved features such as highlighting, many bugs and speed improvements.<br>
+This release requires Gambas 3.21 or greater. Use older versions of gsh if required for older versions of Gambas3. You can get Gambas 3.21, 3.22 for your distribution by following these direction from the gambas wiki <br>
+[Mint LMDE/Debian from binary](https://gambaswiki.org/wiki/install/debian#t2) or 
+[Mint/Ubuntu from binary](https://gambaswiki.org/wiki/install/ubuntu#t2)<br>
+Otherwise please see [All Binary Distributions](http://download.opensuse.org/repositories/home:/gambas:/master/) for your distribution binary package. both stable and Master versions are available for : Archlinux,Fedora,Opensuse,Debian, xubuntu.<br>
+Give the app image a try with:
+```
+curl -o gsh.appimage https://raw.githubusercontent.com/justlostintime/ppa/main/appimage/gsh-1.7.2-x86_64.AppImage
+```
+You must install the native package in order to make gsh your default shell.
+
+# **UPDATE 06/23/2024
+Release 1.6.2.13 is now available to try as an appimage, you can download it with the following command.<br>
 curl -o gsh.appimage https://raw.githubusercontent.com/justlostintime/ppa/main/appimage/gsh-1.6.2-x86_64.AppImage
 
 # **UPDATE 12/26/2023**
