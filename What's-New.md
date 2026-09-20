@@ -1,4 +1,5 @@
 ## Update 1.7.2.07 Provided optimizations, fixes and highlighting. 
+
 You can run a sample from the appimage:
 ```
    curl -o gsh.appimage https://raw.githubusercontent.com/justlostintime/ppa/main/appimage/gsh-1.6.3-x86_64.AppImage
