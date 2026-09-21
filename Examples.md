@@ -113,7 +113,7 @@ Use a file as input, it must begin with a ./,  ~/ or / or be enclosed in quotes 
 ```
 cat < ./thisfile
 cat < ~/thisfile
-cat < ../ThisFile
+cat < ../thisfile
 cat < "thisfile"
 ```
 Output to a file, notice we need to use a quotes string as the file name
