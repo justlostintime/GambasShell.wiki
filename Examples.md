@@ -68,8 +68,10 @@ cat <<< {i}              ' inputs the value of the variable
 next
 ```
 ```
+do
 dim a as string = ".profile"
 cat < {a}                ' inputs the file name to redirect to cli
+done
 ```
 If you make a mistake while typing the above then just type edit at the prompt to fix the error
 
