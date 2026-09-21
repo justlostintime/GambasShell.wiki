@@ -52,24 +52,24 @@ this is the message : This Message<br>
 
 ## Stdout StdIn StdErr redirection in Gambas Shell
 
-Method for inputting data into a cli command<br>
-gsh shell variable, note the new <<< operator is required<br>
-< is now only for filename, or variable with a file name<br>
+Method for inputting data into a cli command from a gsh shell variable, note the new <<< operator is required < is now only for filename, or variable with a file name
 ```
 $a = "this is an input string"
 cat <<< $a           ' print the content of $a
+```
+```
 $a = ".profile"
-cat < $a             ' print the .profile
+cat < $a             ' print the .profile, A is used as the file name in this case
 ```
-Gambas Variable
+Gambas Variable - the content of a variable may be passed in using {} which will causes the actual value of the variable to be passed.
 ```
-do
 for i as integer = 0 to 2
 cat <<< {i}              ' inputs the value of the variable
 next
+```
+```
 dim a as string = ".profile"
 cat < {a}                ' inputs the file name to redirect to cli
-done
 ```
 If you make a mistake while typing the above then just type edit at the prompt to fix the error
 
