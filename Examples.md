@@ -11,16 +11,18 @@ gsh uses the c readline library for input and can be configured accordingly.
 Shell variables can be called as if they were functions with the use of the @ operator\
 This allows any variable to be executed, any output from this call is returned in a string[] array.\
 Parameters may be passed into the variable call by adding a (var1,.....).\
-Parameters inside the variable function are referenced as $0...$n
+Parameters inside the variable function are referenced as $0...$n<br>
+
+Defined as:
 ```
-Defined as: 
-   $a = "For i as integer = 0 to 2\nprint i, $0, $1\nnext"
-   ?? @a("This message",34)    ' note the use of ?? which is able to print the content of most data types
-output:
-   0 This Message 34
-   1 This Message 34
-   2 This Message 34
+$a = "For i as integer = 0 to 2\nprint i, $0, $1\nnext"
+?? @a("This message",34)    ' note the use of ?? which is able to print the content of most data types
 ```
+output:<br>
+   0 This Message 34<br>
+   1 This Message 34<br>
+   2 This Message 34<br>
+
 ## Passing Gambas values to a Linux CLI
 ```
 For i as integer = 0 to 10
