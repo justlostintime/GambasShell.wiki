@@ -46,20 +46,23 @@ This is a gambas variable i and the the value = 10<br>
 ```
 $a = "This Message"
 echo this is the message : $a
-Outputs:
-this is the message : This Message
 ```
+Outputs:<br>
+this is the message : This Message<br>
+
 ## Stdout StdIn StdErr redirection in Gambas Shell
+
+Method for inputting data into a cli command<br>
+gsh shell variable, note the new <<< operator is required<br>
+< is now only for filename, or variable with a file name<br>
 ```
-' Method for inputing data into a cli command
-' gsh shell variable, note the new <<< operator is required 
-' < is now only for filename, or variable with a file name
 $a = "this is an input string"
 cat <<< $a           ' print the content of $a
 $a = ".profile"
 cat < $a             ' print the .profile
-
-' Gambas Variable
+```
+Gambas Variable
+```
 do
 for i as integer = 0 to 2
 cat <<< {i}              ' inputs the value of the variable
@@ -67,47 +70,55 @@ next
 dim a as string = ".profile"
 cat < {a}                ' inputs the file name to redirect to cli
 done
-' If you make a mistake while typing the above then just type edit at the prompt to fix the error
+```
+If you make a mistake while typing the above then just type edit at the prompt to fix the error
 
-' From a gsh function
+From a gsh function
+```
 Sub thisfunc(toprint As String) as string
   return  toprint
 end
 
 cat < ThisFunc ".profile"              ' outputs the content of the .profile
 cat < { ThisFunc("this message") }     ' output the actual text 
-
-' Redirected output and error output in gsh
-' Shell variable
+```
+Redirected output and error output in gsh
+Shell variable
+```
 ls -l > $a
 print $a
-
-'Gambas variable
+```
+Gambas variable
+```
 do
  Public a as string ' must be public as the write happens outside of the script
  ls -l  > a
  print "a=";quote(a)
 done
-
-' To a file , the name must start with a ./ ~/ or /  or be enclosed in ".."
+```
+To a file , the name must start with a ./ ~/ or /  or be enclosed in ".."
+```
 ls -l > ./thisfile
 cat ./thisfile
 ls -l > ~/thisfile
 cat ~/thisfile
 ls -l > "bin/thisfile"
 cat "bin/thisfile"
-
-' a file as input, it must begin with a ./,  ~/ or / or be enclosed in quotes or it is assumed to be a Gambas variable
+```
+Use a file as input, it must begin with a ./,  ~/ or / or be enclosed in quotes or it is assumed to be a Gambas variable
+```
 cat < ./thisfile
 cat < ~/thisfile
 cat < ../ThisFile
 cat < "thisfile"
-
-' Output to a file, notice we need to use a quotes string as the file name
+```
+Output to a file, notice we need to use a quotes string as the file name
+```
 ls -l > "myfile1"
 cat myfile1
-
-' to a gsh function
+```
+Output to a gsh function
+```
 Sub myfunc(indata As Variant) As String
     print "indata : +++++++++++++++++++++++++++++++"
     print  upper(indata)
@@ -115,13 +126,12 @@ Sub myfunc(indata As Variant) As String
 end
 ls -l > myfunc            ' this function will be called repeatedly
                           ' for each write from the cli. Mostly will store data
-
-' In all cases it is possible to use {(expression)} on the command line to cause the 
-' runtime evaluation of some value
+```
+In all cases it is possible to use {(expression)} on the command line to cause the runtime evaluation of some value
+```
 $a = "saved"
 ls -l > {($a&"stuff")}      ' dynamic file name
-cat < {$a&"stuff"}        ' dynamic file name
-
+cat < {$a&"stuff"}          ' dynamic file name
 ```
 ## Pipe fitting in the Gambas Shell
 Here are some examples of using the full features of the gsh cli interface
