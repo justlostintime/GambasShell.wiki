@@ -81,8 +81,9 @@ Sub thisfunc(toprint As String) as string
   return  toprint
 end
 
-cat < ThisFunc ".profile"              ' outputs the content of the .profile
-cat < { ThisFunc("this message") }     ' output the actual text 
+cat <<< thisfunc ".profile"    ' outputr the string ".profile"
+cat < ThisFunc ".profile"      ' outputs the content of the .profile
+cat < { ThisFunc(".profile") } ' outputs the content of the .profile as well 
 ```
 Redirected output and error output in gsh
 Shell variable
