@@ -28,19 +28,20 @@ output:<br>
 For i as integer = 0 to 10
    echo This is a gambas variable i and the the value = {i}
 next
-Outputs:
-This is a gambas variable i and the the value = 0
-This is a gambas variable i and the the value = 1
-This is a gambas variable i and the the value = 2
-This is a gambas variable i and the the value = 3
-This is a gambas variable i and the the value = 4
-This is a gambas variable i and the the value = 5
-This is a gambas variable i and the the value = 6
-This is a gambas variable i and the the value = 7
-This is a gambas variable i and the the value = 8
-This is a gambas variable i and the the value = 9
-This is a gambas variable i and the the value = 10
 ```
+Outputs:<br>
+This is a gambas variable i and the the value = 0<br>
+This is a gambas variable i and the the value = 1<br>
+This is a gambas variable i and the the value = 2<br>
+This is a gambas variable i and the the value = 3<br>
+This is a gambas variable i and the the value = 4<br>
+This is a gambas variable i and the the value = 5<br>
+This is a gambas variable i and the the value = 6<br>
+This is a gambas variable i and the the value = 7<br>
+This is a gambas variable i and the the value = 8<br>
+This is a gambas variable i and the the value = 9<br>
+This is a gambas variable i and the the value = 10<br>
+
 ## Passing a Gambas Shell values to linux CLI
 ```
 $a = "This Message"
