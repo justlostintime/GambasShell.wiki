@@ -228,6 +228,17 @@ This is a simple file name expansion from current directory
 ```
 For each s as string in $"*.*":;? s:;next 
 ```
+This is an example of an enumerated file expansion
+```
+for each s as string in $"dir{a..c}/*.*":;? s:;next 
+```
+## Globstar recursive directory searches
+globstar is a shell option that enables recursive directory searching using the ** pattern. When it is enabled, ** will match all files, directories, and nested subdirectories at any depth (including zero levels down). By default, this option is turned off.<br>
+it functions in the same way that Bash globstar does.
+To turn it off or on:<br>
+on : $globstar = true<br>
+off: $globstar = true<br>
+Check if it is set : ? $globestar
 This is a recursive file expansion when globstar is true. By default globstar is false.
 ```
 $globstar = true
@@ -237,10 +248,7 @@ For each s as string in $"**/*.*":;? s:;next
 done 
 $globstar = false
 ```
-This is an example of an enumerated file expansion
-```
-for each s as string in $"dir{a..c}/*.*":;? s:;next 
-```
+
 ## Examples of expansion in scripts
 
 You must use ! with mkdir as it conflicts with gambas mkdir which does not respect current directory
@@ -275,16 +283,6 @@ ls $"m*/*[2]*"
 ```
 outputs:<br>
 m0testdir/s2testfile  m1testdir/s2testfile  m2testdir/s2testfile  m3testdir/s2testfile  m4testdir/s2testfile  m5testdir/s2testfile<br>
-
-
-globstar is a shell option that enables recursive directory searching using the ** pattern. When it is enabled, ** will match all files, directories, and nested subdirectories at any depth (including zero levels down). By default, this option is turned off.<br>
-it functions in the same way that Bash globstar does.
-To turn it off or on:<br>
-
-## Globstar recursive directory searches
-on : $globstar = true<br>
-off: $globstar = true<br>
-Check if it is set : ? $globestar
 
 ## Enumeration in scripts
 The following are valid enumeration types
