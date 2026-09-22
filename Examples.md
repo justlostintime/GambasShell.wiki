@@ -252,20 +252,22 @@ $globstar = false
 ## Examples of expansion in scripts
 
 You must use ! with mkdir as it conflicts with gambas mkdir which does not respect current directory
-So force the use of the linux mkdir cli version with a '!'.
+So to force the use of the linux mkdir cli version we will prefix it with a '!'.<br>
+Here we will create a sample directory and sub directories to demonstrate the expansion and enumeration when used with file commands.
 ```
-!mkdir examples
+!mkdir -p  $"examples/m{0..5}testdir"
 cd examples
-!mkdir $"m{0..5}testdir"
 ls
 ```
-outputs:<br>
-m0testdir  m1testdir  m2testdir  m3testdir  m4testdir  m5testdir
+outputs should look like:<br>
+m0testdir  m1testdir  m2testdir  m3testdir  m4testdir  m5testdir<br>
+<br>
+Now lets create a number of test files under each of the ones we just created.
 ```
 touch $"m{0..5}testdir/s{0..5}testfile"
 ls m*
 ```
-Outputs:<br>
+Output should look like :<br>
 m0testdir/:<br>
 s0testfile  s1testfile  s2testfile  s3testfile  s4testfile  s5testfile<br>
 m1testdir/:<br>
@@ -278,6 +280,8 @@ m4testdir/:<br>
 s0testfile  s1testfile  s2testfile  s3testfile  s4testfile  s5testfile<br>
 m5testdir/:<br>
 s0testfile  s1testfile  s2testfile  s3testfile  s4testfile  s5testfile<br>
+<br>
+Now let's list every file we created that starts with s2....
 ```
 ls $"m*/*[2]*"
 ```
