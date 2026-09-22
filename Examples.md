@@ -10,8 +10,8 @@ gsh uses the c readline library for input and can be configured accordingly.
 
 ### Using experimental Highlighting on entry 
 Interactive entry highlighting is in the experimental stage right now.<br>
-`Right now it is not recommended for regular use.`
-It may be turned on and off by setting the system variable to:<br>
+`Right now it is not recommended for regular use.`<br>
+It may be turned on and off by setting the system variable to:
 
 ```
 $usehighlight=true
