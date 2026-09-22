@@ -275,10 +275,17 @@ ls $"m*/*[2]*"
 ```
 outputs:<br>
 m0testdir/s2testfile  m1testdir/s2testfile  m2testdir/s2testfile  m3testdir/s2testfile  m4testdir/s2testfile  m5testdir/s2testfile<br>
-```
-'$globstar can be set to allow recursive search for matches
-$globstar = true
-```
+
+
+globstar is a shell option that enables recursive directory searching using the ** pattern. When it is enabled, ** will match all files, directories, and nested subdirectories at any depth (including zero levels down). By default, this option is turned off.<br>
+it functions in the same way that Bash globstar does.
+To turn it off or on:<br>
+
+## Globstar recursive directory searches
+on : $globstar = true<br>
+off: $globstar = true<br>
+Check if it is set : ? $globestar
+
 ## Enumeration in scripts
 The following are valid enumeration types
 ```
