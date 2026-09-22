@@ -231,6 +231,7 @@ For each s as string in $"*.*":;? s:;next
 This is a recursive file expansion when globstar is true. By default globstar is false.
 ```
 $globstar = true
+print "Be patient this could take sometime depending upon your directory hierarchy!" 
 For each s as string in $"**/*.*":;? s:;next  
 $globstar = false
 ```
