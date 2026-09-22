@@ -179,6 +179,7 @@ ls -l /wweww && echo ok || echo failed
 sub mygood() :; print "good" :; end
 sub mybad() :; print "no good" :; end
 ```
+```
 ' lets run an example both good and bad
 ls -l > /dev/null && mygood || mybad
 ls -l /dfssdfhg &> /dev/null && mygood || mybad 
