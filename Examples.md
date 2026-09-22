@@ -86,25 +86,31 @@ cat <<< {thisfunc("A message")} ' does the same
 cat < ThisFunc ".profile"       ' outputs the content of the .profile
 cat < { ThisFunc(".profile") }  ' outputs the content of the .profile as well 
 ```
-Redirected output and error output into gsh a shell variable
+Redirected output and error output into a gsh shell variable
 ```
-do
 ls -l > $a &> $b
 ls -l xxxx > $c &> $d
 print $a
 ? "error output";;quote($b)
 ? "Output";;quote($c)
 ? "Error Output";;quote($d)
-done
 
 ```
-Gambas variable
+when using a gambas variable 
 ```
 do
- Public a as string ' must be public as the write happens outside of the script
- ls -l  > a
- print "a=";quote(a)
+public a as string
+public b as string
+public c as string 
+public d as string ' must be public as the write happens outside of the script
+ls -l  > a &> b
+ls -l xxxx > c &> d
+print "a=";quote(a)
+print "b=";quote(b)
+print "c=";quote(c)
+print "d=";quote(d)
 done
+
 ```
 To a file , the name must start with a ./ ~/ or /  or be enclosed in ".."
 ```
