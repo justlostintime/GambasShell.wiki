@@ -3,9 +3,20 @@
 ## Videos
 
 [Simple introduction](https://youtu.be/RBBnSzquVu8)
+
 ### Copy Pasting examples to gsh
 In order to copy paste the examples below into gsh please add the following line to your ~/.inputrc or if the file is not found then create it and add : `set enable-bracketed-paste off`, 
 gsh uses the c readline library for input and can be configured accordingly.
+
+### Using experimental Highlighting on entry 
+Interactive entry highlighting is in the experimental stage right now.<br>
+`Right now it is not recommended for regular use.`
+It may be turned on and off by setting the system variable to:<br>
+
+```
+$usehighlight=true
+$usehighlight=false
+```
 
 ## Calling a shell variable as if it were a function
 Shell variables can be called as if they were functions with the use of the @ operator\
@@ -134,14 +145,17 @@ ls -l > "myfile1"
 cat myfile1
 ```
 Output to a gsh function
+This function will be called repeatedly for each write from the cli.<br>
+Mostly the function will store data until the cli exits and then do something with the data.
+We define the function and then redirect the output from a cli to it.
 ```
 Sub myfunc(indata As Variant) As String
     print "indata : +++++++++++++++++++++++++++++++"
     print  upper(indata)
     print "end of data: +++++++++++++++++++++++++++"
 end
-ls -l > myfunc            ' this function will be called repeatedly
-                          ' for each write from the cli. Mostly will store data
+
+ls -l > myfunc            
 ```
 In all cases it is possible to use {(expression)} on the command line to cause the runtime evaluation of some value
 ```
@@ -222,12 +236,24 @@ So let's use it as a source in the pipe stream
 ```
 cat |< numgen |< ls / | sort | less
 ```
-You can of course mix and match all of the above into any combination of gambas functions and linux cli commands.
+You can of course mix and match all of the above into any combination of gambas functions and linux cli commands.<br>
+<br>
 
-## Using Enumeration and Expansion in a gambas script
+## Using a gsh function as if it were a linux cli
+It is also possible to use a gsh function as if it were a linux cli function by using the prefix `!'.<br>
+In this example we will reuse the numgen function we created earlier as into to sort and less. To get the reverse order of the numgen output.
+```
+!numgen | sort -r | less
+```
+We can also use the expansion expressions as input to the pipeline
+```
+!?? $"x{000..100..2}" | sort -r | less
+```
+## Using Enumeration and Expansion in a gambas shell script
 It is possible to use both expansion and enumeration in a gambas program line in script.
 The following section detail the syntax of a enumeration or expansion. Here we outline how to
 use it in gambas script. Quick reminder: scripts can use a :; combination to separate statements<br>
+<br>
 This is a simple enumeration, iterating over a set of numbers.
 ```
 for each i as integer in $"0..10":;? i:;next
