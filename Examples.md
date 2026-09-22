@@ -233,7 +233,7 @@ This is an example of an enumerated file expansion
 for each s as string in $"dir{a..c}/*.*":;? s:;next 
 ```
 ## Globstar recursive directory searches
-globstar is a shell option that enables recursive directory searching using the ** pattern. When it is enabled, ** will match all files, directories, and nested subdirectories at any depth (including zero levels down). By default, this option is turned off.<br>
+globstar is a shell option that enables recursive directory searching using the `**` pattern. When it is enabled, `**` will match all files, directories, and nested subdirectories at any depth (including zero levels down). By default, this option is turned off.<br>
 it functions in the same way that Bash globstar does.
 To turn it off or on:<br>
 on : $globstar = true<br>
@@ -243,7 +243,7 @@ This is a recursive file expansion when globstar is true. By default globstar is
 ```
 $globstar = true
 do
-print "Be patient this could take sometime depending upon your directory hierarchy!" 
+print "Be patient this could take some time depending upon your directory hierarchy!" 
 For each s as string in $"**/*.*":;? s:;next 
 done 
 $globstar = false
@@ -252,8 +252,8 @@ $globstar = false
 ## Examples of expansion in scripts
 
 You must use ! with mkdir as it conflicts with gambas mkdir which does not respect current directory
-So to force the use of the linux mkdir cli version we will prefix it with a '!'.<br>
-Here we will create a sample directory and sub directories to demonstrate the expansion and enumeration when used with file commands.
+So to force the use of the linux mkdir cli version we will prefix it with a `!`.<br>
+Here we will create a sample directory and subdirectories to demonstrate the expansion and enumeration when used with file commands.
 ```
 !mkdir -p  $"examples/m{0..5}testdir"
 cd examples
@@ -302,8 +302,8 @@ echo $"{a..c}{3..0}{z..x}"
 Output should look like:<br>
 a3z a3y a3x a2z a2y a2x a1z a1y a1x a0z a0y a0x b3z b3y b3x b2z b2y b2x b1z b1y b1x b0z b0y b0x c3z c3y c3x c2z c2y c2x c1z c1y c1x c0z c0y c0x<br>
 <br>
-The enumeration expression of format '$"enumeration,enumeration, etc.."' as seen above always returns a string[] that can be used anywhere a normal gambas shell expression is used.
-expressions enumeration can contain from to and step length notation is from..to..step, step is used as up or down depending on the values of the from and to, first is higher or lower than the second. values can both numeric and alphabetic. if there is more than one set then {} should be used to indicate nesting and accumulated sets.
+The enumeration expression of format `$"enumeration,enumeration, etc.."` as seen above always returns a string[] that can be used anywhere a normal gambas shell expression is used.
+Expressions enumeration can contain from to and step length notation is from..to..step, step is used as up or down depending on the values of the from and to, first is higher or lower than the second. values can both numeric and alphabetic. if there is more than one set then {} should be used to indicate nesting and accumulated sets.
 ```
 for each i as integer in $"0..10..2"
    print i;;
@@ -348,7 +348,7 @@ outputs:<br>
 0a 0b 0c 0d 0e 1a 1b 1c 1d 1e 2a 2b 2c 2d 2e ghka ghkb ghkc ghkd ghke fgha fghb fghc fghd fghe<br>
 <br>
 
-Expansion sets may be separated by commas, notice ! between the {} sets<br>
+Expansion sets may be separated by commas, notice `!` between the {} sets<br>
 ```
 echo $"{0..2,ghk,fgh}!{a..e}"
 ```
