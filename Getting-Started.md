@@ -28,12 +28,14 @@ You can copy and paste any part of this directly into the gsh interactive shell
 
 ' All variables/functions may be edited using the edit command
 ' Your default editor is set with the following lines
-' $editor = "/bin/nano"      ' nano is the default gsh editor
-' $prompt="\x01\x1b[31m\x02" & application.id & "." & user.name & "@" & system.host & \
-'         ":\x01\x1b[32m\x02" & env["PWD"] & "\x01\x1b[0m\x1b[0K\x02 > "
 
-' important note if you want to keep and created variables or subs, classes or struct
-' you must explicitly save then to disk. savevars, savesubs, saveclass, savestruct commands
+' $editor    = "/bin/nano"         ' nano is the default gsh editor
+' $hexeditor = "/usr/bin/hexedit"  ' hexedit is the default editor for binary files
+' $prompt    ="\x01\x1b[31m\x02" & application.id & "." & user.name & "@" & system.host & \
+'             ":\x01\x1b[32m\x02" & env["PWD"] & "\x01\x1b[0m\x1b[0K\x02 > "
+
+' important note if you want to keep created variables, subs, classes or struct
+' you must explicitly save them to disk using : `savevars, savesubs, saveclass, savestruct` commands
 ' These will be reloaded upon first reference to them in any context.
 '
 ' All gsh variables must start with a $, all linux environment variables are referenced 
@@ -50,7 +52,7 @@ You can copy and paste any part of this directly into the gsh interactive shell
 ' We will assume the user is familiar with other linux shell environments.
 ' Lets get started with the most basic functions and configuration settings.
 ```
-## ' Creating Variables and editing variables
+## Creating Variables and editing variables
 ```
 $a = 100               ' create a gsh Shell variable. Can Be accessed from all open gsh shells 
                        ' by default
@@ -70,11 +72,12 @@ edit a                          ' this will allow us to directly edit the conten
 ' so we can access the elements in the normal way
 ? $a[1]
 
-' We have to note here that the gsh Variable are stored in an in memory database
-$a[1] = "more"                    ' this does not work
-
+' We have to note here that the gsh Variables are stored in an in memory database
+$a[1] = "more"                    ' this changes the second element of $a
 ? $a[1]
-set a "this" 1                    ' this will update the value of the array, only supports 
+
+' this may be used to change a value in an object array, but is no longer required. Use the above method.
+$a = set("a","this",1)            ' this will update the value of the array, only supports 
                                   ' up to 3 dimensions
 
 ' Not any method which returns information about or from the array or object will work normally
@@ -106,8 +109,8 @@ dim a as integer = 1 ' this will go out of scope/ undefined as soon as a block o
 ```
 ' perhaps this is a good time to cover blocks of code in a scripts
 ' gsh executes blocks of code as they are entered, so when we entered
-dim as as integer = 1 
-' as soon as we pressed return it was executed and immediately when out of scope
+dim a as integer = 1 
+' as soon as we pressed return it was executed and immediately went out of scope
 ' this is because there was no surrounding code block.
 ' these are any natural Gambas code structure . if - endif, while - wend, etc
 ' so the following would be valid
@@ -115,12 +118,12 @@ while true
   dim a as integer = 1
   ? a
   break
-  wend
+wend
 ' notice the auto indent as you type
 ' anyway the While - wend form a code block that contains the a and it is valid in the
 '  scope of the Block of Gambas code.
 
-' now this can be a but clumsy so the shell provides a Do...done
+' Now this can be a but clumsy so the shell provides a Do...done
 ' Where done is an alias for **loop until true**, 
 ' Alternately you can use begin..end, {..} these create lambda expressions
 ' these actually do nothing during execution only let the shell know to execute all
@@ -129,9 +132,9 @@ do
   dim a as integer = 1
   ? a
   done
-' again notice the automatic indent as you enter the text
-' and the bock executes immediately after the closing }
-' if we made a mistake while we were entering the code we can just edit it
+' Again notice the automatic indent as you enter the text
+' and the block executes immediately after the closing }
+' if we made a mistake while we were entering the code we can just edit it with
 edit
 ' we will be put into the default editor
 ' the block will be re-executed as soon as you close the editor.
@@ -139,8 +142,10 @@ edit
 run
 
 ' if you have executed other commands since the last code block you can also
-' enter 
+' enter
+
 edit lambda
+
 ' this will open the last executed block of code you entered
 ' Now I am going to assume you have done some Gambas programming
 ' Inside a block of code any Gambas code is valid, also linux cli commands can be used
@@ -148,7 +153,7 @@ edit lambda
 
  for i as integer = 0 to 10
    echo the value of i {i}
-   next
+ next
    
 ' again this executes as soon as we end the block with next
 run
@@ -166,10 +171,10 @@ for i as integer = 0 to 10
 ' used to denote the gsh shell variable.
 ' here is a more complex example:
 
-$a = ["a","b","c", "d","e","f","g","h","i","j"]
+$a = ["a","b","c","d","e","f","g","h","i","j","k"]
 for i as integer = 0 to 10
    echo the value of i {(i*20)} {($a[i] & "obby")} and the array is $a
-   next
+next
 
 ' take not that if an expression is inside the cli then it must be farther 
 ' surrounded by () so {(expr)} is the correct syntax for an expression.
