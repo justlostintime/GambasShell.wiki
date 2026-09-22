@@ -285,7 +285,7 @@ Now let's list every file we created that starts with s2....
 ```
 ls $"m*/*[2]*"
 ```
-outputs:<br>
+output should look like:<br>
 m0testdir/s2testfile  m1testdir/s2testfile  m2testdir/s2testfile  m3testdir/s2testfile  m4testdir/s2testfile  m5testdir/s2testfile<br>
 
 ## Enumeration in scripts
