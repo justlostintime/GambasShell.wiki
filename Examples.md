@@ -184,8 +184,8 @@ sub mybad() :; print "no good" :; end
 ls -l > /dev/null && mygood || mybad
 ls -l /dfssdfhg &> /dev/null && mygood || mybad 
 ```
-' those are some basics of the cli but we can do much more
-' pipefitting is built into the cli interface
+Those are some basics of the cli but we can do much more<br>
+Pipe fitting is built into the cli interface
 ```
 ' lets create two pipelines for processing the data
 ' One result is uppercase and one is all lower case
@@ -193,24 +193,25 @@ ls -l |> tr [a-z] [A-Z] > $b |> tr [A-Z] [a-z] > $c
 ? $b
 ? $c
 ```
-' the |> and |< operators allow multiple sources and sinks for each pipeline
+The |> and |< operators allow multiple sources and sinks for each pipeline
+```
 ' this line will input both ls and ls / into cat which is piped to less
 cat |< ls -l |< ls -l / | less
 ```
-' of course we can use gsh subroutines in these pipelines as well
-' lets define a simple example 
+Of course we can use gsh subroutines in these pipelines as well.<br>
+Lets define a simple example that outputs a list of numbers.
+```
 sub numgen() :; for i as integer = 0 to 10 :; print format(i,"00#") :; next :; end
 ' lets test it
 numgen
 ```
-' It printed 1 to 10 so far so good
-' so lets use it as a source in the pipe stream
+It printed 1 to 10 so far so good<br>
+So let's use it as a source in the pipe stream
 ```
 cat |< numgen |< ls / | sort | less
-
-' you can mix and match all of the above
-
 ```
+You can of course mix and match all of the above into any combination of gambas functions and linux cli commands.
+
 ## Using Enumeration and Expansion in a gambas script
 It is possible to use both expansion and enumeration in a gambas program line in script.
 The following section detail the syntax of a enumeration or expansion. Here we outline how to
