@@ -225,16 +225,21 @@ for each s as string in $"Dname{1..3}ext{a..c}":;? s:;next  ' this is a textual 
 ```
 For each s as string in $"*.*":;? s:;next                   ' this is a file name expansion
 ```
+This is a recursive file expansion when globstar is true. By default globstar is false.
 ```
-For each s as string in $"**/*.*":;? s:;next                ' This is a recursive file expansion if globstar is true
+$globstar = true
+For each s as string in $"**/*.*":;? s:;next  
+$globstar = false
 ```
+This is an example of an enumerated file expansion
 ```
-for each s as string in $"dir{a..c}/*.*":;? s:;next         ' this is an enumerated file expansion
+for each s as string in $"dir{a..c}/*.*":;? s:;next 
 ```
 ## Examples of expansion in scripts
+
+You must use ! with mkdir as it conflicts with gambas mkdir which does not respect current directory
+So force the use of the linux mkdir cli version with a '!'.
 ```
-' Must use ! with mkdir as it conflicts with gambas mkdir which does not respect current directory
-'so force to use cli version with !
 !mkdir examples
 cd examples
 !mkdir $"m{0..5}testdir"
