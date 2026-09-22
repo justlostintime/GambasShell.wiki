@@ -285,36 +285,74 @@ Now let's list every file we created that starts with s2....
 ```
 ls $"m*/*[2]*"
 ```
-output should look like:<br>
+Output should look like:<br>
 m0testdir/s2testfile  m1testdir/s2testfile  m2testdir/s2testfile  m3testdir/s2testfile  m4testdir/s2testfile  m5testdir/s2testfile<br>
 
-## Enumeration in scripts
+## Complex Enumeration in scripts
 The following are valid enumeration types
 ```
 echo $"0..100" $"a..z" $"z..a" $"100..0"
 ```
-outputs:<br>
+Output should look like:<br>
 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 a b c d e f g h i j k l m n o p q r s t u v w x y z z y x w v u t s r q p o n m l k j i h g f e d c b a 100 99 98 97 96 95 94 93 92 91 90 89 88 87 86 85 84 83 82 81 80 79 78 77 76 75 74 73 72 71 70 69 68 67 66 65 64 63 62 61 60 59 58 57 56 55 54 53 52 51 50 49 48 47 46 45 44 43 42 41 40 39 38 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 0
 ```
 echo $"{a..c}{3..0}{z..x}"
 ```
-outputs:<br>
+Output should look like:<br>
 a3z a3y a3x a2z a2y a2x a1z a1y a1x a0z a0y a0x b3z b3y b3x b2z b2y b2x b1z b1y b1x b0z b0y b0x c3z c3y c3x c2z c2y c2x c1z c1y c1x c0z c0y c0x<br>
 <br>
-The enumeration expression of format $"..any expression.." as seen above always returns a string[] and can be used anywhere
+The enumeration expression of format $"enumeration,enumeration, etc.." as seen above always returns a string[] that can be used anywhere a normal gambas shell expression is used.
+expressions enumeration can contain from to and step length notation is from..to..step, step is used as up or down depending on the values of the from and to, first is higher or lower than the second. values can both numeric and alphabetic. if there is more than one set then {} should be used to indicate nesting and accumulated sets.
 ```
-for each i as integer in $"0..10"
+for each i as integer in $"0..10..2"
    print i;;
 next
 ```
 outputs:<br>
-0 1 2 3 4 5 6 7 8 9 10<br>
-Expansion sets may be separated by commas<br>
+0 2 4 6 8 10<br>
+<br>
+With Characters
+```
+for each i as variant in $"a..z..2"
+   print i;;
+next
+```
+outputs:<br>
+a c e g i k m o q s u w y <br>
+<br>
+
+Nested enumeration.<br>
+The following iterates through the letters and then adds the number 1 to 4 to each of the letters.
+```
+for each i as variant in $"{a..e..2}{1..4}"
+   print i;;
+next
+```
+outputs:<br>
+a1 a2 a3 a4 c1 c2 c3 c4 e1 e2 e3 e4<br>
+<br>
+
+Expansion sets may be separated by commas, notice the space between the {} sets<br>
 ```
 echo $"{0..5,ghk,fgh} {a..e}"
 ```
 outputs:<br>
 0 1 2 3 4 5 ghk fgh a b c d e<br>
+Expansion sets may be separated by commas, notice no space between the {} sets<br>
+```
+echo $"{0..2,ghk,fgh}{a..e}"
+```
+outputs:<br>
+0a 0b 0c 0d 0e 1a 1b 1c 1d 1e 2a 2b 2c 2d 2e ghka ghkb ghkc ghkd ghke fgha fghb fghc fghd fghe<br>
+<br>
+
+Expansion sets may be separated by commas, notice ! between the {} sets<br>
+```
+echo $"{0..2,ghk,fgh}!{a..e}"
+```
+outputs:<br>
+0!a 0!b 0!c 0!d 0!e 1!a 1!b 1!c 1!d 1!e 2!a 2!b 2!c 2!d 2!e ghk!a ghk!b ghk!c ghk!d ghk!e fgh!a fgh!b fgh!c fgh!d fgh!e<br>
+<br>
 
 ## Alias Definitions
 
