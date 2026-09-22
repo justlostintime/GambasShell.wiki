@@ -215,15 +215,18 @@ You can of course mix and match all of the above into any combination of gambas 
 ## Using Enumeration and Expansion in a gambas script
 It is possible to use both expansion and enumeration in a gambas program line in script.
 The following section detail the syntax of a enumeration or expansion. Here we outline how to
-use it in gambas script.
+use it in gambas script. Quick reminder: scripts can use a :; combination to separate statements<br>
+This is a simple enumeration, iterating over a set of numbers.
 ```
-for each i as integer in $"0..10":;? i:;next                ' this is an enumeration
+for each i as integer in $"0..10":;? i:;next
 ```
+This is a textual enumeration, where text is included into the generated list.
 ```
-for each s as string in $"Dname{1..3}ext{a..c}":;? s:;next  ' this is a textual enumeration
+for each s as string in $"Dname{1..3}ext{a..c}":;? s:;next
 ```
+This is a simple file name expansion from current directory
 ```
-For each s as string in $"*.*":;? s:;next                   ' this is a file name expansion
+For each s as string in $"*.*":;? s:;next 
 ```
 This is a recursive file expansion when globstar is true. By default globstar is false.
 ```
@@ -245,30 +248,30 @@ cd examples
 !mkdir $"m{0..5}testdir"
 ls
 ```
-outputs:
+outputs:<br>
 m0testdir  m1testdir  m2testdir  m3testdir  m4testdir  m5testdir
 ```
 touch $"m{0..5}testdir/s{0..5}testfile"
 ls m*
 ```
-Outputs:
-m0testdir/:
-s0testfile  s1testfile  s2testfile  s3testfile  s4testfile  s5testfile
-m1testdir/:
-s0testfile  s1testfile  s2testfile  s3testfile  s4testfile  s5testfile
-m2testdir/:
-s0testfile  s1testfile  s2testfile  s3testfile  s4testfile  s5testfile
-m3testdir/:
-s0testfile  s1testfile  s2testfile  s3testfile  s4testfile  s5testfile
-m4testdir/:
-s0testfile  s1testfile  s2testfile  s3testfile  s4testfile  s5testfile
-m5testdir/:
-s0testfile  s1testfile  s2testfile  s3testfile  s4testfile  s5testfile
+Outputs:<br>
+m0testdir/:<br>
+s0testfile  s1testfile  s2testfile  s3testfile  s4testfile  s5testfile<br>
+m1testdir/:<br>
+s0testfile  s1testfile  s2testfile  s3testfile  s4testfile  s5testfile<br>
+m2testdir/:<br>
+s0testfile  s1testfile  s2testfile  s3testfile  s4testfile  s5testfile<br>
+m3testdir/:<br>
+s0testfile  s1testfile  s2testfile  s3testfile  s4testfile  s5testfile<br>
+m4testdir/:<br>
+s0testfile  s1testfile  s2testfile  s3testfile  s4testfile  s5testfile<br>
+m5testdir/:<br>
+s0testfile  s1testfile  s2testfile  s3testfile  s4testfile  s5testfile<br>
 ```
 ls $"m*/*[2]*"
 ```
-outputs:
-m0testdir/s2testfile  m1testdir/s2testfile  m2testdir/s2testfile  m3testdir/s2testfile  m4testdir/s2testfile  m5testdir/s2testfile
+outputs:<br>
+m0testdir/s2testfile  m1testdir/s2testfile  m2testdir/s2testfile  m3testdir/s2testfile  m4testdir/s2testfile  m5testdir/s2testfile<br>
 ```
 '$globstar can be set to allow recursive search for matches
 $globstar = true
@@ -278,28 +281,28 @@ The following are valid enumeration types
 ```
 echo $"0..100" $"a..z" $"z..a" $"100..0"
 ```
-outputs:
+outputs:<br>
 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 a b c d e f g h i j k l m n o p q r s t u v w x y z z y x w v u t s r q p o n m l k j i h g f e d c b a 100 99 98 97 96 95 94 93 92 91 90 89 88 87 86 85 84 83 82 81 80 79 78 77 76 75 74 73 72 71 70 69 68 67 66 65 64 63 62 61 60 59 58 57 56 55 54 53 52 51 50 49 48 47 46 45 44 43 42 41 40 39 38 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 0
 ```
 echo $"{a..c}{3..0}{z..x}"
 ```
-outputs:
-a3z a3y a3x a2z a2y a2x a1z a1y a1x a0z a0y a0x b3z b3y b3x b2z b2y b2x b1z b1y b1x b0z b0y b0x c3z c3y c3x c2z c2y c2x c1z c1y c1x c0z c0y c0x
-
-the format $"x..x" always returns a string[] and can be used anywhere
+outputs:<br>
+a3z a3y a3x a2z a2y a2x a1z a1y a1x a0z a0y a0x b3z b3y b3x b2z b2y b2x b1z b1y b1x b0z b0y b0x c3z c3y c3x c2z c2y c2x c1z c1y c1x c0z c0y c0x<br>
+<br>
+The enumeration expression of format $"..any expression.." as seen above always returns a string[] and can be used anywhere
 ```
 for each i as integer in $"0..10"
    print i;;
 next
 ```
-outputs:
-0 1 2 3 4 5 6 7 8 9 10
-expansion sets may be separated by commas
+outputs:<br>
+0 1 2 3 4 5 6 7 8 9 10<br>
+Expansion sets may be separated by commas<br>
 ```
 echo $"{0..5,ghk,fgh} {a..e}"
 ```
-outputs:
-0 1 2 3 4 5 ghk fgh a b c d e
+outputs:<br>
+0 1 2 3 4 5 ghk fgh a b c d e<br>
 
 ## Alias Definitions
 ```
