@@ -318,12 +318,12 @@ alias
 
 #### To remove an alias
 
-enter:
+For this example we can create the xxx alias and then delete it.
 ```
 alias xxx='ls -l'
+xxx ' test the alias is working
 alias xxx=
 ```
-This will delete your alias<br>
 If you want to keep an alias it should be added to your:<br>
 '~/.gshrc' file.
 
