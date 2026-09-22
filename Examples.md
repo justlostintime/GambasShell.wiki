@@ -231,8 +231,10 @@ For each s as string in $"*.*":;? s:;next
 This is a recursive file expansion when globstar is true. By default globstar is false.
 ```
 $globstar = true
+do
 print "Be patient this could take sometime depending upon your directory hierarchy!" 
-For each s as string in $"**/*.*":;? s:;next  
+For each s as string in $"**/*.*":;? s:;next 
+done 
 $globstar = false
 ```
 This is an example of an enumerated file expansion
