@@ -86,11 +86,17 @@ cat <<< {thisfunc("A message")} ' does the same
 cat < ThisFunc ".profile"       ' outputs the content of the .profile
 cat < { ThisFunc(".profile") }  ' outputs the content of the .profile as well 
 ```
-Redirected output and error output in gsh
-Shell variable
+Redirected output and error output into gsh a shell variable
 ```
-ls -l > $a
+do
+ls -l > $a &> $b
+ls -l xxxx > $c &> $d
 print $a
+? "error output";;quote($b)
+? "Output";;quote($c)
+? "Error Output";;quote($d)
+done
+
 ```
 Gambas variable
 ```
