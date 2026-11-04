@@ -812,6 +812,20 @@ If you want the content evaluated you must us braces and brackets
 ```
    echo {(myvar + 5)}    ' more on this later
 ```
+Because braces always mean substitution, an empty `{}` is an error. Commands
+that use `{}` as a literal placeholder, such as `find -exec` and `xargs -I`,
+need it quoted. The `;` that ends `-exec` needs no escape in **gsh**:
+```
+   find . -name "*.txt" -exec ls -l "{}" ;
+   ls | xargs -I "{}" echo file "{}"
+```
+As in Gambas, `'` starts a comment, and a `'` at the start of a word comments
+out the rest of a cli line. A word that contains `'`, such as `it's`, is an
+error and must be quoted:
+```
+   echo "it's here"      ' prints: it's here
+   echo it's here        ' error: A word containing ' must be quoted
+```
 
 
 ### Let\'s Look at Aliases and Alias Substitution
@@ -957,9 +971,11 @@ Let\'s define a data source function.
   sub datasource() as string
     return "this is a message\nto\nbe\nprinted\nto\nthe\nterminal\n"
     end
-  cat < datasource       ' This will print the data source data to the terminal
+  cat <<< datasource     ' This will print the data source data to the terminal
 ```
-  What if we want to pass data to the source function then you must use the the {}
+  Note: `<` always reads from a file, `<<<` passes a string, so the output of a
+  function is sent to a command with `<<<`.
+  What if we want to pass data to the source function then you must use the {( )}
   But this is a simple example, you can send any data to a cli you want..
 ``` 
  sub datasource(...) as string
@@ -967,11 +983,11 @@ Let\'s define a data source function.
     return "this is a message\nto\nbe\nprinted\nto\nthe\nterminal\n" & ExtraData.join("\n")
     end
 
-  cat < {datasource("this", "is", "also", "data")}       ' This will print the data source data to the terminal
+  cat <<< {(datasource("this", "is", "also", "data"))}       ' This will print the data source data to the terminal
 ```
 Let\'s use our functions to send and receive data thru cat.
 ```
-  cat < datasource > echodata   ' This should display the source data to the terminal
+  cat <<< datasource > echodata   ' This should display the source data to the terminal
 ```
 Let\'s define a filter function that changes data as it is passed
 through.
@@ -1002,7 +1018,7 @@ Let\'s define a fileread function to source filedata.
      end
 
   '  display file in uppercase you could of course just input the file
-   cat > filterdata < { filesource(user.home &/ "/vars/profile.gsh")}
+   cat > filterdata <<< {(filesource(user.home &/ "/vars/profile.gsh"))}
 ```
 ### Let\'s Look at Pipes
 
