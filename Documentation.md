@@ -504,6 +504,7 @@ or
       The default size is 2.5m.
   -f --from Executes the content of a global variable. 
        The global variable may contain any gsh script
+       gsh -f name -- args, the arguments after -- are passed to the script.
   -h --help Gets this information.
   -i --image Loads a specific image from an image file upon start. 
        The Image can be viewed as the total environment. 
@@ -515,6 +516,8 @@ or
        This is used mainly if you are not using the default image.
        Mostly gsh will detect if the image is already loaded.
   -r --runline Executes the following command line.
+       gsh -r name -- args, the name of the sub is followed by -- and then
+       its arguments. A sub in a pipe is run this way.
   -s --shmname The name of the in memory database to use.
        Defaults to username. Two in-memory files are created, data segment and 
        Index/Collection segment
@@ -522,6 +525,9 @@ or
   -t --trace Turns on tracing in scripts.
   -V --version Displays the version number.
   -v --version Displays the version information as gsh starts.
+  -- Ends the gsh options. Everything after it is passed to the -r sub or
+       the -f script, so arguments such as -x are not read as gsh options:
+       gsh -r mysub -- -x --color=auto
 ```
 ## Keyboard Input and Configuration
 
