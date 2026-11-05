@@ -119,7 +119,7 @@ sudo apt install gcc
 ## Installation
 ### update 06/04/2025
 Gambas has now moved all installation media to the opensuse build service. Please refer to the Gambas3 wiki for details. click link below for details:
-[Installing Gamabs3 binary from opensuse build service](https://gambaswiki.org/wiki/doc/packages?nh)
+[Installing Gambas3 binary from opensuse build service](https://gambaswiki.org/wiki/doc/packages?nh)
 
 #### Update
 The SharedMem and Scripter libraries are now included in the Distribution package and do not need to be installed separately.
@@ -150,12 +150,7 @@ sudo apt install gsh
 But of course you can always download and build your own packages.
 
 ### Making gsh your default shell
-```
-        sudo vi /etc/shells
-        add /usr/bin/gsh   at end of file
-        save the file
-        chsh  -s /usr/bin/gsh
-```
+
 To make gsh shell available as a login shell.
 
 ```
@@ -198,7 +193,7 @@ most of the shell default aliases. Gsh loads internal commands on demand
 from \~/vars/subs then /usr/share/gsh/subs if no user system version is found.
 These commands are loaded as plugins after being compiled.
 The user can override these system commands by creating a function of
-the same name in \~/vars/subs. Gsh searchs user then system directories
+the same name in \~/vars/subs. Gsh searches user then system directories
 for the commands.
 
 Three files will be created by the startup. These are:
@@ -414,7 +409,7 @@ For example A lambda expression is defined as:
     print a
   end ' or }
 ```
-A simpler way wihout lambda expresions would be:
+A simpler way without lambda expressions would be:
 ```
   do
     dim a as string
@@ -950,7 +945,7 @@ value (concatenated from stdout)
 This is how to pass data from a global variable into a linux cli
 command(stdin from $a).
 ```
-   cat < $a               ' update this now passes the contant as the name of a file to open
+   cat < $a               ' update this now passes the content as the name of a file to open
    cat <<< $a             ' Displays the listing again, update now uses <<< to pass the actual content.
 ```
 This is how you capture the error output from a linux cli command into a
@@ -1022,7 +1017,7 @@ Let's save the output to multiple variables.
 ```
 Let's send multiple data sources to the command.
 ```
-  cat <<< $a <<< $b <<< $c <<< datasource    ' NOTE: Updated as <<< is now used to pass variable contant as string
+  cat <<< $a <<< $b <<< $c <<< datasource    ' NOTE: Updated as <<< is now used to pass variable content as string
                                              ' Again it should display the
                                              ' data three times, and our source
 ```
@@ -1138,8 +1133,8 @@ stored in the \~/vars/subs or \~/vars/class or \~/vars/struct in the
 users' directory; these will hold the users' functions, etc. If the user
 wishes to modify one of the system commands then a copy saved here will
 override the default system version. The system versions of
-sub/class/struct reside in the *'/usr/share/gsh/subs',
-'/usr/share/gsh/subs', '/usr/share/gsh/subs'directories*
+sub/class/struct reside in the '/usr/share/gsh/subs',
+'/usr/share/gsh/class' and '/usr/share/gsh/struct' directories.
 
 *Upon first use or reference the subs/classes/struct are loaded and
 compiled into the shell name space.*
@@ -1394,7 +1389,7 @@ to see if it's external so from
 ```
 
 Any function that reads or writes to stdin stderr or std out may be used
-in the pipe strin
+in the pipe string.
 
 *Examples* see sample functions at end of help.
 
@@ -1584,7 +1579,7 @@ replacepattern is the text to use to replace the matching entry.
 
 #### \`Linux cli\` Back Ticks - Execute cli and return exit code
 
-This will Execute the the linux command line and returns the exit code
+This will execute the linux command line and returns the exit code
 of the last command
 
 example:
@@ -1738,7 +1733,7 @@ Gambas script.
 
 If run is entered without any parameters then the last valid code block
 is executed. That is the last thing you ran will be run again. Be
-carefull not to run 'run this way, as an infinite loop will result...
+careful not to run 'run this way, as an infinite loop will result...
 
 #### Quit
 
@@ -1955,7 +1950,7 @@ block executes.
 
 #### { ... } or Lambda ... end or Begin ... End or Do ... Done
 
-Are Psudo instructions used create a block of executable code. Gsh will normally execute
+Are pseudo instructions used to create a block of executable code. Gsh will normally execute
 code immediately as it is read. So using one of these shell notations
 allows the creation of a complete block before the shell begins
 execution of the block. In this case execution begins as soon as the last [end, }, Done] 
@@ -2283,10 +2278,10 @@ manipulate data.
 
 An example might be:
 ```
-  DataAnalizer |< ExternThermometer1 |< ExternThermometer2 |< WindSpeedMonitor |> DataReporter | DataRecorder
+  DataAnalyzer |< ExternThermometer1 |< ExternThermometer2 |< WindSpeedMonitor |> DataReporter | DataRecorder
 ```
 This will feed ExternThermometer1, ExternThermometer2 and
-WindSpeedMonitor to DataAnalizer
+WindSpeedMonitor to DataAnalyzer
 
 The Output from DataAnalyzer is sent to both DataReporter, and
 Datarecorder.
