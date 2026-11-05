@@ -836,6 +836,15 @@ follows
 ```
 This will execute as expected.
 
+The same applies to commands such as true, false, mkdir, kill and date.
+When a line like this fails to compile, gsh prints a hint after the
+error, for example:
+```
+  > false
+  MMain.module:22:7: error: This expression cannot be a statement
+  false is a Gambas keyword or function, so the line was compiled as Gambas code, put a ! in front, !false, to run the command
+```
+
 A sub or plugin at the start of a cli style line, one with pipes or
 redirection, is run as a command. Write it with a leading ! and its
 arguments separated by spaces, like any other command, not as a function
