@@ -2016,6 +2016,16 @@ $mv = "x" does not hide the mv command.
  echo abc | @c                   'prints hi
  ls x || @c                      'prints hi when ls fails
 ```
+On a line by itself @name runs the variable but its output is not used,
+the same as any other value that is not used. Use the result in a
+statement, or put a ! in front to run the variable as a command:
+```
+ $c = "Print \"hi\""
+ @c                              ' runs, nothing is shown
+ ? @c & " more data"             ' prints hi more data
+ !@c                             ' prints hi
+ echo {(@c)}                     ' prints hi
+```
 #### Parameters \$0-\$n and \$\#
 
 This will contain all the parameters passed to the \@variable(parm0...)
