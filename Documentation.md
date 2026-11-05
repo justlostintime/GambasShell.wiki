@@ -845,6 +845,16 @@ error, for example:
   false is a Gambas keyword or function, so the line was compiled as Gambas code, put a ! in front, !false, to run the command
 ```
 
+Commands with the same name as a Gambas class, such as env, file and stat,
+also need a leading !. Put quotes around parameters that contain an = or
+spaces:
+```
+  > !env "FOO=1" printenv FOO      ' prints 1
+  > !env "FOO=a b" printenv FOO    ' prints a b
+  > !file "all.txt"
+  > !stat -c %n "all.txt"
+```
+
 A sub or plugin at the start of a cli style line, one with pipes or
 redirection, is run as a command. Write it with a leading ! and its
 arguments separated by spaces, like any other command, not as a function
