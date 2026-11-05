@@ -991,6 +991,8 @@ This is how to redirect output from stderr to a variable(concatenated).
   ls nnnnvvvv &>> $b        ' $b now contains the error file not found.
   ? $b                      ' Will display both errors.
 ```
+The sh forms 2> and 2>> do the same as &> and &>>, and 2>&1 sends stderr to
+where stdout goes, see 2> 2>> 2>&1 sh Style Error Redirection below.
 Now let's define a data sink function to receive data.
 ```
   sub echodata(data as string)
@@ -1553,6 +1555,45 @@ function.
 sink function.
 
 
+#### 2\> 2\>\> 2\>\&1 sh Style Error Redirection
+
+The sh forms may be used as well. 2\> is the same as &\>, and 2\>\> is the
+same as &\>\>, so they send stderr to a file, variable or sink function.
+2\>\&1 sends stderr to where stdout goes, a file, a variable or the next
+stage of a pipe. Only 2\>\&1 is supported for duplicating stderr.
+
+Example:
+
+```
+   ls nnnnvvvv 2> errors.txt          ' the error message goes to the file errors.txt
+   ls mmmmvvvv 2>> errors.txt         ' a second error message is added to errors.txt
+   ls nnnnvvvv 2> $b                  ' the error message goes to $b
+   ls mmmmvvvv 2>> $b                 ' $b now holds both messages
+   ls errors.txt nnnnvvvv > all.txt 2>&1    ' the listing and the error both go to all.txt
+   ls errors.txt nnnnvvvv 2>&1 | sort       ' both streams go into the pipe
+   ls errors.txt nnnnvvvv > $a 2> $b        ' the listing goes to $a, the error to $b
+```
+
+Note: stdout and stderr are read separately, so with 2\>\&1 the text of the
+two streams may be mixed together in the order it arrives.
+
+#### !\> Save the Exit Code of a Command to a Variable
+
+!\> stores the exit code of the command it follows in a global variable,
+0 for success. In a pipe it belongs to the command it is written after.
+$? holds the exit code of the last command of the line.
+
+Example:
+
+```
+   ls errors.txt !> $r                ' $r is 0, ls found the file
+   ls nnnnvvvv 2> $e !> $r            ' $r is 2, the error message is in $e
+   ls nnnnvvvv !> $r | sort           ' $r is 2, the exit code of ls
+   ls nnnnvvvv | sort !> $r           ' $r is 0, the exit code of sort
+   ls nnnnvvvv 2> $e !> $r
+   If $r <> 0 Then Print "ls failed with";; $r
+```
+
 #### \|\< \|\> Pipe fitting output or input from multiple tasks/processes/functions
 
 These allow more that one input/output function/task to feed a command
@@ -1908,6 +1949,17 @@ It must write text to the std out
 Example:
  $j = "Print quote(\"hello\")"  'this stores program
  ? @j                            'this prints hello
+```
+In a sh style line write !@name (or ! @name) to run the variable as a
+command, also after :;. Write @name for a later stage of a pipe or
+after && or ||.
+A bare name is never looked up as a variable, so a global such as
+$mv = "x" does not hide the mv command.
+```
+ $c = "Print \"hi\""
+ !@c | tr a-z A-Z                'prints HI
+ echo abc | @c                   'prints hi
+ ls x || @c                      'prints hi when ls fails
 ```
 #### Parameters \$0-\$n and \$\#
 
