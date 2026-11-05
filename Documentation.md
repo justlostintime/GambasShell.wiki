@@ -312,35 +312,67 @@ See also\
 ### Documenting Built-Ins/Subs/Plugins
 
 The documentation for each built-in command and user function is located
-inside the script file for that function and uses the following syntax:
-```
-myssub() ' This one line will be printed in the help summary list
+inside the script file for that function. The help system reads these lines:
 
-''function description,,,
-'' more Details
+- The Sub line and every line starting with ''' make up the SYNOPSIS. They
+  are also the entry shown in the help summary list. Every sub should have at
+  least one ''' line.
+- Lines starting with '' make up the DESCRIPTION.
+- Lines starting with '''' are listed under SEE, for related commands.
+```
+Sub mysub(...) As Variant
+''' One line summary, shown in the help summary list
+''' a second ''' line continues the summary
+'' Full description of the sub
+'' more details
 '' more etc.........
+'''' othersub
 .....
-end
+End
 ```
 example:
 
 ```
-Sub jobs(Optional varname As String = "") As Boolean ' Job Control
-''  jobs <pid|on|off> prints a list of current background jobs
-''  Or turns job control ON or OFF
+Sub jobs(...) As Variant
+''' Job Control - list of current BG jobs
+'''               or turn job control on or off
+''jobs <pid|on|off> prints a list of current background jobs
+''          Or turns job control ON or OFF
 ''
-'' This lists all the jobs currently running for a user
-'' That is every instance of a task started by gsh for a user
-'' Default is all processes or provide a pid for specific task
-'' pid can equal ON for using job control
-'' or OFF (default) no job control
-'' job info can be accessed by Process
-'' using sharedmem["pid.p[processid]"] 
-'' example:
-'' sharedmem["pid.p098765"]
+''          This lists all the jobs currently running for a user
+''          The list includes every instance of a task started by gsh for a user
+''          The default is all user tasks or a pid can be provided for specific task
+''          The parameters:
+''                  -ON for turning on job control
+''                  -OFF for turning off job control
+''                  -Keep Keep information after reporting
 ....
 End
 ```
+### Stopping a Sub with Ctrl-C (system_break)
+
+Every sub gsh compiles has a public Boolean called **system_break**. gsh sets
+it to False when the sub starts, and to True when Ctrl-C is pressed while the
+sub runs. A sub with a long or endless loop must check system_break and return
+when it is set.
+
+The loop must also call Wait, because Ctrl-C only reaches gsh during a Wait. A
+loop that never waits can not be told about Ctrl-C.
+```
+Sub mywatch()
+''' Print the time every second until Ctrl-C
+  While Not system_break
+    Print Format(Now, "hh:nn:ss")
+    Wait 1
+  Wend
+  Print "stopped"
+End
+```
+If a sub does not check system_break and is still running, a second Ctrl-C
+stops it with a Terminated error. A sub compiled with Fast (JIT) is the
+exception: an error raised through JIT code would crash gsh, so a Fast sub is
+only told through system_break and must check it to be stopped.
+
 ### Overview of Interactive and Script Syntax
 
 All Gambas3 syntax and variable types are available with Linux cli
