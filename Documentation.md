@@ -2023,7 +2023,7 @@ statement, or put a ! in front to run the variable as a command:
  $c = "Print \"hi\""
  @c                              ' runs, nothing is shown
  ? @c & " more data"             ' prints hi more data
- !@c                             ' prints hi
+ !@c                             ' runs the variable as a separate process, prints hi
  echo {(@c)}                     ' prints hi
 ```
 #### Parameters \$0-\$n and \$\#
