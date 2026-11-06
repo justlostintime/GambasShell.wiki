@@ -1698,14 +1698,26 @@ replacepattern is the text to use to replace the matching entry.
 
 #### \`Linux cli\` Back Ticks - Execute cli and return exit code
 
-This will execute the linux command line and returns the exit code
-of the last command
+Back ticks run a linux command line from Gambas code and return the exit
+code of the last command, 0 when it worked. This may be used anywhere a
+Gambas function may be called.
 
-example:
+Example:
+```
+  if `ls / > $a` = 0 then print "the command worked\n" ; $a
+  print `ls /nofile 2> /dev/null`     ' prints 2, the exit code of ls
+```
 
-if \`ls / \> \$a\` = 0 then print " the command worked\\n" ; \$a
-
-This may be used Anywhere a gambas function may be called
+This is different from bash. In bash back ticks, and $(...), are command
+substitution: the command is run and its output text replaces the back
+ticks in the command line, so ls -d \`echo /tmp\` runs ls -d /tmp. gsh does
+not do this, back ticks inside the arguments of a command line are passed
+to the command as they are written. To use the output of a command in
+another command line, send it to a variable and use {(...)}:
+```
+  echo /tmp > $d
+  ls -d {(Trim($d))}                  ' runs ls -d /tmp
+```
 
 #### "\#{expression}"
 
