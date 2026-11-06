@@ -489,6 +489,27 @@ or
     print $b
   done
 ```
+Because each line is its own program, a declaration on a line by itself
+is gone before the next line runs. This is the same in a script as when
+typing at the prompt. A top level Dim shows a message, and a top level
+Public or Private variable is not seen by the following lines. Use a
+global $name, put the lines in a Begin or Do block, or write the code
+as a Class with the Public variables inside it:
+```
+  Class counter
+    Public Total As Integer
+    Public Sub Add(n As Integer)
+      Total += n
+    End
+  End Class
+
+  Begin
+    Dim c As New counter
+    c.Add(2)
+    c.Add(3)
+    Print "total="; c.Total      ' prints total=5
+  End
+```
 **Note**:If you make an error entering the code you can edit the whole block by simply entering:
 ```
   edit     ' with no parameters allows to change the last block of code entered
