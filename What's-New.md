@@ -94,7 +94,7 @@ Calls now return string[] one entry for each line returned
    $a = "for i as integer = 0 to 9\nprint i;;$0;;\nnext"
    ?? @a("This msg")
 outputs:
-   1 This msg 2 This msg 3 This msg 4 This msg 5 This msg 6 This msg 7 This msg 8 This msg 9 This msg
+   0 This msg 1 This msg 2 This msg 3 This msg 4 This msg 5 This msg 6 This msg 7 This msg 8 This msg 9 This msg
 ```
 ## Cleaner, hopefully more complete update process
 
@@ -153,12 +153,13 @@ name spaces which use the : to separate namespace from contained variables.
 ## Parameterized Alias format changed
 ```
 defined as :
-alias ifor()='for i as integer = 0 to &1:&2:next'
+alias ifor()='for i as integer = 0 to &1:;&2:;next'
 Used as:
-ifor(20,'print "this is an alias use";;i:print i+1')
+ifor(20,"print \"this is an alias use\";;i:;print i+1")
 Max of 20 parameters are allowed
-parameters may be enclosed in '..' for complex information and may contain other aliases
-colon is recognized in alias as statement separators.
+parameters may be enclosed in "..." for complex information and may contain other aliases
+:; is recognized in alias as statement separators.
+(Updated: this version used : and '..', a ' now always starts a comment.)
 ```
 ## lambda and parameterized lambda format update
 ```
@@ -170,8 +171,8 @@ begin
   print a
   end
 or with parameters:
-begin(parm1)
-  dim a as string = "This Parm"&param[0]
+begin("one")
+  dim a as string = "This Parm "&param[0]     ' prints This Parm one
   print a
   end
 ```

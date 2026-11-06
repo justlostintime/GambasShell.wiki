@@ -77,7 +77,7 @@ $a[1] = "more"                    ' this changes the second element of $a
 ? $a[1]
 
 ' this may be used to change a value in an object array, but is no longer required. Use the above method.
-$a = set("a","this",1)            ' this will update the value of the array, only supports 
+$a = set($a,"this",1)             ' this will update the value of the array, only supports 
                                   ' up to 3 dimensions
 
 ' Not any method which returns information about or from the array or object will work normally
