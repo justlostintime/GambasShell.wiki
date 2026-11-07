@@ -10,6 +10,8 @@ You can copy and paste any part of this directly into the gsh interactive shell
 ' gsh saves and loads it's context at the beginning and end of each shell session
 ' so defined variables and subroutines persist from invocation to invocation
 ' and the context is shared by default by all instances of a running gsh shell.
+' Two exceptions: $pwd, the current directory, belongs to each process, and $path and
+' the other variables kept in sync with the environment (setsync) belong to each session.
 ' These a similar to persistent bash or csh environment variables.
 
 ' The gsh Shell is not POSIX compliant, but in most cases single cli command lines are.
@@ -39,7 +41,8 @@ You can copy and paste any part of this directly into the gsh interactive shell
 ' These will be reloaded upon first reference to them in any context.
 '
 ' All gsh variables must start with a $, all linux environment variables are referenced 
-' with a reference to the env[] array. Example env!PWD to see the current directory.
+' with a reference to the env[] array. Example env!PWD to see the current directory,
+' $pwd is the same value: each gsh session has its own current directory.
 '
 ' The default system prompt is broken down into three parts
 ' 1 the current linux process id
