@@ -101,8 +101,8 @@ Gambas3 version 3.18.0 or greater
 **libreadline7** or greater version depending on your OS GNU readline and history libraries\
 **Libc6** or greater\
 **Libpthread-2.27** or greater\
-**gb.westwood-sharedmem** Component now included as par of GSH its self\
-**gb.scripter** Component now included as part of gsh it's self
+**gb.westwood-sharedmem** library now included as part of GSH install process.\
+**gb.scripter** library now included as part of gsh install process.
 
 Optionally the fortune app can be installed as the onstart() default
 startup will try to run it....
