@@ -1771,6 +1771,18 @@ A cd run this way does not change the directory of gsh.
    !cd /nodir || echo "cd failed"      ' prints cd failed
 ```
 
+A & at the end of the line runs the whole line in the background as one
+job, the same as in sh, not only its last command. gsh goes on to the next
+line at once, the parts of the line run in order in the job. A cd in the
+line only changes the directory of the job, not the directory of gsh.
+Inside a block a & at the end of a line with && or \|\| is an error.
+
+```
+   /usr/bin/sleep 5 && echo "done" &   ' gsh goes on, done is printed 5 seconds later
+   cd /tmp && pwd &                    ' prints /tmp, gsh stays in its directory
+   !( ls /tmp && echo "listed" ) &     ' a group of commands in the background
+```
+
 #### \|\< \|\> Pipe fitting output or input from multiple tasks/processes/functions
 
 These allow more that one input/output function/task to feed a command
