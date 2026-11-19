@@ -34,6 +34,9 @@ Gambas Shell (aka *gsh*) is a versatile command-line shell that operates similar
 * **Installation methods**
 
   * **AppImage** (easiest): Download and run `gsh-1.8.5-x86_64.AppImage` from the [release page](https://github.com/justlostintime/gsh/releases/tag/v1.8.5). It includes Gambas, so nothing else has to be installed.
+  * **Release packages**: Download the .deb from the [release page](https://github.com/justlostintime/gsh/releases/tag/v1.8.5) and install it with `sudo apt install ./<file>`:
+    [gsh_1.8.5-0ubuntu2_all.deb](https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu2_all.deb) for Ubuntu,
+    [gsh_1.8.5-2_all.deb](https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-2_all.deb) for Debian.
   * **Package installations**: For Debian/Ubuntu and derivatives, add the PPA via `curl … KEY.gpg` and `gsh.list`, then install with `apt install gsh`.
   * The older `gshinstall` approach is deprecated.
 
@@ -66,7 +69,7 @@ Gambas Shell (aka *gsh*) is a versatile command-line shell that operates similar
 | *State management* | Persistent variables/functions via in-memory DB   |
 | *Dynamic modules*  | Auto-load of plugins and scripts                  |
 | *Requirements*     | Gambas 3.21 >, necessary libs installed          |
-| *Install options*  | AppImage or PPA; old installer deprecated         |
+| *Install options*  | AppImage, .deb from the release page, or PPA; old installer deprecated |
 | *Setup*            | Profile templates, aliases, startup plugins       |
 | *Workflow tips*    | Use clearsubs, savesubs, reset image when needed  |
 | *Extras*           | Built-ins like browse, google, clipboard commands |
