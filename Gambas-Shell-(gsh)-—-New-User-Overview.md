@@ -28,7 +28,7 @@ Gambas Shell (aka *gsh*) is a versatile command-line shell that operates similar
 
 ### System Requirements & Installation
 
-* **Gambas Shell version 1.7.2.07(gsh)**
+* **Gambas Shell version 1.8.5 (gsh)**
   Requires **Gambas 3.21 or newer**, including components like `gambas3-runtime`, `gambas3-dev-tools`, `gambas3-scripter`, `gambas3-gb.highlight`, `gambas3-gb-args`, among others.
 
 * **Installation methods**
