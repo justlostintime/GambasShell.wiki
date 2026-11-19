@@ -529,6 +529,13 @@ as a Class with the Public variables inside it:
 ```
   edit     ' with no parameters allows to change the last block of code entered
 ```
+edit can also be typed before the block is finished. The editor gets every
+line typed so far. When it closes, the edited lines are shown with the prompt
+and indent as they are read, as if typed. If the block is complete it runs, if
+not, the prompt waits at the indent of the open block for the rest of it.
+
+Ctrl-C while typing a line drops that line. Inside a block it leaves the whole
+block.
 ### gsh Command Line Parameters
 ```
   -h --help Displays the list of options.
@@ -1293,8 +1300,13 @@ time gsh starts, and it is run when the image is first created, or after
 \$profile is set to false. Do not put your own definitions in it, use .gshrc.
 
 When a new release of gsh installs a newer profile.gsh, the new version is
-copied to \~/vars/profile.gsh.new and gsh tells you about it at startup. Run
-the update command to start using it.
+copied to \~/vars/profile.gsh.new and gsh tells you about it at startup. When
+a new version of gsh is installed, gsh also tells you at startup, because the
+subs and classes cached in the image were compiled from the old version. Run
+the update command in either case. It clears the cached subs, classes and
+structs, asking whether to save each sub you changed, loads the new
+profile.gsh if there is one, and then gsh restarts itself in the same
+terminal. Exit any other gsh sessions first.
 
 ### .gshrc contains all user specific definitions
 
