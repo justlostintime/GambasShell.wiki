@@ -6,10 +6,15 @@ It runs on Ubuntu 22.04, 24.04 and 26.04, Debian 13 and Fedora 44 without Gambas
    chmod +x gsh-1.8.5-x86_64.AppImage
    ./gsh-1.8.5-x86_64.AppImage
 ```
-The .deb package is on the same [release page](https://github.com/justlostintime/gsh/releases/tag/v1.8.5):
+The .deb packages are on the same [release page](https://github.com/justlostintime/gsh/releases/tag/v1.8.5), for Ubuntu:
 ```
    curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu2_all.deb
    sudo apt install ./gsh_1.8.5-0ubuntu2_all.deb
+```
+and for Debian:
+```
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-2_all.deb
+   sudo apt install ./gsh_1.8.5-2_all.deb
 ```
 Changes for the AppImage:
 - readline is loaded as libreadline.so.8; libreadline.so only exists when the -dev package is installed
