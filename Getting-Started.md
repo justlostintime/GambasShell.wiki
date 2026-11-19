@@ -1,4 +1,25 @@
 # Getting started, How to use gsh
+
+## Installing gsh
+Release 1.8.5 is on the [release page](https://github.com/justlostintime/gsh/releases/tag/v1.8.5).
+To try gsh without installing anything, use the AppImage, it includes Gambas:
+```
+curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh-1.8.5-x86_64.AppImage
+chmod +x gsh-1.8.5-x86_64.AppImage
+./gsh-1.8.5-x86_64.AppImage
+```
+To install gsh, and to make it your default shell, use the .deb package. For Ubuntu:
+```
+curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu2_all.deb
+sudo apt install ./gsh_1.8.5-0ubuntu2_all.deb
+```
+For Debian:
+```
+curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-2_all.deb
+sudo apt install ./gsh_1.8.5-2_all.deb
+```
+
+## Using gsh
 You can copy and paste any part of this directly into the gsh interactive shell
 ```
 '
