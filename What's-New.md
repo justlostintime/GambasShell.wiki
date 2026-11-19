@@ -1,3 +1,27 @@
+## Update 1.8.5 The AppImage runs without Gambas installed
+The 1.8.5 AppImage contains the Gambas runtime, the SharedMem and Scripter libraries, readline, less, html2text and dash.
+It runs on Ubuntu 22.04, 24.04 and 26.04, Debian 13 and Fedora 44 without Gambas installed.
+```
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh-1.8.5-x86_64.AppImage
+   chmod +x gsh-1.8.5-x86_64.AppImage
+   ./gsh-1.8.5-x86_64.AppImage
+```
+The .deb package is on the same [release page](https://github.com/justlostintime/gsh/releases/tag/v1.8.5):
+```
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu2_all.deb
+   sudo apt install ./gsh_1.8.5-0ubuntu2_all.deb
+```
+Changes for the AppImage:
+- readline is loaded as libreadline.so.8; libreadline.so only exists when the -dev package is installed
+- the system subs, classes and structures are found inside the AppImage, through `$APPDIR`
+- Shell uses the bundled dash inside the AppImage, so gbc3 and the other bundled programs are found
+- a sub run as a command in a pipe (`!mysub | cat`), runvar and `@var(...)` start the bundled gsh
+- help and Gambas help use the bundled less and html2text
+- Gambas help also works with html2text 2.x (Debian 13)
+- the .deb packages depend on less and libreadline-dev
+- the AppImage is built for Ubuntu 24.04 with the Gambas master repository, see
+  [Building the AppImage](https://github.com/justlostintime/GambasShell/wiki/Documentation#building-the-appimage)
+
 ## Update 1.7.2.07 Provided optimizations, fixes and highlighting. 
 ![example of text highlighting](https://github.com/justlostintime/GambasShell/blob/master/Screenshot%20at%202026-09-20%2015-28-04.png)
 <br>You can run a sample from the appimage:

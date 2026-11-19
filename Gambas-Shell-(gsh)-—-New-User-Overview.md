@@ -33,7 +33,7 @@ Gambas Shell (aka *gsh*) is a versatile command-line shell that operates similar
 
 * **Installation methods**
 
-  * **AppImage** (easiest): Download and run `gsh.appimage` (e.g. version 1.7.2.07 as of September 20, 2026).
+  * **AppImage** (easiest): Download and run `gsh-1.8.5-x86_64.AppImage` from the [release page](https://github.com/justlostintime/gsh/releases/tag/v1.8.5). It includes Gambas, so nothing else has to be installed.
   * **Package installations**: For Debian/Ubuntu and derivatives, add the PPA via `curl … KEY.gpg` and `gsh.list`, then install with `apt install gsh`.
   * The older `gshinstall` approach is deprecated.
 

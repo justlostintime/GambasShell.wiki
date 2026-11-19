@@ -33,6 +33,16 @@ The development of this shell started as an interactive test program. It has now
 
 Enjoy! 
 
+# **UPDATE 11/19/2026
+Release 1.8.5 is available as a .deb and as an AppImage on the [release page](https://github.com/justlostintime/gsh/releases/tag/v1.8.5).
+The AppImage runs without Gambas installed:
+```
+curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh-1.8.5-x86_64.AppImage
+chmod +x gsh-1.8.5-x86_64.AppImage
+./gsh-1.8.5-x86_64.AppImage
+```
+You must install the native package in order to make gsh your default shell.
+
 # **UPDATE 09/20/2026 
 
 Release 1.7.2.07 is now available, with many new and improved features such as highlighting, many bugs and speed improvements.<br>
