@@ -41,7 +41,16 @@ curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh-1.8.
 chmod +x gsh-1.8.5-x86_64.AppImage
 ./gsh-1.8.5-x86_64.AppImage
 ```
-You must install the native package in order to make gsh your default shell.
+You must install the native package in order to make gsh your default shell. For Ubuntu:
+```
+curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu2_all.deb
+sudo apt install ./gsh_1.8.5-0ubuntu2_all.deb
+```
+For Debian:
+```
+curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-2_all.deb
+sudo apt install ./gsh_1.8.5-2_all.deb
+```
 
 # **UPDATE 09/20/2026 
 
