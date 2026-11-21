@@ -18,7 +18,7 @@
 One of it's extended features is the ability to share data between running processes and to store the state and environment between invocations.
 Interactively functions can be created and tested individually. And later compiled into a single Gambas script.
 
-Gsh required Gambas version >= 3.18.0 or the Stable  build be installed as it’s base Gambas release.
+Gsh requires Gambas version >= 3.22 be installed as it’s base Gambas release.
 
 Some of the differences are that redirection is to and from Global variable or functions as well as files. These variable work through an in memory database. Global variables  may be loaded and saved to from files. The functions may open and feed data from a file for example.
 

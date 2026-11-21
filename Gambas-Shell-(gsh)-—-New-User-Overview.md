@@ -29,7 +29,7 @@ Gambas Shell (aka *gsh*) is a versatile command-line shell that operates similar
 ### System Requirements & Installation
 
 * **Gambas Shell version 1.8.5 (gsh)**
-  Requires **Gambas 3.21 or newer**, including components like `gambas3-runtime`, `gambas3-dev-tools`, `gambas3-scripter`, `gambas3-gb.highlight`, `gambas3-gb-args`, among others.
+  Requires **Gambas 3.22 or newer**, including components like `gambas3-runtime`, `gambas3-dev-tools`, `gambas3-scripter`, `gambas3-gb.highlight`, `gambas3-gb-args`, among others.
 
 * **Installation methods**
 
@@ -68,7 +68,7 @@ Gambas Shell (aka *gsh*) is a versatile command-line shell that operates similar
 | *Shell language*   | Gambas 3 BASIC + shell features                   |
 | *State management* | Persistent variables/functions via in-memory DB   |
 | *Dynamic modules*  | Auto-load of plugins and scripts                  |
-| *Requirements*     | Gambas 3.21 >, necessary libs installed          |
+| *Requirements*     | Gambas 3.22 >, necessary libs installed          |
 | *Install options*  | AppImage, .deb from the release page, or PPA; old installer deprecated |
 | *Setup*            | Profile templates, aliases, startup plugins       |
 | *Workflow tips*    | Use clearsubs, savesubs, reset image when needed  |

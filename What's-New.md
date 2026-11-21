@@ -1,6 +1,6 @@
 ## Update 1.8.5 The AppImage runs without Gambas installed
 The 1.8.5 AppImage contains the Gambas runtime, the SharedMem and Scripter libraries, readline, less, html2text and dash.
-It runs on Ubuntu 22.04, 24.04 and 26.04, Debian 13 and Fedora 44 without Gambas installed.
+It runs on Ubuntu 22.04, 24.04 and 26.04, Debian 13 and Fedora 44 without Gambas installed. The .deb packages need Gambas 3.22 or later.
 ```
    curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh-1.8.5-x86_64.AppImage
    chmod +x gsh-1.8.5-x86_64.AppImage
@@ -26,6 +26,11 @@ Changes for the AppImage:
 - the .deb packages depend on less and libreadline-dev
 - the AppImage is built for Ubuntu 24.04 with the Gambas master repository, see
   [Building the AppImage](https://github.com/justlostintime/GambasShell/wiki/Documentation#building-the-appimage)
+
+Libraries in the [PPA](https://github.com/justlostintime/ppa), packaged for every distribution:
+- westwood-sharedmem 3.24.26, included in gsh
+- westwood-gb-scripter 3.22.3, included in gsh, finds its libraries inside the AppImage
+- westwood-shmmem 2.4.1, see the [ShmMem wiki](https://github.com/justlostintime/shmmem/wiki)
 
 Other fixes:
 - a sub defined inside a `{ ... }` block is part of the program built for the block, it is not added to the shell
