@@ -27,6 +27,9 @@ Changes for the AppImage:
 - the AppImage is built for Ubuntu 24.04 with the Gambas master repository, see
   [Building the AppImage](https://github.com/justlostintime/GambasShell/wiki/Documentation#building-the-appimage)
 
+Other fixes:
+- a sub defined inside a `{ ... }` block is part of the program built for the block, it is not added to the shell
+
 ## Update 1.7.2.07 Provided optimizations, fixes and highlighting. 
 ![example of text highlighting](https://github.com/justlostintime/GambasShell/blob/master/Screenshot%20at%202026-09-20%2015-28-04.png)
 <br>You can run a sample from the appimage:
