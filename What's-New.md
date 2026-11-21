@@ -1,6 +1,6 @@
 ## Update 1.8.5 The AppImage runs without Gambas installed
 The 1.8.5 AppImage contains the Gambas runtime, the SharedMem and Scripter libraries, readline, less and dash.
-It runs on Ubuntu 22.04, 24.04 and 26.04, Debian 13, Fedora 44, Mageia 9, Arch Linux, openSUSE Leap 15.6 and Tumbleweed, and Slackware 15.0 without Gambas installed. The .deb packages need Gambas 3.22 or later.
+It runs on Ubuntu 22.04, 24.04 and 26.04, Debian 13, Fedora 44, Mageia 9, Arch Linux, openSUSE Leap 15.6 and Tumbleweed, and Slackware 15.0 without Gambas installed. The packages need Gambas 3.22 or later; they were tested on Ubuntu 24.04, Fedora 44 and openSUSE Leap 15.6 and Tumbleweed. Mageia 9 only has Gambas 3.18, use the AppImage there.
 ```
    curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh-1.8.5-x86_64.AppImage
    chmod +x gsh-1.8.5-x86_64.AppImage
@@ -17,13 +17,14 @@ and for Debian:
    sudo apt install ./gsh_1.8.5-2_all.deb
 ```
 Changes for the AppImage:
-- readline is loaded as libreadline.so.8; libreadline.so only exists when the -dev package is installed
+- readline is loaded as libreadline.so, so any readline version works (readline 7 on openSUSE Leap 15.6); the AppImage includes it
 - the system subs, classes and structures are found inside the AppImage, through `$APPDIR`
 - Shell uses the bundled dash inside the AppImage, so gbc3 and the other bundled programs are found
 - a sub run as a command in a pipe (`!mysub | cat`), runvar and `@var(...)` start the bundled gsh
 - help uses the bundled less
 - Gambas help needs the system CA certificates; on minimal Ubuntu, Debian and Slackware installs, install `ca-certificates`
-- the packages depend on less and the readline 8 library (libreadline8), the .deb packages also on ca-certificates
+- the packages depend on less, on the readline development package that provides libreadline.so (libreadline-dev, readline-devel,
+  lib64readline-devel on Mageia) and on gambas3-dev-tools (gambas3-devel on Mageia) for the gbc3 compiler; the .deb packages also on ca-certificates
 - the AppImage is built for Ubuntu 24.04 with the Gambas master repository, see
   [Building the AppImage](https://github.com/justlostintime/GambasShell/wiki/Documentation#building-the-appimage)
 
@@ -32,10 +33,15 @@ Libraries in the [PPA](https://github.com/justlostintime/ppa), packaged for ever
 - westwood-gb-scripter 3.22.3, included in gsh, finds its libraries inside the AppImage
 - westwood-shmmem 2.4.1, see the [ShmMem wiki](https://github.com/justlostintime/shmmem/wiki)
 
+The gsh package contains the same library files, install gsh or the separate library packages, not both.
+
 Other fixes:
 - Gambas help pages are converted to text by gsh itself, with the gb.xml.html component: html2text is no longer needed,
   the different html2text programs of Fedora, openSUSE and Arch Linux did not work
 - a sub defined inside a `{ ... }` block is part of the program built for the block, it is not added to the shell
+- the Fedora, Mageia and openSUSE packages work: gsh installs its libraries in /usr/lib/gambas3/westwood on every system
+  and loads them by their full path, Gambas on these systems only searches /usr/lib64/gambas3; the rpm packages no longer
+  claim /usr/lib, which Fedora refused
 
 ## Update 1.7.2.07 Provided optimizations, fixes and highlighting. 
 ![example of text highlighting](https://github.com/justlostintime/GambasShell/blob/master/Screenshot%20at%202026-09-20%2015-28-04.png)
