@@ -36,8 +36,9 @@ Libraries in the [PPA](https://github.com/justlostintime/ppa), packaged for ever
 The gsh package contains the same library files, install gsh or the separate library packages, not both.
 
 Other fixes:
-- Gambas help pages are converted to text by gsh itself, with the gb.xml.html component: html2text is no longer needed,
-  the different html2text programs of Fedora, openSUSE and Arch Linux did not work
+- Gambas help pages are converted to text by the new `htmltotext` sub, with the gb.xml.html component: html2text is no
+  longer needed, the different html2text programs of Fedora, openSUSE and Arch Linux did not work. Other subs can call it,
+  `HtmlToText(sHtml, Width)`, and `gethtmlastext` uses it too
 - a sub defined inside a `{ ... }` block is part of the program built for the block, it is not added to the shell
 - the Fedora, Mageia and openSUSE packages work: gsh installs its libraries in /usr/lib/gambas3/westwood on every system
   and loads them by their full path, Gambas on these systems only searches /usr/lib64/gambas3; the rpm packages no longer
