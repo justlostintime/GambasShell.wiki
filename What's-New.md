@@ -35,6 +35,17 @@ Libraries in the [PPA](https://github.com/justlostintime/ppa), packaged for ever
 
 The gsh package contains the same library files, install gsh or the separate library packages, not both.
 
+The line being typed is coloured as it is typed:
+- Gambas code with the Gambas highlighter, command lines with the shell highlighter; on a line with several commands
+  separated by `:;` each part has its own colours
+- only colours are added, the characters stay as typed; long lines that wrap, vi and emacs editing, completion and
+  history all work with the colours
+- on by default, `$usehighlight` is private to each session: `$usehighlight = false` turns it off for one session, set it
+  in onstart to change it for every session, see
+  [Highlighting as you type](https://github.com/justlostintime/GambasShell/wiki/Documentation#highlighting-as-you-type)
+- the escape sequences of the prompt are marked for readline, so long lines are edited correctly with a coloured prompt;
+  `set horizontal-scroll-mode on` in .inputrc is no longer needed
+
 Other fixes:
 - Gambas help pages are converted to text by the new `htmltotext` sub, with the gb.xml.html component: html2text is no
   longer needed, the different html2text programs of Fedora, openSUSE and Arch Linux did not work. Other subs can call it,
