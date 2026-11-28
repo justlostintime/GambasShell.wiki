@@ -8,13 +8,13 @@ It runs on Ubuntu 22.04, 24.04 and 26.04, Debian 13, Fedora 44, Mageia 9, Arch L
 ```
 The .deb packages are on the same [release page](https://github.com/justlostintime/gsh/releases/tag/v1.8.5), for Ubuntu:
 ```
-   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu3_all.deb
-   sudo apt install ./gsh_1.8.5-0ubuntu3_all.deb
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu4_all.deb
+   sudo apt install ./gsh_1.8.5-0ubuntu4_all.deb
 ```
 and for Debian:
 ```
-   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-3_all.deb
-   sudo apt install ./gsh_1.8.5-3_all.deb
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-4_all.deb
+   sudo apt install ./gsh_1.8.5-4_all.deb
 ```
 Changes for the AppImage:
 - readline is loaded as libreadline.so, so any readline version works (readline 7 on openSUSE Leap 15.6); the AppImage includes it
@@ -45,6 +45,7 @@ The line being typed is coloured as it is typed:
   [Highlighting as you type](https://github.com/justlostintime/GambasShell/wiki/Documentation#highlighting-as-you-type)
 - the escape sequences of the prompt are marked for readline, so long lines are edited correctly with a coloured prompt;
   `set horizontal-scroll-mode on` in .inputrc is no longer needed
+- the end of a block, such as `End If`, `Next` or `Wend`, is redrawn at the indent of the block it closes (package revision 4)
 
 Other fixes:
 - Gambas help pages are converted to text by the new `htmltotext` sub, with the gb.xml.html component: html2text is no
