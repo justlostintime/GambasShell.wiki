@@ -8,13 +8,13 @@ It runs on Ubuntu 22.04, 24.04 and 26.04, Debian 13, Fedora 44, Mageia 9, Arch L
 ```
 The .deb packages are on the same [release page](https://github.com/justlostintime/gsh/releases/tag/v1.8.5), for Ubuntu:
 ```
-   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu2_all.deb
-   sudo apt install ./gsh_1.8.5-0ubuntu2_all.deb
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu3_all.deb
+   sudo apt install ./gsh_1.8.5-0ubuntu3_all.deb
 ```
 and for Debian:
 ```
-   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-2_all.deb
-   sudo apt install ./gsh_1.8.5-2_all.deb
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-3_all.deb
+   sudo apt install ./gsh_1.8.5-3_all.deb
 ```
 Changes for the AppImage:
 - readline is loaded as libreadline.so, so any readline version works (readline 7 on openSUSE Leap 15.6); the AppImage includes it
