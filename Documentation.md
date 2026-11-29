@@ -334,30 +334,24 @@ Gambas keyword pages are read from the Gambas wiki and converted to text by the 
 which uses the gb.xml.html component. Any sub can call it: `HtmlToText(sHtml, Width)` returns the page as text,
 wrapped at Width columns (80 if left out).
 
-If more than one match is found the user is prompted to enter the number
-next to the correct selection.
+If more than one match is found a list of them is shown: move the highlight with Up and Down
+(PageUp, PageDown, Home and End jump), or type the number next to the entry, then press Enter.
+Esc, q or Ctrl-C cancel. When the input is not a terminal the numbered list is printed and a
+number is read.
 
 #### Example Help session
 ```
 > Help var
 
-Please select Choice using number
-0) CVariant
-1) Local Variable Declaration
-2) VarPtr
-3) Variable
-4) Variable Declaration
-5) Variant[]
-6) lvars
-7) runvar
-8) vardel
-9) varrd
-10) varread
-11) varstat
-12) varwr
-13) varwrite
-
-  > 2
+Please select a choice
+Up/Down and Enter, or the number and Enter; Esc cancels
+  0) CVariant
+  1) Local Variable Declaration
+> 2) VarPtr
+  3) Variable
+  ...
+  13) varwrite
+  2 of 0-13
 ```
 Output is display as a full text screen as follows:
 
@@ -2624,7 +2618,7 @@ Jobs that are no longer running are removed after they are listed.\
 
 #### lclass \<GlobalClassname\> - Prints a list of global classes.
 
-Prints the content of specific class if name is provided.\
+Prints the content of specific class if name is provided, indented, highlighted, with a comment line naming it and its file.\
 Function lclass(\<classname\>).\
 Command lclass \<classname\>\
 Returns 'true' if found, 'false' otherwise.\
@@ -2687,7 +2681,7 @@ This is the Gambas classes collection for the current application
 
 #### lsubs \<GlobalSubName\> - Prints a list of global functions, subs, procs
 
-Prints the content of function if name is provided.\
+Prints the content of function if name is provided, indented, highlighted, with a comment line naming it and its file.\
 Function lsubs(\<subname\>)\
 Command lsubs \<subname\>\
 Returns 'true' if found, false otherwise.\

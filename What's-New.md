@@ -50,6 +50,9 @@ The line being typed is coloured as it is typed:
 - resizing the window while you type no longer draws a second prompt on the same line (package revision 6)
 - varwatch, installed in /usr/share/gsh/scripts, redraws the whole screen at the new size when the terminal is resized, see [varwatch](https://github.com/justlostintime/GambasShell/wiki/Documentation#varwatch-watch-the-shared-variables-live) (package revision 7)
 - programs started from gsh get the size of the terminal after a resize: gsh and readline no longer export LINES and COLUMNS, which ncurses programs such as varwatch and htop took over the real size; varwatch redraws once the size settles and works on narrow screens (package revision 8)
+- highlighted listings use the terminal's own foreground and background colours instead of the theme's black (package revision 8)
+- `list`, `lsubs` and `lclass` print the code indented the way the IDE does, under a comment line naming the sub or class and its file; `list` with no name shows only the last program, not every lambda before it (package revision 8)
+- when `help` finds several matches, choose one with Up/Down and Enter or type its number, see [Help System](https://github.com/justlostintime/GambasShell/wiki/Documentation#help-system---gambasgshlinux-cli-combined) (package revision 8)
 
 Other fixes:
 - Gambas help pages are converted to text by the new `htmltotext` sub, with the gb.xml.html component: html2text is no
