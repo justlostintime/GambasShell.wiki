@@ -2837,8 +2837,10 @@ The screen shows:
   with the time
 
 Values are read again 4 times a second for the rows on the screen and every
-2 seconds for all of them. A resize of the terminal redraws the whole
-screen at the new size.
+2 seconds for all of them. While the terminal is being resized nothing is
+drawn: a second after the size stops changing, the whole screen is drawn
+again at the new size. On a narrow or short terminal the columns get
+narrower and the event log shows fewer lines.
 
 Keys: q, Esc, Ctrl-C or Ctrl-D quit; Up, Down, PageUp, PageDown and Home
 scroll the table; c clears the event log.
