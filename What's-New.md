@@ -8,13 +8,13 @@ It runs on Ubuntu 22.04, 24.04 and 26.04, Debian 13, Fedora 44, Mageia 9, Arch L
 ```
 The .deb packages are on the same [release page](https://github.com/justlostintime/gsh/releases/tag/v1.8.5), for Ubuntu:
 ```
-   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu7_all.deb
-   sudo apt install ./gsh_1.8.5-0ubuntu7_all.deb
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu8_all.deb
+   sudo apt install ./gsh_1.8.5-0ubuntu8_all.deb
 ```
 and for Debian:
 ```
-   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-7_all.deb
-   sudo apt install ./gsh_1.8.5-7_all.deb
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-8_all.deb
+   sudo apt install ./gsh_1.8.5-8_all.deb
 ```
 Changes for the AppImage:
 - readline is loaded as libreadline.so, so any readline version works (readline 7 on openSUSE Leap 15.6); the AppImage includes it
@@ -49,6 +49,7 @@ The line being typed is coloured as it is typed:
 - upgrading from a version before 1.8.5: highlighting was stored as off, run `update` after installing to load the new profile, which turns it on for every session (package revision 5)
 - resizing the window while you type no longer draws a second prompt on the same line (package revision 6)
 - varwatch, installed in /usr/share/gsh/scripts, redraws the whole screen at the new size when the terminal is resized, see [varwatch](https://github.com/justlostintime/GambasShell/wiki/Documentation#varwatch-watch-the-shared-variables-live) (package revision 7)
+- programs started from gsh get the size of the terminal after a resize: gsh and readline no longer export LINES and COLUMNS, which ncurses programs such as varwatch and htop took over the real size; varwatch redraws once the size settles and works on narrow screens (package revision 8)
 
 Other fixes:
 - Gambas help pages are converted to text by the new `htmltotext` sub, with the gb.xml.html component: html2text is no

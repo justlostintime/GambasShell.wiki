@@ -10,13 +10,13 @@ chmod +x gsh-1.8.5-x86_64.AppImage
 ```
 To install gsh, and to make it your default shell, use the .deb package. For Ubuntu:
 ```
-curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu7_all.deb
-sudo apt install ./gsh_1.8.5-0ubuntu7_all.deb
+curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu8_all.deb
+sudo apt install ./gsh_1.8.5-0ubuntu8_all.deb
 ```
 For Debian:
 ```
-curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-7_all.deb
-sudo apt install ./gsh_1.8.5-7_all.deb
+curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-8_all.deb
+sudo apt install ./gsh_1.8.5-8_all.deb
 ```
 
 ## Using gsh
