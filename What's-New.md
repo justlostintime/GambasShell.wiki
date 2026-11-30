@@ -56,6 +56,7 @@ The line being typed is coloured as it is typed:
 - with newer Gambas versions, where `RegExp.Match` only matches at the start of the string, highlighting as you type again leaves lines with tabs, control or wide characters alone, and `name(` after a sub in a sh style line is reported again (package revision 8)
 - varwatch_gui, installed next to varwatch, shows the shared variables in a window with a filter, sorting by any column and the whole value on a double click, see [varwatch_gui](https://github.com/justlostintime/GambasShell/wiki/Documentation#varwatch_gui-watch-the-shared-variables-in-a-window); varwatch and varwatch_gui start with `#!/usr/bin/env -S gsh -u --` (package revision 8)
 - killing a script started by `gsh -u`, the first line of compiled scripts, ends the script too: gsh -u passes SIGTERM, SIGHUP, SIGINT and SIGQUIT on to it, before the script went on running (package revision 8)
+- `restart` clears the cached subs and classes and starts gsh again in the same terminal, so subs and classes changed on disk are compiled again without leaving gsh, see [restart](https://github.com/justlostintime/GambasShell/wiki/Documentation#restart-clears-the-cached-subs-and-classes-and-starts-gsh-again-in-place)
 
 Other fixes:
 - Gambas help pages are converted to text by the new `htmltotext` sub, with the gb.xml.html component: html2text is no
