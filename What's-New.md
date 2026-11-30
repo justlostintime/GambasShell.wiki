@@ -52,7 +52,8 @@ The line being typed is coloured as it is typed:
 - programs started from gsh get the size of the terminal after a resize: gsh and readline no longer export LINES and COLUMNS, which ncurses programs such as varwatch and htop took over the real size; varwatch redraws once the size settles and works on narrow screens (package revision 8)
 - highlighted listings use the terminal's own foreground and background colours instead of the theme's black (package revision 8)
 - `list`, `lsubs` and `lclass` print the code indented the way the IDE does, under a comment line naming the sub or class and its file; `list` with no name shows only the last program, not every lambda before it (package revision 8)
-- when `help` finds several matches, choose one with Up/Down and Enter or type its number, see [Help System](https://github.com/justlostintime/GambasShell/wiki/Documentation#help-system---gambasgshlinux-cli-combined) (package revision 8)
+- when `help` finds several matches, choose one with Up/Down and Enter or type its number, Esc goes back to the prompt, see [Help System](https://github.com/justlostintime/GambasShell/wiki/Documentation#help-system---gambasgshlinux-cli-combined) (package revision 8)
+- with newer Gambas versions, where `RegExp.Match` only matches at the start of the string, highlighting as you type again leaves lines with tabs, control or wide characters alone, and `name(` after a sub in a sh style line is reported again (package revision 8)
 
 Other fixes:
 - Gambas help pages are converted to text by the new `htmltotext` sub, with the gb.xml.html component: html2text is no
