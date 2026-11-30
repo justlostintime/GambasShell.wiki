@@ -54,6 +54,8 @@ The line being typed is coloured as it is typed:
 - `list`, `lsubs` and `lclass` print the code indented the way the IDE does, under a comment line naming the sub or class and its file; `list` with no name shows only the last program, not every lambda before it (package revision 8)
 - when `help` finds several matches, choose one with Up/Down and Enter or type its number, Esc goes back to the prompt, see [Help System](https://github.com/justlostintime/GambasShell/wiki/Documentation#help-system---gambasgshlinux-cli-combined) (package revision 8)
 - with newer Gambas versions, where `RegExp.Match` only matches at the start of the string, highlighting as you type again leaves lines with tabs, control or wide characters alone, and `name(` after a sub in a sh style line is reported again (package revision 8)
+- varwatch_gui, installed next to varwatch, shows the shared variables in a window with a filter, sorting by any column and the whole value on a double click, see [varwatch_gui](https://github.com/justlostintime/GambasShell/wiki/Documentation#varwatch_gui-watch-the-shared-variables-in-a-window); varwatch and varwatch_gui start with `#!/usr/bin/env -S gsh -u --` (package revision 8)
+- killing a script started by `gsh -u`, the first line of compiled scripts, ends the script too: gsh -u passes SIGTERM, SIGHUP, SIGINT and SIGQUIT on to it, before the script went on running (package revision 8)
 
 Other fixes:
 - Gambas help pages are converted to text by the new `htmltotext` sub, with the gb.xml.html component: html2text is no
