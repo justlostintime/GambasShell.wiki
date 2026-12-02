@@ -57,6 +57,7 @@ The line being typed is coloured as it is typed:
 - varwatch_gui, installed next to varwatch, shows the shared variables in a window with a filter, sorting by any column and the whole value on a double click, see [varwatch_gui](https://github.com/justlostintime/GambasShell/wiki/Documentation#varwatch_gui-watch-the-shared-variables-in-a-window); varwatch and varwatch_gui start with `#!/usr/bin/env -S gsh -u --` (package revision 8)
 - killing a script started by `gsh -u`, the first line of compiled scripts, ends the script too: gsh -u passes SIGTERM, SIGHUP, SIGINT and SIGQUIT on to it, before the script went on running (package revision 8)
 - `restart` clears the cached subs and classes and starts gsh again in the same terminal, so subs and classes changed on disk are compiled again without leaving gsh, see [restart](https://github.com/justlostintime/GambasShell/wiki/Documentation#restart-clears-the-cached-subs-and-classes-and-starts-gsh-again-in-place)
+- varwatch_tray puts an icon in the desktop panel's notification area: a click opens varwatch_gui, another closes it, its menu can start it with the desktop, see [varwatch_tray](https://github.com/justlostintime/GambasShell/wiki/Documentation#varwatch_tray-varwatch_gui-from-the-panel) (package revision 8)
 
 Other fixes:
 - Gambas help pages are converted to text by the new `htmltotext` sub, with the gb.xml.html component: html2text is no
