@@ -8,13 +8,13 @@ It runs on Ubuntu 22.04, 24.04 and 26.04, Debian 13, Fedora 44, Mageia 9, Arch L
 ```
 The .deb packages are on the same [release page](https://github.com/justlostintime/gsh/releases/tag/v1.8.5), for Ubuntu:
 ```
-   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu9_all.deb
-   sudo apt install ./gsh_1.8.5-0ubuntu9_all.deb
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu10_all.deb
+   sudo apt install ./gsh_1.8.5-0ubuntu10_all.deb
 ```
 and for Debian:
 ```
-   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-9_all.deb
-   sudo apt install ./gsh_1.8.5-9_all.deb
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-10_all.deb
+   sudo apt install ./gsh_1.8.5-10_all.deb
 ```
 Changes for the AppImage:
 - readline is loaded as libreadline.so, so any readline version works (readline 7 on openSUSE Leap 15.6); the AppImage includes it
@@ -59,6 +59,7 @@ The line being typed is coloured as it is typed:
 - `restart` clears the cached subs and classes and starts gsh again in the same terminal, so subs and classes changed on disk are compiled again without leaving gsh, see [restart](https://github.com/justlostintime/GambasShell/wiki/Documentation#restart-clears-the-cached-subs-and-classes-and-starts-gsh-again-in-place)
 - varwatch_tray puts an icon in the desktop panel's notification area: a click opens varwatch_gui, another closes it, the package starts it at login, its menu turns that off for one user, see [varwatch_tray](https://github.com/justlostintime/GambasShell/wiki/Documentation#varwatch_tray-varwatch_gui-from-the-panel) (package revision 9)
 - varwatch and varwatch_gui work before any gsh runs: they make the segment the way gsh does and load gsh's image, a gsh started later finds its variables, see [varwatch](https://github.com/justlostintime/GambasShell/wiki/Documentation#varwatch-watch-the-shared-variables-live) (package revision 9)
+- the varwatch_tray right click menu shows in the desktop panel: it is exported over DBus, before the panel showed no menu (package revision 10)
 
 Other fixes:
 - Gambas help pages are converted to text by the new `htmltotext` sub, with the gb.xml.html component: html2text is no
