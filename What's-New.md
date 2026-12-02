@@ -8,13 +8,13 @@ It runs on Ubuntu 22.04, 24.04 and 26.04, Debian 13, Fedora 44, Mageia 9, Arch L
 ```
 The .deb packages are on the same [release page](https://github.com/justlostintime/gsh/releases/tag/v1.8.5), for Ubuntu:
 ```
-   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu8_all.deb
-   sudo apt install ./gsh_1.8.5-0ubuntu8_all.deb
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu9_all.deb
+   sudo apt install ./gsh_1.8.5-0ubuntu9_all.deb
 ```
 and for Debian:
 ```
-   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-8_all.deb
-   sudo apt install ./gsh_1.8.5-8_all.deb
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-9_all.deb
+   sudo apt install ./gsh_1.8.5-9_all.deb
 ```
 Changes for the AppImage:
 - readline is loaded as libreadline.so, so any readline version works (readline 7 on openSUSE Leap 15.6); the AppImage includes it
@@ -57,7 +57,8 @@ The line being typed is coloured as it is typed:
 - varwatch_gui, installed next to varwatch, shows the shared variables in a window with a filter, sorting by any column and the whole value on a double click, see [varwatch_gui](https://github.com/justlostintime/GambasShell/wiki/Documentation#varwatch_gui-watch-the-shared-variables-in-a-window); varwatch and varwatch_gui start with `#!/usr/bin/env -S gsh -u --` (package revision 8)
 - killing a script started by `gsh -u`, the first line of compiled scripts, ends the script too: gsh -u passes SIGTERM, SIGHUP, SIGINT and SIGQUIT on to it, before the script went on running (package revision 8)
 - `restart` clears the cached subs and classes and starts gsh again in the same terminal, so subs and classes changed on disk are compiled again without leaving gsh, see [restart](https://github.com/justlostintime/GambasShell/wiki/Documentation#restart-clears-the-cached-subs-and-classes-and-starts-gsh-again-in-place)
-- varwatch_tray puts an icon in the desktop panel's notification area: a click opens varwatch_gui, another closes it, its menu can start it with the desktop, see [varwatch_tray](https://github.com/justlostintime/GambasShell/wiki/Documentation#varwatch_tray-varwatch_gui-from-the-panel) (package revision 8)
+- varwatch_tray puts an icon in the desktop panel's notification area: a click opens varwatch_gui, another closes it, the package starts it at login, its menu turns that off for one user, see [varwatch_tray](https://github.com/justlostintime/GambasShell/wiki/Documentation#varwatch_tray-varwatch_gui-from-the-panel) (package revision 9)
+- varwatch and varwatch_gui work before any gsh runs: they make the segment the way gsh does and load gsh's image, a gsh started later finds its variables, see [varwatch](https://github.com/justlostintime/GambasShell/wiki/Documentation#varwatch-watch-the-shared-variables-live) (package revision 9)
 
 Other fixes:
 - Gambas help pages are converted to text by the new `htmltotext` sub, with the gb.xml.html component: html2text is no
