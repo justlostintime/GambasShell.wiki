@@ -30,7 +30,7 @@ Changes for the AppImage:
 
 Libraries in the [PPA](https://github.com/justlostintime/ppa), packaged for every distribution:
 - westwood-sharedmem 3.24.26, included in gsh
-- westwood-gb-scripter 3.22.4, included in gsh, finds its libraries inside the AppImage and caches compiled programs
+- westwood-gb-scripter 3.22.5, included in gsh (package revision 12 contains 3.22.4), finds its libraries inside the AppImage and caches compiled programs; 3.22.5 compiles about 2.5 ms faster, it no longer starts `rm` to remove the previous temporary project
 - westwood-shmmem 2.4.1, see the [ShmMem wiki](https://github.com/justlostintime/shmmem/wiki)
 
 The gsh package contains the same library files, install gsh or the separate library packages, not both.
