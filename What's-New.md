@@ -30,7 +30,7 @@ Changes for the AppImage:
 
 Libraries in the [PPA](https://github.com/justlostintime/ppa), packaged for every distribution:
 - westwood-sharedmem 3.24.26, included in gsh
-- westwood-gb-scripter 3.22.5, included in gsh (package revision 12 contains 3.22.4), finds its libraries inside the AppImage and caches compiled programs; 3.22.5 compiles about 2.5 ms faster, it no longer starts `rm` to remove the previous temporary project
+- westwood-gb-scripter 3.22.5, included in gsh, finds its libraries inside the AppImage and caches compiled programs; 3.22.5 compiles about 2.5 ms faster, it no longer starts `rm` to remove the previous temporary project
 - westwood-shmmem 2.4.1, see the [ShmMem wiki](https://github.com/justlostintime/shmmem/wiki)
 
 The gsh package contains the same library files, install gsh or the separate library packages, not both.
@@ -62,7 +62,7 @@ The line being typed is coloured as it is typed:
 - the varwatch_tray right click menu shows in the desktop panel: it is exported over DBus, before the panel showed no menu (package revision 10)
 - varwatch_gui adds, edits and frees variables: an Add button, and View, Edit, Remove and Help in the right click menu of a variable; values are typed as String, Integer, Long, Float, Boolean, Date or a Gambas expression for arrays and collections, and keep their types; gsh's own variables cannot be removed, see [varwatch_gui](https://github.com/justlostintime/GambasShell/wiki/Documentation#varwatch_gui-watch-the-shared-variables-in-a-window) (package revision 11)
 - `clearvars` keeps `$envresync`, `$lasthelp`, `$lasthtmlhelp` and `$laststatus`, which gsh uses itself; varwatch and varwatch_gui show arrays of numbers, which made them fail (package revision 11)
-- compiled programs are reused across sessions: the westwood-gb-scripter 3.22.4 library keeps them in `~/.cache/gambas3/gb.scripter` and removes those not used for 30 days, so a line, a script and the programs gsh runs at startup are compiled once, not in every session; several gsh sessions can use the cache at the same time, see [Compiled programs are cached](https://github.com/justlostintime/GambasShell/wiki/Documentation#compiled-programs-are-cached) (package revision 12)
+- compiled programs are reused across sessions: the westwood-gb-scripter 3.22.5 library keeps them in `~/.cache/gambas3/gb.scripter` and removes those not used for 30 days, so a line, a script and the programs gsh runs at startup are compiled once, not in every session; several gsh sessions can use the cache at the same time; compiled subs and classes are cached the same way in `~/.cache/gambas3/gsh`, see [Compiled programs are cached](https://github.com/justlostintime/GambasShell/wiki/Documentation#compiled-programs-are-cached) (package revision 12)
 
 Other fixes:
 - Gambas help pages are converted to text by the new `htmltotext` sub, with the gb.xml.html component: html2text is no
