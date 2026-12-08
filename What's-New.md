@@ -8,13 +8,13 @@ It runs on Ubuntu 22.04, 24.04 and 26.04, Debian 13, Fedora 44, Mageia 9, Arch L
 ```
 The .deb packages are on the same [release page](https://github.com/justlostintime/gsh/releases/tag/v1.8.5), for Ubuntu:
 ```
-   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu12_all.deb
-   sudo apt install ./gsh_1.8.5-0ubuntu12_all.deb
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu13_all.deb
+   sudo apt install ./gsh_1.8.5-0ubuntu13_all.deb
 ```
 and for Debian:
 ```
-   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-12_all.deb
-   sudo apt install ./gsh_1.8.5-12_all.deb
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-13_all.deb
+   sudo apt install ./gsh_1.8.5-13_all.deb
 ```
 Changes for the AppImage:
 - readline is loaded as libreadline.so, so any readline version works (readline 7 on openSUSE Leap 15.6); the AppImage includes it
@@ -63,6 +63,7 @@ The line being typed is coloured as it is typed:
 - varwatch_gui adds, edits and frees variables: an Add button, and View, Edit, Remove and Help in the right click menu of a variable; values are typed as String, Integer, Long, Float, Boolean, Date or a Gambas expression for arrays and collections, and keep their types; gsh's own variables cannot be removed, see [varwatch_gui](https://github.com/justlostintime/GambasShell/wiki/Documentation#varwatch_gui-watch-the-shared-variables-in-a-window) (package revision 11)
 - `clearvars` keeps `$envresync`, `$lasthelp`, `$lasthtmlhelp` and `$laststatus`, which gsh uses itself; varwatch and varwatch_gui show arrays of numbers, which made them fail (package revision 11)
 - compiled programs are reused across sessions: the westwood-gb-scripter 3.22.5 library keeps them in `~/.cache/gambas3/gb.scripter` and removes those not used for 30 days, so a line, a script and the programs gsh runs at startup are compiled once, not in every session; several gsh sessions can use the cache at the same time; compiled subs and classes are cached the same way in `~/.cache/gambas3/gsh`, see [Compiled programs are cached](https://github.com/justlostintime/GambasShell/wiki/Documentation#compiled-programs-are-cached) (package revision 12)
+- donut_gui, installed in /usr/share/gsh/scripts, draws the spinning donut in a window: pixels with smooth lighting and a shifting colour, it follows the window size, `+` and `-` change the scale, Space pauses, see [donut_gui](https://github.com/justlostintime/GambasShell/wiki/Documentation#donut_gui-the-donut-in-a-window) (package revision 13)
 
 Other fixes:
 - Gambas help pages are converted to text by the new `htmltotext` sub, with the gb.xml.html component: html2text is no
