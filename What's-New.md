@@ -8,13 +8,13 @@ It runs on Ubuntu 22.04, 24.04 and 26.04, Debian 13, Fedora 44, Mageia 9, Arch L
 ```
 The .deb packages are on the same [release page](https://github.com/justlostintime/gsh/releases/tag/v1.8.5), for Ubuntu:
 ```
-   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu13_all.deb
-   sudo apt install ./gsh_1.8.5-0ubuntu13_all.deb
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu14_all.deb
+   sudo apt install ./gsh_1.8.5-0ubuntu14_all.deb
 ```
 and for Debian:
 ```
-   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-13_all.deb
-   sudo apt install ./gsh_1.8.5-13_all.deb
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-14_all.deb
+   sudo apt install ./gsh_1.8.5-14_all.deb
 ```
 Changes for the AppImage:
 - readline is loaded as libreadline.so, so any readline version works (readline 7 on openSUSE Leap 15.6); the AppImage includes it
@@ -29,8 +29,8 @@ Changes for the AppImage:
   [Building the AppImage](https://github.com/justlostintime/GambasShell/wiki/Documentation#building-the-appimage)
 
 Libraries in the [PPA](https://github.com/justlostintime/ppa), packaged for every distribution:
-- westwood-sharedmem 3.24.26, included in gsh
-- westwood-gb-scripter 3.22.5, included in gsh, finds its libraries inside the AppImage and caches compiled programs; 3.22.5 compiles about 2.5 ms faster, it no longer starts `rm` to remove the previous temporary project
+- westwood-sharedmem 3.25.0, included in gsh; its symbol table class is now SharedMemSymbolTable, so a program can use both the sharedmem and the shmmem library
+- westwood-gb-scripter 3.22.6, included in gsh, finds its libraries inside the AppImage and caches compiled programs; 3.22.6 compiles a cached program again when a library it uses changes; 3.22.5 compiles about 2.5 ms faster, it no longer starts `rm` to remove the previous temporary project
 - westwood-shmmem 2.4.1, see the [ShmMem wiki](https://github.com/justlostintime/shmmem/wiki)
 
 The gsh package contains the same library files, install gsh or the separate library packages, not both.
@@ -64,6 +64,7 @@ The line being typed is coloured as it is typed:
 - `clearvars` keeps `$envresync`, `$lasthelp`, `$lasthtmlhelp` and `$laststatus`, which gsh uses itself; varwatch and varwatch_gui show arrays of numbers, which made them fail (package revision 11)
 - compiled programs are reused across sessions: the westwood-gb-scripter 3.22.5 library keeps them in `~/.cache/gambas3/gb.scripter` and removes those not used for 30 days, so a line, a script and the programs gsh runs at startup are compiled once, not in every session; several gsh sessions can use the cache at the same time; compiled subs and classes are cached the same way in `~/.cache/gambas3/gsh`, see [Compiled programs are cached](https://github.com/justlostintime/GambasShell/wiki/Documentation#compiled-programs-are-cached) (package revision 12)
 - donut_gui, installed in /usr/share/gsh/scripts, draws the spinning donut in a window: pixels with smooth lighting and a shifting colour, it follows the window size, `+` and `-` change the scale, Space pauses, see [donut_gui](https://github.com/justlostintime/GambasShell/wiki/Documentation#donut_gui-the-donut-in-a-window) (package revision 13)
+- gsh bundles westwood-sharedmem 3.25.0 and westwood-gb-scripter 3.22.6: a program cached before a library upgrade is compiled again instead of failing with `Cannot open file` for the old library (package revision 14)
 
 Other fixes:
 - Gambas help pages are converted to text by the new `htmltotext` sub, with the gb.xml.html component: html2text is no
