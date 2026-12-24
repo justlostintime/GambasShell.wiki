@@ -8,13 +8,13 @@ It runs on Ubuntu 22.04, 24.04 and 26.04, Debian 13, Fedora 44, Mageia 9, Arch L
 ```
 The .deb packages are on the same [release page](https://github.com/justlostintime/gsh/releases/tag/v1.8.5), for Ubuntu:
 ```
-   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu18_all.deb
-   sudo apt install ./gsh_1.8.5-0ubuntu18_all.deb
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-0ubuntu19_all.deb
+   sudo apt install ./gsh_1.8.5-0ubuntu19_all.deb
 ```
 and for Debian:
 ```
-   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-18_all.deb
-   sudo apt install ./gsh_1.8.5-18_all.deb
+   curl -LO https://github.com/justlostintime/gsh/releases/download/v1.8.5/gsh_1.8.5-19_all.deb
+   sudo apt install ./gsh_1.8.5-19_all.deb
 ```
 Changes for the AppImage:
 - readline is loaded as libreadline.so, so any readline version works (readline 7 on openSUSE Leap 15.6); the AppImage includes it
@@ -69,6 +69,7 @@ The line being typed is coloured as it is typed:
 - gsh bundles westwood-shmmem 2.4.2, the notify fix: a process's notify queue is freed only after it left every watched variable's list, so a process that ended or closed its segment no longer leaves "the list was freed" errors or a queue growing unread
 - `gsh -u`, the first line of compiled scripts, sleeps until the script ends or a signal comes; before, it woke 10 times a second for as long as the script ran (package revision 17)
 - `playground` gets its examples and their index from [their own repository](https://github.com/justlostintime/gambas-playground-examples), where all of them are collected; without a connection it uses the saved index (package revision 18)
+- `restart` and `update` work in the AppImage; before, gsh ended with `restart failed, 2`. The AppImage now contains the Gambas of [gambas-westwood](https://gitlab.com/justlostintime/gambas-westwood), whose JIT compiles with the included TinyCC (libtcc): no C compiler is needed, and the message `no compiler found. JIT is disabled.` is gone (package revision 19).
 
 Other fixes:
 - Gambas help pages are converted to text by the new `htmltotext` sub, with the gb.xml.html component: html2text is no
