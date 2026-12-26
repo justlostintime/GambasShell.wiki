@@ -111,8 +111,8 @@ In the future this will be the preferred way of installing binary images. The gs
 
 ```
 sudo -i
-curl -s --compressed "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/KEY.gpg" | gpg --dearmor > /etc/apt/trusted.gpg.d/westwood-archive-key.gpg
-sudo curl -s --compressed -o /etc/apt/sources.list.d/gsh.list "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/gsh.list"
+curl -s --compressed "https://justlostintime.github.io/ppa/ubuntu/KEY.gpg" | gpg --dearmor > /etc/apt/trusted.gpg.d/westwood-archive-key.gpg
+sudo curl -s --compressed -o /etc/apt/sources.list.d/gsh.list "https://justlostintime.github.io/ppa/ubuntu/gsh.list"
 sudo apt update
 ```
 
@@ -159,8 +159,8 @@ Add Repositories for ubuntu/debian based distros to install Gambas3 repository.
 Add the GSH ppa/package repository
 ```
 sudo -i
-curl -s --compressed "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/KEY.gpg" | gpg --dearmor > /etc/apt/trusted.gpg.d/westwood-archive-key.gpg
-sudo curl -s --compressed -o /etc/apt/sources.list.d/gsh.list "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/gsh.list"
+curl -s --compressed "https://justlostintime.github.io/ppa/ubuntu/KEY.gpg" | gpg --dearmor > /etc/apt/trusted.gpg.d/westwood-archive-key.gpg
+sudo curl -s --compressed -o /etc/apt/sources.list.d/gsh.list "https://justlostintime.github.io/ppa/ubuntu/gsh.list"
 sudo apt update
 
 sudo apt install gsh
